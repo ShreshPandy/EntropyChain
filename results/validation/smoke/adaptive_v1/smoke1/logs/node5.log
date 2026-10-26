@@ -1,0 +1,478 @@
+I[2026-10-09|07:05:05.896] chain lifecycle                              fresh_chain=true config_hash=286e296099b4d7d099e5c3e613e3091d0afc5f320b1f8a8391d1a7fc7c090a1c genesis_sha256=28f7072c9c352038c44fcf69b77e7ee30680cb5021ff84aab0fbde343c468dc6 mode=adaptive_v1
+I[2026-10-09|07:05:05.937] State store key layout version               version=vv1
+I[2026-10-09|07:05:05.939] Blockstore version                           version=v1
+I[2026-10-09|07:05:05.939] WARNING: deleting genesis file from database if present, the database stores a hash of the original genesis file now 
+I[2026-10-09|07:05:05.939] service start                                module=proxy msg="Starting multiAppConn service" impl=multiAppConn
+I[2026-10-09|07:05:05.939] service start                                module=abci-client connection=query msg="Starting localClient service" impl=localClient
+I[2026-10-09|07:05:05.939] service start                                module=abci-client connection=snapshot msg="Starting localClient service" impl=localClient
+I[2026-10-09|07:05:05.939] service start                                module=abci-client connection=mempool msg="Starting localClient service" impl=localClient
+I[2026-10-09|07:05:05.939] service start                                module=abci-client connection=consensus msg="Starting localClient service" impl=localClient
+I[2026-10-09|07:05:05.939] service start                                module=events msg="Starting EventBus service" impl=EventBus
+I[2026-10-09|07:05:05.939] service start                                module=pubsub msg="Starting PubSub service" impl=PubSub
+I[2026-10-09|07:05:05.952] service start                                module=txindex msg="Starting IndexerService service" impl=IndexerService
+I[2026-10-09|07:05:05.952] ABCI Handshake App Info                      module=consensus height=0 hash= software-version=entropychain-tier1-v1.0.1 protocol-version=1
+I[2026-10-09|07:05:05.952] ABCI Replay Blocks                           module=consensus appHeight=0 storeHeight=0 stateHeight=0
+2026/10/09 07:05:05 level=info msg=init_chain chain_id=entropychain-testbed-1 validators=7 total_power=700 mode=adaptive_v1 initial_message_delay_ms=1000 initial_precision_ms=500
+I[2026-10-09|07:05:05.955] Completed ABCI Handshake - CometBFT and App are synced module=consensus appHeight=0 appHash=
+I[2026-10-09|07:05:05.955] Version info                                 tendermint_version=1.0.1 abci=2.1.0 block=11 p2p=9 commit_hash=
+I[2026-10-09|07:05:05.955] This node is a validator                     module=consensus addr=6D23C168E632EEF4AAE1F61A771CDC04B429C7C1 pubKey=PubKeyEd25519{DFF7B8AEE45FDADED864E24B8388319E29516EA8B7E2330E10D6DB82187B93D1}
+I[2026-10-09|07:05:05.983] P2P Node ID                                  module=p2p ID=3fb1ffe115a91ae3ca2439afa4e65a555594d486 file=/tmp/ec-run-adaptive_v1-smoke1/node5/config/node_key.json
+I[2026-10-09|07:05:05.983] Adding persistent peers                      module=p2p addrs="[d0fc1016ccaf4004fee1eda2cb93300d0abb460f@127.0.0.1:26756 06db7b146f6007c7c4db1d9bd76e43c98e7ddca6@127.0.0.1:26757 9c64095d35d233b9d78503530d568f52f48f9240@127.0.0.1:26758 f1eabf3e180f76c13d9d5ee1731ba4fa0a2f5cfd@127.0.0.1:26759 349aba3f2efa4a8b66c8cfebf1a7bfb91ff26670@127.0.0.1:26760 25bedc0f371ecaa6ddafe23ed0efe6339f41014a@127.0.0.1:26762]"
+I[2026-10-09|07:05:05.986] Adding unconditional peer ids                module=p2p ids=[]
+I[2026-10-09|07:05:05.986] Add our address to book                      module=p2p book=/tmp/ec-run-adaptive_v1-smoke1/node5/config/addrbook.json addr=3fb1ffe115a91ae3ca2439afa4e65a555594d486@127.0.0.1:26761
+I[2026-10-09|07:05:05.986] service start                                msg="Starting Node service" impl=Node
+I[2026-10-09|07:05:05.992] service start                                module=p2p msg="Starting P2P Switch service" impl="P2P Switch"
+I[2026-10-09|07:05:05.992] service start                                module=blocksync msg="Starting Reactor service" impl=Reactor
+I[2026-10-09|07:05:05.992] service start                                module=blocksync msg="Starting BlockPool service" impl=BlockPool
+I[2026-10-09|07:05:05.992] service start                                module=consensus msg="Starting Consensus service" impl=ConsensusReactor
+I[2026-10-09|07:05:05.992] Starting reactor in sync mode: consensus protocols will start once sync completes module=consensus 
+I[2026-10-09|07:05:05.992] service start                                module=evidence msg="Starting Evidence service" impl=Evidence
+I[2026-10-09|07:05:05.992] service start                                module=statesync msg="Starting StateSync service" impl=StateSync
+I[2026-10-09|07:05:05.992] service start                                module=pex msg="Starting PEX service" impl=PEX
+I[2026-10-09|07:05:05.992] service start                                module=p2p book=/tmp/ec-run-adaptive_v1-smoke1/node5/config/addrbook.json msg="Starting AddrBook service" impl=AddrBook
+I[2026-10-09|07:05:05.992] service start                                module=mempool msg="Starting Mempool service" impl=Mempool
+I[2026-10-09|07:05:05.992] Starting reactor in sync mode: tx propagation will start once sync completes module=mempool 
+I[2026-10-09|07:05:05.992] Saving AddrBook to file                      module=p2p book=/tmp/ec-run-adaptive_v1-smoke1/node5/config/addrbook.json size=6
+I[2026-10-09|07:05:05.997] serve                                        module=rpc-server msg="Starting RPC HTTP server on 127.0.0.1:26662"
+I[2026-10-09|07:05:05.997] Ensure peers                                 module=pex numOutPeers=0 numInPeers=0 numDialing=0 numToDial=10
+I[2026-10-09|07:05:05.998] service start                                module=state msg="Starting Pruner service" impl=Pruner
+I[2026-10-09|07:05:05.998] EntropyChain (Tier 1) node started           home=/tmp/ec-run-adaptive_v1-smoke1/node5 cometbft_version=v1.0.1 controller_mode=adaptive_v1 overrides=[] updates_enabled=true app_version=entropychain-tier1-v1.0.1
+I[2026-10-09|07:05:05.998] Started pruning blocks                       module=state interval=10s
+I[2026-10-09|07:05:06.005] Reconnecting to peer                         module=p2p addr=25bedc0f371ecaa6ddafe23ed0efe6339f41014a@127.0.0.1:26762
+I[2026-10-09|07:05:06.005] Reconnecting to peer                         module=p2p addr=9c64095d35d233b9d78503530d568f52f48f9240@127.0.0.1:26758
+I[2026-10-09|07:05:06.005] Reconnecting to peer                         module=p2p addr=349aba3f2efa4a8b66c8cfebf1a7bfb91ff26670@127.0.0.1:26760
+I[2026-10-09|07:05:06.005] Error reconnecting to peer. Trying again     module=p2p tries=0 err="dial tcp 127.0.0.1:26760: connect: connection refused" addr=349aba3f2efa4a8b66c8cfebf1a7bfb91ff26670@127.0.0.1:26760
+I[2026-10-09|07:05:06.005] Error reconnecting to peer. Trying again     module=p2p tries=0 err="dial tcp 127.0.0.1:26758: connect: connection refused" addr=9c64095d35d233b9d78503530d568f52f48f9240@127.0.0.1:26758
+I[2026-10-09|07:05:06.005] Error reconnecting to peer. Trying again     module=p2p tries=0 err="dial tcp 127.0.0.1:26762: connect: connection refused" addr=25bedc0f371ecaa6ddafe23ed0efe6339f41014a@127.0.0.1:26762
+E[2026-10-09|07:05:06.009] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26762: connect: connection refused"
+I[2026-10-09|07:05:06.018] service start                                module=p2p peer=f1eabf3e180f76c13d9d5ee1731ba4fa0a2f5cfd@127.0.0.1:26759 msg="Starting Peer service" impl="Peer{MConn{127.0.0.1:26759} f1eabf3e180f76c13d9d5ee1731ba4fa0a2f5cfd out}"
+I[2026-10-09|07:05:06.018] service start                                module=p2p peer=f1eabf3e180f76c13d9d5ee1731ba4fa0a2f5cfd@127.0.0.1:26759 msg="Starting MConnection service" impl=MConn{127.0.0.1:26759}
+I[2026-10-09|07:05:06.028] service start                                module=p2p peer=06db7b146f6007c7c4db1d9bd76e43c98e7ddca6@127.0.0.1:45180 msg="Starting Peer service" impl="Peer{MConn{127.0.0.1:45180} 06db7b146f6007c7c4db1d9bd76e43c98e7ddca6 in}"
+I[2026-10-09|07:05:06.028] service start                                module=p2p peer=06db7b146f6007c7c4db1d9bd76e43c98e7ddca6@127.0.0.1:45180 msg="Starting MConnection service" impl=MConn{127.0.0.1:45180}
+I[2026-10-09|07:05:06.036] service start                                module=p2p peer=9c64095d35d233b9d78503530d568f52f48f9240@127.0.0.1:45182 msg="Starting Peer service" impl="Peer{MConn{127.0.0.1:45182} 9c64095d35d233b9d78503530d568f52f48f9240 in}"
+I[2026-10-09|07:05:06.036] service start                                module=p2p peer=9c64095d35d233b9d78503530d568f52f48f9240@127.0.0.1:45182 msg="Starting MConnection service" impl=MConn{127.0.0.1:45182}
+I[2026-10-09|07:05:06.044] service start                                module=p2p peer=d0fc1016ccaf4004fee1eda2cb93300d0abb460f@127.0.0.1:26756 msg="Starting Peer service" impl="Peer{MConn{127.0.0.1:26756} d0fc1016ccaf4004fee1eda2cb93300d0abb460f out}"
+I[2026-10-09|07:05:06.044] service start                                module=p2p peer=d0fc1016ccaf4004fee1eda2cb93300d0abb460f@127.0.0.1:26756 msg="Starting MConnection service" impl=MConn{127.0.0.1:26756}
+I[2026-10-09|07:05:06.062] service start                                module=p2p peer=25bedc0f371ecaa6ddafe23ed0efe6339f41014a@127.0.0.1:45184 msg="Starting Peer service" impl="Peer{MConn{127.0.0.1:45184} 25bedc0f371ecaa6ddafe23ed0efe6339f41014a in}"
+I[2026-10-09|07:05:06.062] service start                                module=p2p peer=25bedc0f371ecaa6ddafe23ed0efe6339f41014a@127.0.0.1:45184 msg="Starting MConnection service" impl=MConn{127.0.0.1:45184}
+I[2026-10-09|07:05:06.079] service start                                module=p2p peer=349aba3f2efa4a8b66c8cfebf1a7bfb91ff26670@127.0.0.1:45196 msg="Starting Peer service" impl="Peer{MConn{127.0.0.1:45196} 349aba3f2efa4a8b66c8cfebf1a7bfb91ff26670 in}"
+I[2026-10-09|07:05:06.079] service start                                module=p2p peer=349aba3f2efa4a8b66c8cfebf1a7bfb91ff26670@127.0.0.1:45196 msg="Starting MConnection service" impl=MConn{127.0.0.1:45196}
+I[2026-10-09|07:05:06.997] Time to switch to consensus mode!            module=blocksync height=1
+I[2026-10-09|07:05:06.997] service stop                                 module=blocksync msg="Stopping BlockPool service" impl=BlockPool
+I[2026-10-09|07:05:06.997] Enabling inbound and outbound transactions   module=mempool 
+I[2026-10-09|07:05:06.997] SwitchToConsensus                            module=consensus 
+I[2026-10-09|07:05:06.997] service start                                module=consensus msg="Starting State service" impl=ConsensusState
+I[2026-10-09|07:05:06.997] service start                                module=consensus wal=/tmp/ec-run-adaptive_v1-smoke1/node5/data/cs.wal/wal msg="Starting baseWAL service" impl=baseWAL
+I[2026-10-09|07:05:06.997] service start                                module=consensus wal=/tmp/ec-run-adaptive_v1-smoke1/node5/data/cs.wal/wal msg="Starting Group service" impl=Group
+I[2026-10-09|07:05:06.997] service start                                module=consensus msg="Starting TimeoutTicker service" impl=TimeoutTicker
+I[2026-10-09|07:05:06.997] Searching for height                         module=consensus wal=/tmp/ec-run-adaptive_v1-smoke1/node5/data/cs.wal/wal height=1 min=0 max=0
+I[2026-10-09|07:05:06.997] Searching for height                         module=consensus wal=/tmp/ec-run-adaptive_v1-smoke1/node5/data/cs.wal/wal height=0 min=0 max=0
+I[2026-10-09|07:05:06.997] Found                                        module=consensus wal=/tmp/ec-run-adaptive_v1-smoke1/node5/data/cs.wal/wal height=0 index=0
+I[2026-10-09|07:05:06.997] Catchup by replaying consensus messages      module=consensus height=1
+I[2026-10-09|07:05:06.997] Replay: Done                                 module=consensus 
+I[2026-10-09|07:05:06.997] Timed out                                    module=consensus dur=-16.952589ms height=1 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:07.100] Received proposal                            module=consensus proposal="Proposal{1/0 (5E585B39BA15176BE48099B26D3F1AF45C90998546DF90770D04E36F5243DA50:1:68D63D8D6AEF, -1) A5453BBF8D93 @ 2026-10-09T07:05:07.058066729Z}" proposer=0F206548D597F24C646A393D5803CE0460D1B17B
+I[2026-10-09|07:05:07.100] Received complete proposal block             module=consensus height=1 hash=5E585B39BA15176BE48099B26D3F1AF45C90998546DF90770D04E36F5243DA50
+I[2026-10-09|07:05:07.246] Finalizing commit of block                   module=consensus height=1 hash=5E585B39BA15176BE48099B26D3F1AF45C90998546DF90770D04E36F5243DA50 root= num_txs=1
+2026/10/09 07:05:07 level=info msg=finalize height=1 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1000 effective_prec_ms=500 update_decided=true effective_from=2
+I[2026-10-09|07:05:07.247] Finalized block                              module=state height=1 num_txs_res=1 num_val_updates=0 block_app_hash=6169246759D4917071EC2DAA585C504A3AEE040FED42C7A8FBE9E952EE9E1A1A syncing_to_height=1
+I[2026-10-09|07:05:07.247] Committed state                              module=state height=1 block_app_hash=
+I[2026-10-09|07:05:07.248] indexed block events                         module=txindex height=1
+I[2026-10-09|07:05:08.246] Timed out                                    module=consensus dur=996.808561ms height=2 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:08.267] Received proposal                            module=consensus proposal="Proposal{2/0 (02404219E4B74615121CCFF07257FDFBB523A3EC48775B340C16FE133CA794A5:1:CFDE4D62DEF7, -1) 4F0AB18C6ED8 @ 2026-10-09T07:05:08.251536725Z}" proposer=1D1A02F60605A57D2A9B0C1CFC8F7418F3A0A2A1
+I[2026-10-09|07:05:08.268] Received complete proposal block             module=consensus height=2 hash=02404219E4B74615121CCFF07257FDFBB523A3EC48775B340C16FE133CA794A5
+I[2026-10-09|07:05:08.370] Finalizing commit of block                   module=consensus height=2 hash=02404219E4B74615121CCFF07257FDFBB523A3EC48775B340C16FE133CA794A5 root=6169246759D4917071EC2DAA585C504A3AEE040FED42C7A8FBE9E952EE9E1A1A num_txs=1
+2026/10/09 07:05:08 level=info msg=finalize height=2 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:08.372] Finalized block                              module=state height=2 num_txs_res=1 num_val_updates=0 block_app_hash=1C056E7B930A8E7AA98A4AB6B661BE539724E89801AD1269BFDE5A02AB4D3587 syncing_to_height=2
+I[2026-10-09|07:05:08.372] Committed state                              module=state height=2 block_app_hash=6169246759D4917071EC2DAA585C504A3AEE040FED42C7A8FBE9E952EE9E1A1A
+I[2026-10-09|07:05:08.374] indexed block events                         module=txindex height=2
+I[2026-10-09|07:05:09.368] Timed out                                    module=consensus dur=994.048507ms height=3 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:09.456] Received proposal                            module=consensus proposal="Proposal{3/0 (EF210F09A28D346555C93E6334BA4BFCC88F9AAF491232DB93F40DE7287A257B:1:3637E0299D11, -1) 8DC7049DF97A @ 2026-10-09T07:05:09.380519196Z}" proposer=2F7F2490DC880BE9F58876218A4DC8A572A656F7
+I[2026-10-09|07:05:09.456] Received complete proposal block             module=consensus height=3 hash=EF210F09A28D346555C93E6334BA4BFCC88F9AAF491232DB93F40DE7287A257B
+I[2026-10-09|07:05:09.560] Finalizing commit of block                   module=consensus height=3 hash=EF210F09A28D346555C93E6334BA4BFCC88F9AAF491232DB93F40DE7287A257B root=1C056E7B930A8E7AA98A4AB6B661BE539724E89801AD1269BFDE5A02AB4D3587 num_txs=1
+2026/10/09 07:05:09 level=info msg=finalize height=3 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:09.561] Finalized block                              module=state height=3 num_txs_res=1 num_val_updates=0 block_app_hash=D928E78AB6E15BB7BF0D14BE5373A0A6B2A4062BE05B51C7C43CF77F582A9E0F syncing_to_height=3
+I[2026-10-09|07:05:09.561] Committed state                              module=state height=3 block_app_hash=1C056E7B930A8E7AA98A4AB6B661BE539724E89801AD1269BFDE5A02AB4D3587
+I[2026-10-09|07:05:09.562] indexed block events                         module=txindex height=3
+I[2026-10-09|07:05:10.559] Timed out                                    module=consensus dur=996.304595ms height=4 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:10.655] Received proposal                            module=consensus proposal="Proposal{4/0 (F17606BBD5A0FCCFA416A24ABF1F135E2FC0DE728858DD5C77F6BAD563847FC8:1:5C52D361432C, -1) A43D8B34DEBE @ 2026-10-09T07:05:10.568709893Z}" proposer=3D485E4700A7B1B1A2F6AAB405C283E484082591
+I[2026-10-09|07:05:10.655] Received complete proposal block             module=consensus height=4 hash=F17606BBD5A0FCCFA416A24ABF1F135E2FC0DE728858DD5C77F6BAD563847FC8
+I[2026-10-09|07:05:10.764] Finalizing commit of block                   module=consensus height=4 hash=F17606BBD5A0FCCFA416A24ABF1F135E2FC0DE728858DD5C77F6BAD563847FC8 root=D928E78AB6E15BB7BF0D14BE5373A0A6B2A4062BE05B51C7C43CF77F582A9E0F num_txs=1
+2026/10/09 07:05:10 level=info msg=finalize height=4 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:10.765] Finalized block                              module=state height=4 num_txs_res=1 num_val_updates=0 block_app_hash=7D8D413888809E8A27FB6D25B888DD85BDCCDEC756EF45A946F7AB8ACB54C528 syncing_to_height=4
+I[2026-10-09|07:05:10.765] Committed state                              module=state height=4 block_app_hash=D928E78AB6E15BB7BF0D14BE5373A0A6B2A4062BE05B51C7C43CF77F582A9E0F
+I[2026-10-09|07:05:10.766] indexed block events                         module=txindex height=4
+I[2026-10-09|07:05:11.764] Timed out                                    module=consensus dur=997.857107ms height=5 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:11.767] Received proposal                            module=consensus proposal="Proposal{5/0 (A9B2BA18E7F93F55F28A6CBA2DF138B265CDF17B5F6B0B60B7D1C8C054C0959B:1:2E795D9FDE01, -1) 4240BD575683 @ 2026-10-09T07:05:11.765494288Z}" proposer=6D23C168E632EEF4AAE1F61A771CDC04B429C7C1
+I[2026-10-09|07:05:11.767] Received complete proposal block             module=consensus height=5 hash=A9B2BA18E7F93F55F28A6CBA2DF138B265CDF17B5F6B0B60B7D1C8C054C0959B
+I[2026-10-09|07:05:11.941] Finalizing commit of block                   module=consensus height=5 hash=A9B2BA18E7F93F55F28A6CBA2DF138B265CDF17B5F6B0B60B7D1C8C054C0959B root=7D8D413888809E8A27FB6D25B888DD85BDCCDEC756EF45A946F7AB8ACB54C528 num_txs=1
+2026/10/09 07:05:11 level=info msg=finalize height=5 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:11.945] Finalized block                              module=state height=5 num_txs_res=1 num_val_updates=0 block_app_hash=5D8EF3C03546481A60A33B4408815659AB09DC6C8C9345B876F2EAA4FF2AA60D syncing_to_height=5
+I[2026-10-09|07:05:11.946] Committed state                              module=state height=5 block_app_hash=7D8D413888809E8A27FB6D25B888DD85BDCCDEC756EF45A946F7AB8ACB54C528
+I[2026-10-09|07:05:11.948] indexed block events                         module=txindex height=5
+I[2026-10-09|07:05:12.941] Timed out                                    module=consensus dur=992.741959ms height=6 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:13.011] Received proposal                            module=consensus proposal="Proposal{6/0 (2A651770C7C7ADF45CF2FBED57F6CFCF89714C707D828ACE3260040F3FD5CE1F:1:07D9221B6E0E, -1) 3E10BD3EAC3A @ 2026-10-09T07:05:12.944391625Z}" proposer=7388FB1DA789FB589A2510A7A3BA5F4740991971
+I[2026-10-09|07:05:13.011] Received complete proposal block             module=consensus height=6 hash=2A651770C7C7ADF45CF2FBED57F6CFCF89714C707D828ACE3260040F3FD5CE1F
+I[2026-10-09|07:05:13.108] Finalizing commit of block                   module=consensus height=6 hash=2A651770C7C7ADF45CF2FBED57F6CFCF89714C707D828ACE3260040F3FD5CE1F root=5D8EF3C03546481A60A33B4408815659AB09DC6C8C9345B876F2EAA4FF2AA60D num_txs=1
+2026/10/09 07:05:13 level=info msg=finalize height=6 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:13.109] Finalized block                              module=state height=6 num_txs_res=1 num_val_updates=0 block_app_hash=A53311D9BA357785BEA502B573562EBA032B62AD15FC5230F0CE0004C0E9BC5A syncing_to_height=6
+I[2026-10-09|07:05:13.109] Committed state                              module=state height=6 block_app_hash=5D8EF3C03546481A60A33B4408815659AB09DC6C8C9345B876F2EAA4FF2AA60D
+I[2026-10-09|07:05:13.110] indexed block events                         module=txindex height=6
+I[2026-10-09|07:05:14.109] Timed out                                    module=consensus dur=997.622306ms height=7 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:14.283] Received proposal                            module=consensus proposal="Proposal{7/0 (9F8CE87CEE476AB0D758E99368269751B979C2488B8D03D83105B0C2733C28AF:1:0751738D4D30, -1) 098D7F54415A @ 2026-10-09T07:05:14.174466227Z}" proposer=AB4C1AEF48655D62D946CE6BF7C6BF2E4F60E446
+I[2026-10-09|07:05:14.283] Received complete proposal block             module=consensus height=7 hash=9F8CE87CEE476AB0D758E99368269751B979C2488B8D03D83105B0C2733C28AF
+I[2026-10-09|07:05:14.384] Finalizing commit of block                   module=consensus height=7 hash=9F8CE87CEE476AB0D758E99368269751B979C2488B8D03D83105B0C2733C28AF root=A53311D9BA357785BEA502B573562EBA032B62AD15FC5230F0CE0004C0E9BC5A num_txs=1
+2026/10/09 07:05:14 level=info msg=finalize height=7 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:14.388] Finalized block                              module=state height=7 num_txs_res=1 num_val_updates=0 block_app_hash=8429CBE6457635382F9C976C522C082A34C32859E80F896CF59B11EBCD2283EC syncing_to_height=7
+I[2026-10-09|07:05:14.388] Committed state                              module=state height=7 block_app_hash=A53311D9BA357785BEA502B573562EBA032B62AD15FC5230F0CE0004C0E9BC5A
+I[2026-10-09|07:05:14.392] indexed block events                         module=txindex height=7
+I[2026-10-09|07:05:15.388] Timed out                                    module=consensus dur=993.852823ms height=8 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:15.460] Received proposal                            module=consensus proposal="Proposal{8/0 (8350D59EE0D89CC0BD68F8932E166B5391A9CB8C8FEE28CD41C88050FAAE2250:1:EFBE571BC7D7, -1) 73AC34EE2CEA @ 2026-10-09T07:05:15.359843519Z}" proposer=0F206548D597F24C646A393D5803CE0460D1B17B
+I[2026-10-09|07:05:15.460] Received complete proposal block             module=consensus height=8 hash=8350D59EE0D89CC0BD68F8932E166B5391A9CB8C8FEE28CD41C88050FAAE2250
+I[2026-10-09|07:05:15.587] Finalizing commit of block                   module=consensus height=8 hash=8350D59EE0D89CC0BD68F8932E166B5391A9CB8C8FEE28CD41C88050FAAE2250 root=8429CBE6457635382F9C976C522C082A34C32859E80F896CF59B11EBCD2283EC num_txs=19
+2026/10/09 07:05:15 level=info msg=finalize height=8 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:15.588] Finalized block                              module=state height=8 num_txs_res=19 num_val_updates=0 block_app_hash=7D0592FD9660E43F5B52DC1ED5A87573FB3D110BBB8E562409E26387514E5982 syncing_to_height=8
+I[2026-10-09|07:05:15.589] Committed state                              module=state height=8 block_app_hash=8429CBE6457635382F9C976C522C082A34C32859E80F896CF59B11EBCD2283EC
+I[2026-10-09|07:05:15.592] indexed block events                         module=txindex height=8
+I[2026-10-09|07:05:16.587] Timed out                                    module=consensus dur=993.819355ms height=9 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:16.694] Received proposal                            module=consensus proposal="Proposal{9/0 (9264E07383DBF1A8C5127D8378A9FEBEECB8FEBDE5734F2894D74215AE47C019:1:4054F3D257A8, -1) 9FF217D1730D @ 2026-10-09T07:05:16.591800883Z}" proposer=1D1A02F60605A57D2A9B0C1CFC8F7418F3A0A2A1
+I[2026-10-09|07:05:16.694] Received complete proposal block             module=consensus height=9 hash=9264E07383DBF1A8C5127D8378A9FEBEECB8FEBDE5734F2894D74215AE47C019
+I[2026-10-09|07:05:16.726] Finalizing commit of block                   module=consensus height=9 hash=9264E07383DBF1A8C5127D8378A9FEBEECB8FEBDE5734F2894D74215AE47C019 root=7D0592FD9660E43F5B52DC1ED5A87573FB3D110BBB8E562409E26387514E5982 num_txs=63
+2026/10/09 07:05:16 level=info msg=finalize height=9 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:16.729] Finalized block                              module=state height=9 num_txs_res=63 num_val_updates=0 block_app_hash=14A493D521B1E5FDB44ACA88AE556EFD62B682FA9EA5DCF1F3958462679F0588 syncing_to_height=9
+I[2026-10-09|07:05:16.729] Committed state                              module=state height=9 block_app_hash=7D0592FD9660E43F5B52DC1ED5A87573FB3D110BBB8E562409E26387514E5982
+I[2026-10-09|07:05:16.730] indexed block events                         module=txindex height=9
+I[2026-10-09|07:05:17.726] Timed out                                    module=consensus dur=995.318228ms height=10 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:17.797] Received proposal                            module=consensus proposal="Proposal{10/0 (772A61EEF3491E28F90C38C4E13FF8BF1F807403DCB21FF5108E0D4006B47933:1:EA5FCF6E985B, -1) 3D390448A31A @ 2026-10-09T07:05:17.782494812Z}" proposer=2F7F2490DC880BE9F58876218A4DC8A572A656F7
+I[2026-10-09|07:05:17.797] Received complete proposal block             module=consensus height=10 hash=772A61EEF3491E28F90C38C4E13FF8BF1F807403DCB21FF5108E0D4006B47933
+I[2026-10-09|07:05:17.916] Finalizing commit of block                   module=consensus height=10 hash=772A61EEF3491E28F90C38C4E13FF8BF1F807403DCB21FF5108E0D4006B47933 root=14A493D521B1E5FDB44ACA88AE556EFD62B682FA9EA5DCF1F3958462679F0588 num_txs=60
+2026/10/09 07:05:17 level=info msg=finalize height=10 mode=adaptive_v1 hc=0.2500 hs=0.2500 state=LOW target_md_ms=1130 target_prec_ms=560 effective_md_ms=1130 effective_prec_ms=560 update_decided=false effective_from=0
+I[2026-10-09|07:05:17.920] Finalized block                              module=state height=10 num_txs_res=60 num_val_updates=0 block_app_hash=488DC0C166A1FA3308AE48B7F8C09F93DE9086B54560AAA5FE2700557F41E876 syncing_to_height=10
+I[2026-10-09|07:05:17.922] Committed state                              module=state height=10 block_app_hash=14A493D521B1E5FDB44ACA88AE556EFD62B682FA9EA5DCF1F3958462679F0588
+I[2026-10-09|07:05:17.929] indexed block events                         module=txindex height=10
+I[2026-10-09|07:05:18.918] Timed out                                    module=consensus dur=988.842595ms height=11 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:19.009] Received proposal                            module=consensus proposal="Proposal{11/0 (C650DFE9A703577BF6441B2AC76862D1C5DE6200126B7ED2929BDA8A1776BAD5:1:6FCE88C6BFDD, -1) DCABAEACF216 @ 2026-10-09T07:05:18.932939116Z}" proposer=3D485E4700A7B1B1A2F6AAB405C283E484082591
+I[2026-10-09|07:05:19.009] Received complete proposal block             module=consensus height=11 hash=C650DFE9A703577BF6441B2AC76862D1C5DE6200126B7ED2929BDA8A1776BAD5
+I[2026-10-09|07:05:19.110] Finalizing commit of block                   module=consensus height=11 hash=C650DFE9A703577BF6441B2AC76862D1C5DE6200126B7ED2929BDA8A1776BAD5 root=488DC0C166A1FA3308AE48B7F8C09F93DE9086B54560AAA5FE2700557F41E876 num_txs=59
+2026/10/09 07:05:19 level=info msg=finalize height=11 mode=adaptive_v1 hc=0.4919 hs=0.2984 state=LOW target_md_ms=1250 target_prec_ms=620 effective_md_ms=1130 effective_prec_ms=560 update_decided=true effective_from=12
+I[2026-10-09|07:05:19.112] Finalized block                              module=state height=11 num_txs_res=59 num_val_updates=0 block_app_hash=052F486881FA607F141166B40CFFD33C562FDEF3A585CAC7747A22A2176CCA53 syncing_to_height=11
+I[2026-10-09|07:05:19.112] Committed state                              module=state height=11 block_app_hash=488DC0C166A1FA3308AE48B7F8C09F93DE9086B54560AAA5FE2700557F41E876
+I[2026-10-09|07:05:19.114] indexed block events                         module=txindex height=11
+I[2026-10-09|07:05:20.110] Timed out                                    module=consensus dur=995.459922ms height=12 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:20.116] Received proposal                            module=consensus proposal="Proposal{12/0 (CB5D97C7B8BDDA5474CBC7F702D1ABC61B21A096E164AD5F9EE2CFCE7B0B43A0:1:438017AD86D5, -1) CFC579A9B41A @ 2026-10-09T07:05:20.111452631Z}" proposer=6D23C168E632EEF4AAE1F61A771CDC04B429C7C1
+I[2026-10-09|07:05:20.116] Received complete proposal block             module=consensus height=12 hash=CB5D97C7B8BDDA5474CBC7F702D1ABC61B21A096E164AD5F9EE2CFCE7B0B43A0
+I[2026-10-09|07:05:20.299] Finalizing commit of block                   module=consensus height=12 hash=CB5D97C7B8BDDA5474CBC7F702D1ABC61B21A096E164AD5F9EE2CFCE7B0B43A0 root=052F486881FA607F141166B40CFFD33C562FDEF3A585CAC7747A22A2176CCA53 num_txs=59
+2026/10/09 07:05:20 level=info msg=finalize height=12 mode=adaptive_v1 hc=0.4902 hs=0.3464 state=LOW target_md_ms=1370 target_prec_ms=680 effective_md_ms=1250 effective_prec_ms=620 update_decided=true effective_from=13
+I[2026-10-09|07:05:20.303] Finalized block                              module=state height=12 num_txs_res=59 num_val_updates=0 block_app_hash=96FDD8A55D07D40E501155E626F9D0A8902F594C71361BB100D4DD4B525AB611 syncing_to_height=12
+I[2026-10-09|07:05:20.303] Committed state                              module=state height=12 block_app_hash=052F486881FA607F141166B40CFFD33C562FDEF3A585CAC7747A22A2176CCA53
+I[2026-10-09|07:05:20.317] indexed block events                         module=txindex height=12
+I[2026-10-09|07:05:21.300] Timed out                                    module=consensus dur=992.005157ms height=13 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:21.362] Received proposal                            module=consensus proposal="Proposal{13/0 (7F487298811B3F0C0D7464571522918FE7A8580CB00D14F5AA76697ED01026ED:1:A6D6300DC548, -1) 2FA2D391CC7F @ 2026-10-09T07:05:21.261501317Z}" proposer=7388FB1DA789FB589A2510A7A3BA5F4740991971
+I[2026-10-09|07:05:21.362] Received complete proposal block             module=consensus height=13 hash=7F487298811B3F0C0D7464571522918FE7A8580CB00D14F5AA76697ED01026ED
+I[2026-10-09|07:05:21.498] Finalizing commit of block                   module=consensus height=13 hash=7F487298811B3F0C0D7464571522918FE7A8580CB00D14F5AA76697ED01026ED root=96FDD8A55D07D40E501155E626F9D0A8902F594C71361BB100D4DD4B525AB611 num_txs=59
+2026/10/09 07:05:21 level=info msg=finalize height=13 mode=adaptive_v1 hc=0.4968 hs=0.3958 state=LOW target_md_ms=1490 target_prec_ms=740 effective_md_ms=1370 effective_prec_ms=680 update_decided=true effective_from=14
+I[2026-10-09|07:05:21.510] Finalized block                              module=state height=13 num_txs_res=59 num_val_updates=0 block_app_hash=BE8305C119AE97E259A12BAA1DEBB9874CA3A61194297C388A1E330E78DEA017 syncing_to_height=13
+I[2026-10-09|07:05:21.510] Committed state                              module=state height=13 block_app_hash=96FDD8A55D07D40E501155E626F9D0A8902F594C71361BB100D4DD4B525AB611
+I[2026-10-09|07:05:21.513] indexed block events                         module=txindex height=13
+I[2026-10-09|07:05:22.499] Timed out                                    module=consensus dur=976.838576ms height=14 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:22.552] Received proposal                            module=consensus proposal="Proposal{14/0 (49EE15C266DE80BD4DC890545C0F2BFAD9C09BE2A1408EB1AA873944AF7AB572:1:135B72788390, -1) EB2E65F3CE25 @ 2026-10-09T07:05:22.489711195Z}" proposer=AB4C1AEF48655D62D946CE6BF7C6BF2E4F60E446
+I[2026-10-09|07:05:22.552] Received complete proposal block             module=consensus height=14 hash=49EE15C266DE80BD4DC890545C0F2BFAD9C09BE2A1408EB1AA873944AF7AB572
+I[2026-10-09|07:05:22.651] Finalizing commit of block                   module=consensus height=14 hash=49EE15C266DE80BD4DC890545C0F2BFAD9C09BE2A1408EB1AA873944AF7AB572 root=BE8305C119AE97E259A12BAA1DEBB9874CA3A61194297C388A1E330E78DEA017 num_txs=63
+2026/10/09 07:05:22 level=info msg=finalize height=14 mode=adaptive_v1 hc=0.4972 hs=0.4452 state=LOW target_md_ms=1610 target_prec_ms=810 effective_md_ms=1490 effective_prec_ms=740 update_decided=true effective_from=15
+I[2026-10-09|07:05:22.655] Finalized block                              module=state height=14 num_txs_res=63 num_val_updates=0 block_app_hash=7E2C5D05AFEB15C8A7BE6C9FCE5F47DE918472E9242B744CAEEF46504D1B6272 syncing_to_height=14
+I[2026-10-09|07:05:22.656] Committed state                              module=state height=14 block_app_hash=BE8305C119AE97E259A12BAA1DEBB9874CA3A61194297C388A1E330E78DEA017
+I[2026-10-09|07:05:22.662] indexed block events                         module=txindex height=14
+I[2026-10-09|07:05:23.654] Timed out                                    module=consensus dur=992.399382ms height=15 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:23.811] Received proposal                            module=consensus proposal="Proposal{15/0 (6D8D52AF18F8B22EF06E6B855CFD8E1F09AA35500CC21436286CEB3AF02C4E45:1:EC524D6B168D, -1) A6E93E6C8D80 @ 2026-10-09T07:05:23.702416758Z}" proposer=0F206548D597F24C646A393D5803CE0460D1B17B
+I[2026-10-09|07:05:23.811] Received complete proposal block             module=consensus height=15 hash=6D8D52AF18F8B22EF06E6B855CFD8E1F09AA35500CC21436286CEB3AF02C4E45
+I[2026-10-09|07:05:23.959] Finalizing commit of block                   module=consensus height=15 hash=6D8D52AF18F8B22EF06E6B855CFD8E1F09AA35500CC21436286CEB3AF02C4E45 root=7E2C5D05AFEB15C8A7BE6C9FCE5F47DE918472E9242B744CAEEF46504D1B6272 num_txs=61
+2026/10/09 07:05:23 level=info msg=finalize height=15 mode=adaptive_v1 hc=0.4945 hs=0.4941 state=LOW target_md_ms=1740 target_prec_ms=870 effective_md_ms=1610 effective_prec_ms=810 update_decided=true effective_from=16
+I[2026-10-09|07:05:23.962] Finalized block                              module=state height=15 num_txs_res=61 num_val_updates=0 block_app_hash=B81155CB8D271955B852551E41E0175DFFE5D1BEC33DE757717389BBE86CE697 syncing_to_height=15
+I[2026-10-09|07:05:23.964] Committed state                              module=state height=15 block_app_hash=7E2C5D05AFEB15C8A7BE6C9FCE5F47DE918472E9242B744CAEEF46504D1B6272
+I[2026-10-09|07:05:23.970] indexed block events                         module=txindex height=15
+I[2026-10-09|07:05:24.959] Timed out                                    module=consensus dur=986.869706ms height=16 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:25.062] Received proposal                            module=consensus proposal="Proposal{16/0 (A30ECD8EB9AB4C8443312809CEC1D2EBF6F67870FAE610B31679449A97897B7B:1:94B3CB3C1CCE, -1) BDBF5A87997A @ 2026-10-09T07:05:24.958314709Z}" proposer=1D1A02F60605A57D2A9B0C1CFC8F7418F3A0A2A1
+I[2026-10-09|07:05:25.063] Received complete proposal block             module=consensus height=16 hash=A30ECD8EB9AB4C8443312809CEC1D2EBF6F67870FAE610B31679449A97897B7B
+I[2026-10-09|07:05:25.162] Finalizing commit of block                   module=consensus height=16 hash=A30ECD8EB9AB4C8443312809CEC1D2EBF6F67870FAE610B31679449A97897B7B root=B81155CB8D271955B852551E41E0175DFFE5D1BEC33DE757717389BBE86CE697 num_txs=64
+2026/10/09 07:05:25 level=info msg=finalize height=16 mode=adaptive_v1 hc=0.4965 hs=0.4950 state=LOW target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:25.167] Finalized block                              module=state height=16 num_txs_res=64 num_val_updates=0 block_app_hash=E340BDD1E6767334CC189C8AA7640A113EEDD407BAA42F47DEEE2553BD0D0D29 syncing_to_height=16
+I[2026-10-09|07:05:25.167] Committed state                              module=state height=16 block_app_hash=B81155CB8D271955B852551E41E0175DFFE5D1BEC33DE757717389BBE86CE697
+I[2026-10-09|07:05:25.170] indexed block events                         module=txindex height=16
+I[2026-10-09|07:05:26.163] Timed out                                    module=consensus dur=991.956008ms height=17 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:26.192] Received proposal                            module=consensus proposal="Proposal{17/0 (7A30477A7D4E09649199413B78606CB6925F5617EA42725591523258AA2034A8:1:876717F97FC1, -1) 6A7956D51CF6 @ 2026-10-09T07:05:26.129749293Z}" proposer=2F7F2490DC880BE9F58876218A4DC8A572A656F7
+I[2026-10-09|07:05:26.193] Received complete proposal block             module=consensus height=17 hash=7A30477A7D4E09649199413B78606CB6925F5617EA42725591523258AA2034A8
+I[2026-10-09|07:05:26.326] Finalizing commit of block                   module=consensus height=17 hash=7A30477A7D4E09649199413B78606CB6925F5617EA42725591523258AA2034A8 root=E340BDD1E6767334CC189C8AA7640A113EEDD407BAA42F47DEEE2553BD0D0D29 num_txs=59
+2026/10/09 07:05:26 level=info msg=finalize height=17 mode=adaptive_v1 hc=0.4956 hs=0.4961 state=LOW target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:26.330] Finalized block                              module=state height=17 num_txs_res=59 num_val_updates=0 block_app_hash=702C6F59475D44B74DA51955F1DD22B6E053BDBF8E05411C2015AA1E4BA7D47B syncing_to_height=17
+I[2026-10-09|07:05:26.330] Committed state                              module=state height=17 block_app_hash=E340BDD1E6767334CC189C8AA7640A113EEDD407BAA42F47DEEE2553BD0D0D29
+I[2026-10-09|07:05:26.332] indexed block events                         module=txindex height=17
+I[2026-10-09|07:05:27.327] Timed out                                    module=consensus dur=993.072089ms height=18 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:27.384] Received proposal                            module=consensus proposal="Proposal{18/0 (357EFA8DD64C76318DE5B466AB655EF28987A4FB01E8E1BB414BC544CA6AF78F:1:8EADE7A3262D, -1) 72322C4D3C58 @ 2026-10-09T07:05:27.329149802Z}" proposer=3D485E4700A7B1B1A2F6AAB405C283E484082591
+I[2026-10-09|07:05:27.384] Received complete proposal block             module=consensus height=18 hash=357EFA8DD64C76318DE5B466AB655EF28987A4FB01E8E1BB414BC544CA6AF78F
+I[2026-10-09|07:05:27.587] Finalizing commit of block                   module=consensus height=18 hash=357EFA8DD64C76318DE5B466AB655EF28987A4FB01E8E1BB414BC544CA6AF78F root=702C6F59475D44B74DA51955F1DD22B6E053BDBF8E05411C2015AA1E4BA7D47B num_txs=62
+2026/10/09 07:05:27 level=info msg=finalize height=18 mode=adaptive_v1 hc=0.4984 hs=0.4964 state=LOW target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:27.588] Finalized block                              module=state height=18 num_txs_res=62 num_val_updates=0 block_app_hash=7FC1A1513F64EA36D56988E7D9DECF4891F06F3752B5212CDBC82B25075E3C8C syncing_to_height=18
+I[2026-10-09|07:05:27.589] Committed state                              module=state height=18 block_app_hash=702C6F59475D44B74DA51955F1DD22B6E053BDBF8E05411C2015AA1E4BA7D47B
+I[2026-10-09|07:05:27.592] indexed block events                         module=txindex height=18
+I[2026-10-09|07:05:28.585] Timed out                                    module=consensus dur=992.218991ms height=19 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:28.588] Received proposal                            module=consensus proposal="Proposal{19/0 (15870913C986F70CFE08B0806EC736DD3AA84B30954105EB23F58989568F5D01:1:311D76D19C84, -1) 17993674D9F1 @ 2026-10-09T07:05:28.586125385Z}" proposer=6D23C168E632EEF4AAE1F61A771CDC04B429C7C1
+I[2026-10-09|07:05:28.588] Received complete proposal block             module=consensus height=19 hash=15870913C986F70CFE08B0806EC736DD3AA84B30954105EB23F58989568F5D01
+I[2026-10-09|07:05:28.797] Finalizing commit of block                   module=consensus height=19 hash=15870913C986F70CFE08B0806EC736DD3AA84B30954105EB23F58989568F5D01 root=7FC1A1513F64EA36D56988E7D9DECF4891F06F3752B5212CDBC82B25075E3C8C num_txs=64
+2026/10/09 07:05:28 level=info msg=finalize height=19 mode=adaptive_v1 hc=0.4963 hs=0.4963 state=LOW target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:28.800] Finalized block                              module=state height=19 num_txs_res=64 num_val_updates=0 block_app_hash=EAB8602ECEB45959A0A299CAC53C53F5CBD7C0F65CAE305D3FFEA6FEEEE72438 syncing_to_height=19
+I[2026-10-09|07:05:28.800] Committed state                              module=state height=19 block_app_hash=7FC1A1513F64EA36D56988E7D9DECF4891F06F3752B5212CDBC82B25075E3C8C
+I[2026-10-09|07:05:28.804] indexed block events                         module=txindex height=19
+I[2026-10-09|07:05:29.797] Timed out                                    module=consensus dur=991.3264ms height=20 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:29.934] Received proposal                            module=consensus proposal="Proposal{20/0 (9D1E8F31B89BBB7D03BAD11AE4AB23900AE59E5BA6575E86A27FED1709A60D1B:1:3E6C07666259, -1) E1B5526F2649 @ 2026-10-09T07:05:29.821651771Z}" proposer=7388FB1DA789FB589A2510A7A3BA5F4740991971
+I[2026-10-09|07:05:29.934] Received complete proposal block             module=consensus height=20 hash=9D1E8F31B89BBB7D03BAD11AE4AB23900AE59E5BA6575E86A27FED1709A60D1B
+I[2026-10-09|07:05:30.017] Finalizing commit of block                   module=consensus height=20 hash=9D1E8F31B89BBB7D03BAD11AE4AB23900AE59E5BA6575E86A27FED1709A60D1B root=EAB8602ECEB45959A0A299CAC53C53F5CBD7C0F65CAE305D3FFEA6FEEEE72438 num_txs=62
+2026/10/09 07:05:30 level=info msg=finalize height=20 mode=adaptive_v1 hc=0.4970 hs=0.4968 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:30.019] Finalized block                              module=state height=20 num_txs_res=62 num_val_updates=0 block_app_hash=779E9BE13827B8437B03A32FEA306F9FC1FED07483E695E0A8B81625E5A6A1CC syncing_to_height=20
+I[2026-10-09|07:05:30.019] Committed state                              module=state height=20 block_app_hash=EAB8602ECEB45959A0A299CAC53C53F5CBD7C0F65CAE305D3FFEA6FEEEE72438
+I[2026-10-09|07:05:30.023] indexed block events                         module=txindex height=20
+I[2026-10-09|07:05:31.018] Timed out                                    module=consensus dur=995.540512ms height=21 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:31.099] Received proposal                            module=consensus proposal="Proposal{21/0 (A717FCEFFF22B9DDBA6FEFB7B1812EDEDDEDC697D8935A181675EB7AE028960E:1:92757722D638, -1) E7CF52C8D4C0 @ 2026-10-09T07:05:31.085358331Z}" proposer=AB4C1AEF48655D62D946CE6BF7C6BF2E4F60E446
+I[2026-10-09|07:05:31.099] Received complete proposal block             module=consensus height=21 hash=A717FCEFFF22B9DDBA6FEFB7B1812EDEDDEDC697D8935A181675EB7AE028960E
+I[2026-10-09|07:05:31.241] Finalizing commit of block                   module=consensus height=21 hash=A717FCEFFF22B9DDBA6FEFB7B1812EDEDDEDC697D8935A181675EB7AE028960E root=779E9BE13827B8437B03A32FEA306F9FC1FED07483E695E0A8B81625E5A6A1CC num_txs=64
+2026/10/09 07:05:31 level=info msg=finalize height=21 mode=adaptive_v1 hc=0.4980 hs=0.4971 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:31.243] Finalized block                              module=state height=21 num_txs_res=64 num_val_updates=0 block_app_hash=474AF399FEA0A2C70D5B20BB5F5E34399A1FEBC121C0956112EC8F33263D53C1 syncing_to_height=21
+I[2026-10-09|07:05:31.243] Committed state                              module=state height=21 block_app_hash=779E9BE13827B8437B03A32FEA306F9FC1FED07483E695E0A8B81625E5A6A1CC
+I[2026-10-09|07:05:31.246] indexed block events                         module=txindex height=21
+I[2026-10-09|07:05:32.243] Timed out                                    module=consensus dur=995.992205ms height=22 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:32.415] Received proposal                            module=consensus proposal="Proposal{22/0 (9B488050B2C52814326BF1B831840065A0DF494966FAB93E2E879562B2050F1F:1:323A023A5C11, -1) 34429C66CF39 @ 2026-10-09T07:05:32.254535392Z}" proposer=0F206548D597F24C646A393D5803CE0460D1B17B
+I[2026-10-09|07:05:32.415] Received complete proposal block             module=consensus height=22 hash=9B488050B2C52814326BF1B831840065A0DF494966FAB93E2E879562B2050F1F
+I[2026-10-09|07:05:32.521] Finalizing commit of block                   module=consensus height=22 hash=9B488050B2C52814326BF1B831840065A0DF494966FAB93E2E879562B2050F1F root=474AF399FEA0A2C70D5B20BB5F5E34399A1FEBC121C0956112EC8F33263D53C1 num_txs=60
+2026/10/09 07:05:32 level=info msg=finalize height=22 mode=adaptive_v1 hc=0.4975 hs=0.4975 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:32.531] Finalized block                              module=state height=22 num_txs_res=60 num_val_updates=0 block_app_hash=A0460D37DF126DA5B3935D49516C4819ABEF052B97D0073771F446FAFCA3068D syncing_to_height=22
+I[2026-10-09|07:05:32.532] Committed state                              module=state height=22 block_app_hash=474AF399FEA0A2C70D5B20BB5F5E34399A1FEBC121C0956112EC8F33263D53C1
+I[2026-10-09|07:05:32.537] indexed block events                         module=txindex height=22
+I[2026-10-09|07:05:33.521] Timed out                                    module=consensus dur=986.768577ms height=23 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:33.623] Received proposal                            module=consensus proposal="Proposal{23/0 (786B7C490B216810382A23174F8D00D452D7C849965A6665B623BDA8D78CAA8E:1:D58B31EA5594, -1) 2DD3073F5907 @ 2026-10-09T07:05:33.524567032Z}" proposer=1D1A02F60605A57D2A9B0C1CFC8F7418F3A0A2A1
+I[2026-10-09|07:05:33.623] Received complete proposal block             module=consensus height=23 hash=786B7C490B216810382A23174F8D00D452D7C849965A6665B623BDA8D78CAA8E
+I[2026-10-09|07:05:33.819] Finalizing commit of block                   module=consensus height=23 hash=786B7C490B216810382A23174F8D00D452D7C849965A6665B623BDA8D78CAA8E root=A0460D37DF126DA5B3935D49516C4819ABEF052B97D0073771F446FAFCA3068D num_txs=65
+2026/10/09 07:05:33 level=info msg=finalize height=23 mode=adaptive_v1 hc=0.4973 hs=0.4972 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:33.821] Finalized block                              module=state height=23 num_txs_res=65 num_val_updates=0 block_app_hash=18689A7F5FF78C6672A292A785D7E4C29D3EFB49DED8BB1481FE5180CD2F4637 syncing_to_height=23
+I[2026-10-09|07:05:33.821] Committed state                              module=state height=23 block_app_hash=A0460D37DF126DA5B3935D49516C4819ABEF052B97D0073771F446FAFCA3068D
+I[2026-10-09|07:05:33.823] indexed block events                         module=txindex height=23
+I[2026-10-09|07:05:34.820] Timed out                                    module=consensus dur=995.579795ms height=24 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:34.835] Received proposal                            module=consensus proposal="Proposal{24/0 (497D13BBC517B3D440BE877A6638F08B02EA6B90BE748D3BE732782395491A19:1:7F2B92EF685C, -1) 4AFA3F4E4AB6 @ 2026-10-09T07:05:34.760166555Z}" proposer=2F7F2490DC880BE9F58876218A4DC8A572A656F7
+I[2026-10-09|07:05:34.837] Received complete proposal block             module=consensus height=24 hash=497D13BBC517B3D440BE877A6638F08B02EA6B90BE748D3BE732782395491A19
+I[2026-10-09|07:05:34.988] Finalizing commit of block                   module=consensus height=24 hash=497D13BBC517B3D440BE877A6638F08B02EA6B90BE748D3BE732782395491A19 root=18689A7F5FF78C6672A292A785D7E4C29D3EFB49DED8BB1481FE5180CD2F4637 num_txs=62
+2026/10/09 07:05:34 level=info msg=finalize height=24 mode=adaptive_v1 hc=0.4960 hs=0.4972 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:34.989] Finalized block                              module=state height=24 num_txs_res=62 num_val_updates=0 block_app_hash=30015991695260E50B04779571DDACA59B20F1DC1525896B3F89E9FB430816E6 syncing_to_height=24
+I[2026-10-09|07:05:34.990] Committed state                              module=state height=24 block_app_hash=18689A7F5FF78C6672A292A785D7E4C29D3EFB49DED8BB1481FE5180CD2F4637
+I[2026-10-09|07:05:34.991] indexed block events                         module=txindex height=24
+I[2026-10-09|07:05:35.989] Timed out                                    module=consensus dur=997.039804ms height=25 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:35.999] Ensure peers                                 module=pex numOutPeers=2 numInPeers=4 numDialing=0 numToDial=8
+I[2026-10-09|07:05:36.000] We need more addresses. Sending pexRequest to random peer module=pex peer="Peer{MConn{127.0.0.1:45182} 9c64095d35d233b9d78503530d568f52f48f9240 in}"
+I[2026-10-09|07:05:36.000] No addresses to dial. Falling back to seeds  module=pex 
+I[2026-10-09|07:05:36.043] Received proposal                            module=consensus proposal="Proposal{25/0 (2631435DECE923974DD6325DB39AAE209908D344A53D34937359715F26454830:1:CE06DA87D710, -1) 3E3575E4D922 @ 2026-10-09T07:05:35.958080067Z}" proposer=3D485E4700A7B1B1A2F6AAB405C283E484082591
+I[2026-10-09|07:05:36.044] Received complete proposal block             module=consensus height=25 hash=2631435DECE923974DD6325DB39AAE209908D344A53D34937359715F26454830
+I[2026-10-09|07:05:36.153] Finalizing commit of block                   module=consensus height=25 hash=2631435DECE923974DD6325DB39AAE209908D344A53D34937359715F26454830 root=30015991695260E50B04779571DDACA59B20F1DC1525896B3F89E9FB430816E6 num_txs=61
+2026/10/09 07:05:36 level=info msg=finalize height=25 mode=adaptive_v1 hc=0.4981 hs=0.4974 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:36.155] Finalized block                              module=state height=25 num_txs_res=61 num_val_updates=0 block_app_hash=CB05E0FF300192F86804775062FFE1B99F8C61C93780D68B5A0528B516CE9989 syncing_to_height=25
+I[2026-10-09|07:05:36.155] Committed state                              module=state height=25 block_app_hash=30015991695260E50B04779571DDACA59B20F1DC1525896B3F89E9FB430816E6
+I[2026-10-09|07:05:36.157] indexed block events                         module=txindex height=25
+I[2026-10-09|07:05:37.155] Timed out                                    module=consensus dur=995.791314ms height=26 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:37.156] Received proposal                            module=consensus proposal="Proposal{26/0 (50127D3E08DE47B86F7B12DC98A7C26E572B47033F794B1AB62FDE8EE755D9B8:1:E6F57A590299, -1) 19B8B1746123 @ 2026-10-09T07:05:37.155503707Z}" proposer=6D23C168E632EEF4AAE1F61A771CDC04B429C7C1
+I[2026-10-09|07:05:37.157] Received complete proposal block             module=consensus height=26 hash=50127D3E08DE47B86F7B12DC98A7C26E572B47033F794B1AB62FDE8EE755D9B8
+I[2026-10-09|07:05:37.302] Finalizing commit of block                   module=consensus height=26 hash=50127D3E08DE47B86F7B12DC98A7C26E572B47033F794B1AB62FDE8EE755D9B8 root=CB05E0FF300192F86804775062FFE1B99F8C61C93780D68B5A0528B516CE9989 num_txs=61
+2026/10/09 07:05:37 level=info msg=finalize height=26 mode=adaptive_v1 hc=0.4987 hs=0.4975 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:37.305] Finalized block                              module=state height=26 num_txs_res=61 num_val_updates=0 block_app_hash=0A8B3260A5FB927756D999A25D278F16C9ADC9A5BC8EE99F6626E62FAE79934C syncing_to_height=26
+I[2026-10-09|07:05:37.305] Committed state                              module=state height=26 block_app_hash=CB05E0FF300192F86804775062FFE1B99F8C61C93780D68B5A0528B516CE9989
+I[2026-10-09|07:05:37.308] indexed block events                         module=txindex height=26
+I[2026-10-09|07:05:38.302] Timed out                                    module=consensus dur=992.494386ms height=27 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:38.372] Received proposal                            module=consensus proposal="Proposal{27/0 (1865A54C9E642DC9406634824B5FBC84085C572196FF833F7B6747B01B16EF1E:1:BC4920D1A859, -1) 56E88F2AD0D0 @ 2026-10-09T07:05:38.27852859Z}" proposer=7388FB1DA789FB589A2510A7A3BA5F4740991971
+I[2026-10-09|07:05:38.372] Received complete proposal block             module=consensus height=27 hash=1865A54C9E642DC9406634824B5FBC84085C572196FF833F7B6747B01B16EF1E
+I[2026-10-09|07:05:38.469] Finalizing commit of block                   module=consensus height=27 hash=1865A54C9E642DC9406634824B5FBC84085C572196FF833F7B6747B01B16EF1E root=0A8B3260A5FB927756D999A25D278F16C9ADC9A5BC8EE99F6626E62FAE79934C num_txs=57
+2026/10/09 07:05:38 level=info msg=finalize height=27 mode=adaptive_v1 hc=0.4984 hs=0.4977 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:38.473] Finalized block                              module=state height=27 num_txs_res=57 num_val_updates=0 block_app_hash=8D0D7A893C15D17F2FEB5D66228D355D40D79AEA5CA18BB87B15CBC670FE0C30 syncing_to_height=27
+I[2026-10-09|07:05:38.476] Committed state                              module=state height=27 block_app_hash=0A8B3260A5FB927756D999A25D278F16C9ADC9A5BC8EE99F6626E62FAE79934C
+I[2026-10-09|07:05:38.480] indexed block events                         module=txindex height=27
+I[2026-10-09|07:05:39.470] Timed out                                    module=consensus dur=989.572799ms height=28 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:39.562] Received proposal                            module=consensus proposal="Proposal{28/0 (EF8E4EC5965EE91E7E8B7E766D01605E1BAC707C00C9AA05264A1834B93CFF68:1:82F534F7CA02, -1) 4D9D725A55E0 @ 2026-10-09T07:05:39.48960792Z}" proposer=AB4C1AEF48655D62D946CE6BF7C6BF2E4F60E446
+I[2026-10-09|07:05:39.562] Received complete proposal block             module=consensus height=28 hash=EF8E4EC5965EE91E7E8B7E766D01605E1BAC707C00C9AA05264A1834B93CFF68
+I[2026-10-09|07:05:39.674] Finalizing commit of block                   module=consensus height=28 hash=EF8E4EC5965EE91E7E8B7E766D01605E1BAC707C00C9AA05264A1834B93CFF68 root=8D0D7A893C15D17F2FEB5D66228D355D40D79AEA5CA18BB87B15CBC670FE0C30 num_txs=62
+2026/10/09 07:05:39 level=info msg=finalize height=28 mode=adaptive_v1 hc=0.4982 hs=0.4979 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:39.677] Finalized block                              module=state height=28 num_txs_res=62 num_val_updates=0 block_app_hash=E5E5C5F06CC71651025012D9DAE03B0C48564F4E115FF4157F4EF1AF25B04B20 syncing_to_height=28
+I[2026-10-09|07:05:39.678] Committed state                              module=state height=28 block_app_hash=8D0D7A893C15D17F2FEB5D66228D355D40D79AEA5CA18BB87B15CBC670FE0C30
+I[2026-10-09|07:05:39.682] indexed block events                         module=txindex height=28
+I[2026-10-09|07:05:40.674] Timed out                                    module=consensus dur=989.61993ms height=29 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:40.754] Received proposal                            module=consensus proposal="Proposal{29/0 (7F4B7D4B8ED0BE79E6B752C24DB339E0DF6344BAD39ABD3E93C48824397A467B:1:E135469816ED, -1) F2A71CBC3F70 @ 2026-10-09T07:05:40.694264339Z}" proposer=0F206548D597F24C646A393D5803CE0460D1B17B
+I[2026-10-09|07:05:40.754] Received complete proposal block             module=consensus height=29 hash=7F4B7D4B8ED0BE79E6B752C24DB339E0DF6344BAD39ABD3E93C48824397A467B
+I[2026-10-09|07:05:40.877] Finalizing commit of block                   module=consensus height=29 hash=7F4B7D4B8ED0BE79E6B752C24DB339E0DF6344BAD39ABD3E93C48824397A467B root=E5E5C5F06CC71651025012D9DAE03B0C48564F4E115FF4157F4EF1AF25B04B20 num_txs=61
+2026/10/09 07:05:40 level=info msg=finalize height=29 mode=adaptive_v1 hc=0.4974 hs=0.4982 state=MEDIUM target_md_ms=1750 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:40.881] Finalized block                              module=state height=29 num_txs_res=61 num_val_updates=0 block_app_hash=C3EA94A917D3163E94F3E8B131DF74384D1F4194D192AB09A440E774377D1336 syncing_to_height=29
+I[2026-10-09|07:05:40.883] Committed state                              module=state height=29 block_app_hash=E5E5C5F06CC71651025012D9DAE03B0C48564F4E115FF4157F4EF1AF25B04B20
+I[2026-10-09|07:05:40.885] indexed block events                         module=txindex height=29
+I[2026-10-09|07:05:41.877] Timed out                                    module=consensus dur=990.927374ms height=30 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:41.967] Received proposal                            module=consensus proposal="Proposal{30/0 (98B820AE275E24DFE79F23EDDA990A5734AE62BCE2BB6A58FA040D60080DC5CD:1:91696AA9A5D9, -1) 7CE993234668 @ 2026-10-09T07:05:41.876749594Z}" proposer=1D1A02F60605A57D2A9B0C1CFC8F7418F3A0A2A1
+I[2026-10-09|07:05:41.967] Received complete proposal block             module=consensus height=30 hash=98B820AE275E24DFE79F23EDDA990A5734AE62BCE2BB6A58FA040D60080DC5CD
+I[2026-10-09|07:05:42.074] Finalizing commit of block                   module=consensus height=30 hash=98B820AE275E24DFE79F23EDDA990A5734AE62BCE2BB6A58FA040D60080DC5CD root=C3EA94A917D3163E94F3E8B131DF74384D1F4194D192AB09A440E774377D1336 num_txs=60
+2026/10/09 07:05:42 level=info msg=finalize height=30 mode=adaptive_v1 hc=0.4987 hs=0.4983 state=MEDIUM target_md_ms=1750 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:42.076] Finalized block                              module=state height=30 num_txs_res=60 num_val_updates=0 block_app_hash=4A7B4612A2BAF9C8AAAD445C18ECE06E6198F661D23FA1A951DDDE24534766AE syncing_to_height=30
+I[2026-10-09|07:05:42.077] Committed state                              module=state height=30 block_app_hash=C3EA94A917D3163E94F3E8B131DF74384D1F4194D192AB09A440E774377D1336
+I[2026-10-09|07:05:42.079] indexed block events                         module=txindex height=30
+I[2026-10-09|07:05:43.073] Timed out                                    module=consensus dur=994.621069ms height=31 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:43.104] Received proposal                            module=consensus proposal="Proposal{31/0 (9B951DB1A8FB4C4CC9F2619CF640DD668C27ED86D2B7B9759DEDC5F6ED860607:1:473DA03B2FBC, -1) 816AA86019A8 @ 2026-10-09T07:05:43.022126589Z}" proposer=2F7F2490DC880BE9F58876218A4DC8A572A656F7
+I[2026-10-09|07:05:43.104] Received complete proposal block             module=consensus height=31 hash=9B951DB1A8FB4C4CC9F2619CF640DD668C27ED86D2B7B9759DEDC5F6ED860607
+I[2026-10-09|07:05:43.192] Finalizing commit of block                   module=consensus height=31 hash=9B951DB1A8FB4C4CC9F2619CF640DD668C27ED86D2B7B9759DEDC5F6ED860607 root=4A7B4612A2BAF9C8AAAD445C18ECE06E6198F661D23FA1A951DDDE24534766AE num_txs=59
+2026/10/09 07:05:43 level=info msg=finalize height=31 mode=adaptive_v1 hc=0.4991 hs=0.4984 state=MEDIUM target_md_ms=1750 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:43.193] Finalized block                              module=state height=31 num_txs_res=59 num_val_updates=0 block_app_hash=8FC3B5F45ED19E31BC37EA49BD00FA7690A2CF6894ED8E8BFBD4351DF5B440C3 syncing_to_height=31
+I[2026-10-09|07:05:43.194] Committed state                              module=state height=31 block_app_hash=4A7B4612A2BAF9C8AAAD445C18ECE06E6198F661D23FA1A951DDDE24534766AE
+I[2026-10-09|07:05:43.195] indexed block events                         module=txindex height=31
+I[2026-10-09|07:05:44.192] Timed out                                    module=consensus dur=996.903221ms height=32 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:44.295] Received proposal                            module=consensus proposal="Proposal{32/0 (79AD32AF1C80035C8C0DF25D4591BA1867E47AF1CADD9D964689D0D6E5B91338:1:CAE616EB69F9, -1) A07CD764587D @ 2026-10-09T07:05:44.217524264Z}" proposer=3D485E4700A7B1B1A2F6AAB405C283E484082591
+I[2026-10-09|07:05:44.295] Received complete proposal block             module=consensus height=32 hash=79AD32AF1C80035C8C0DF25D4591BA1867E47AF1CADD9D964689D0D6E5B91338
+I[2026-10-09|07:05:44.396] Finalizing commit of block                   module=consensus height=32 hash=79AD32AF1C80035C8C0DF25D4591BA1867E47AF1CADD9D964689D0D6E5B91338 root=8FC3B5F45ED19E31BC37EA49BD00FA7690A2CF6894ED8E8BFBD4351DF5B440C3 num_txs=60
+2026/10/09 07:05:44 level=info msg=finalize height=32 mode=adaptive_v1 hc=0.4988 hs=0.4985 state=MEDIUM target_md_ms=1750 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:44.400] Finalized block                              module=state height=32 num_txs_res=60 num_val_updates=0 block_app_hash=C1F44F3BCFF2CB1F27D144C94C5712CA75821C35043995AF7CE56ABEB657AE41 syncing_to_height=32
+I[2026-10-09|07:05:44.401] Committed state                              module=state height=32 block_app_hash=8FC3B5F45ED19E31BC37EA49BD00FA7690A2CF6894ED8E8BFBD4351DF5B440C3
+I[2026-10-09|07:05:44.409] indexed block events                         module=txindex height=32
+I[2026-10-09|07:05:45.399] Timed out                                    module=consensus dur=989.905797ms height=33 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:45.401] Received proposal                            module=consensus proposal="Proposal{33/0 (4422C199CC29187855F34F155C2C212132B0E1BF2815E5C7BC451BF293900016:1:79FBF862C84A, -1) D268D49172E5 @ 2026-10-09T07:05:45.399675039Z}" proposer=6D23C168E632EEF4AAE1F61A771CDC04B429C7C1
+I[2026-10-09|07:05:45.401] Received complete proposal block             module=consensus height=33 hash=4422C199CC29187855F34F155C2C212132B0E1BF2815E5C7BC451BF293900016
+I[2026-10-09|07:05:45.605] Finalizing commit of block                   module=consensus height=33 hash=4422C199CC29187855F34F155C2C212132B0E1BF2815E5C7BC451BF293900016 root=C1F44F3BCFF2CB1F27D144C94C5712CA75821C35043995AF7CE56ABEB657AE41 num_txs=40
+2026/10/09 07:05:45 level=info msg=finalize height=33 mode=adaptive_v1 hc=0.4980 hs=0.4984 state=MEDIUM target_md_ms=1750 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:45.610] Finalized block                              module=state height=33 num_txs_res=40 num_val_updates=0 block_app_hash=7F9A21D40487EDBC26EA32B25326EEC35158B16BEBFCF1B88E7B9F3104423F8B syncing_to_height=33
+I[2026-10-09|07:05:45.612] Committed state                              module=state height=33 block_app_hash=C1F44F3BCFF2CB1F27D144C94C5712CA75821C35043995AF7CE56ABEB657AE41
+I[2026-10-09|07:05:45.618] indexed block events                         module=txindex height=33
+I[2026-10-09|07:05:46.607] Timed out                                    module=consensus dur=989.167872ms height=34 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:46.633] Received proposal                            module=consensus proposal="Proposal{34/0 (BCD4134D8074D5241152E77C1AC7E3C4ABC33969B8E566C0895D2607E7CF43E1:1:6B151564EB94, -1) EC1C3FF20423 @ 2026-10-09T07:05:46.605555468Z}" proposer=7388FB1DA789FB589A2510A7A3BA5F4740991971
+I[2026-10-09|07:05:46.633] Received complete proposal block             module=consensus height=34 hash=BCD4134D8074D5241152E77C1AC7E3C4ABC33969B8E566C0895D2607E7CF43E1
+I[2026-10-09|07:05:46.756] Finalizing commit of block                   module=consensus height=34 hash=BCD4134D8074D5241152E77C1AC7E3C4ABC33969B8E566C0895D2607E7CF43E1 root=7F9A21D40487EDBC26EA32B25326EEC35158B16BEBFCF1B88E7B9F3104423F8B num_txs=1
+2026/10/09 07:05:46 level=info msg=finalize height=34 mode=adaptive_v1 hc=0.4981 hs=0.4986 state=MEDIUM target_md_ms=1750 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:46.758] Finalized block                              module=state height=34 num_txs_res=1 num_val_updates=0 block_app_hash=612C66ED48703A31980C5D3AFA4323E3E8F4A9594F68D23B55AC9B12B40F35A7 syncing_to_height=34
+I[2026-10-09|07:05:46.758] Committed state                              module=state height=34 block_app_hash=7F9A21D40487EDBC26EA32B25326EEC35158B16BEBFCF1B88E7B9F3104423F8B
+I[2026-10-09|07:05:46.759] indexed block events                         module=txindex height=34
+I[2026-10-09|07:05:47.756] Timed out                                    module=consensus dur=995.554369ms height=35 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:47.813] Received proposal                            module=consensus proposal="Proposal{35/0 (EDAABF5E0F30D7075F46E2DFD3862B4A4979480B4C39BDCDD46E41733FC9B9E4:1:14926F53F2DC, -1) 8F642F23F61A @ 2026-10-09T07:05:47.782114536Z}" proposer=AB4C1AEF48655D62D946CE6BF7C6BF2E4F60E446
+I[2026-10-09|07:05:47.813] Received complete proposal block             module=consensus height=35 hash=EDAABF5E0F30D7075F46E2DFD3862B4A4979480B4C39BDCDD46E41733FC9B9E4
+I[2026-10-09|07:05:47.917] Finalizing commit of block                   module=consensus height=35 hash=EDAABF5E0F30D7075F46E2DFD3862B4A4979480B4C39BDCDD46E41733FC9B9E4 root=612C66ED48703A31980C5D3AFA4323E3E8F4A9594F68D23B55AC9B12B40F35A7 num_txs=1
+2026/10/09 07:05:47 level=info msg=finalize height=35 mode=adaptive_v1 hc=0.4976 hs=0.4984 state=MEDIUM target_md_ms=1750 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:47.920] Finalized block                              module=state height=35 num_txs_res=1 num_val_updates=0 block_app_hash=43D4E4924FF3FAD00CA87AC674B966E7403339D41DC26A7AAA2EDA9BCCA25DF9 syncing_to_height=35
+I[2026-10-09|07:05:47.921] Committed state                              module=state height=35 block_app_hash=612C66ED48703A31980C5D3AFA4323E3E8F4A9594F68D23B55AC9B12B40F35A7
+I[2026-10-09|07:05:47.922] indexed block events                         module=txindex height=35
+I[2026-10-09|07:05:48.917] Timed out                                    module=consensus dur=993.960317ms height=36 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:49.010] Received proposal                            module=consensus proposal="Proposal{36/0 (9F14FCBDE762F813A62DE296CF4B3D2DE7D7D2F49FC9C4FB9CD67341CEB6C631:1:0091340932E7, -1) E2AD42A28699 @ 2026-10-09T07:05:48.942045856Z}" proposer=0F206548D597F24C646A393D5803CE0460D1B17B
+I[2026-10-09|07:05:49.010] Received complete proposal block             module=consensus height=36 hash=9F14FCBDE762F813A62DE296CF4B3D2DE7D7D2F49FC9C4FB9CD67341CEB6C631
+I[2026-10-09|07:05:49.122] Finalizing commit of block                   module=consensus height=36 hash=9F14FCBDE762F813A62DE296CF4B3D2DE7D7D2F49FC9C4FB9CD67341CEB6C631 root=43D4E4924FF3FAD00CA87AC674B966E7403339D41DC26A7AAA2EDA9BCCA25DF9 num_txs=1
+2026/10/09 07:05:49 level=info msg=finalize height=36 mode=adaptive_v1 hc=0.4785 hs=0.4942 state=MEDIUM target_md_ms=1740 target_prec_ms=870 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:49.126] Finalized block                              module=state height=36 num_txs_res=1 num_val_updates=0 block_app_hash=332D93C29693E796BA0DE21D4742EB200881D0DF9437876AB274590DF433EEEB syncing_to_height=36
+I[2026-10-09|07:05:49.128] Committed state                              module=state height=36 block_app_hash=43D4E4924FF3FAD00CA87AC674B966E7403339D41DC26A7AAA2EDA9BCCA25DF9
+I[2026-10-09|07:05:49.130] indexed block events                         module=txindex height=36
+I[2026-10-09|07:05:50.123] Timed out                                    module=consensus dur=990.658037ms height=37 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:50.216] Received proposal                            module=consensus proposal="Proposal{37/0 (3C3B464B879FD66D7DC50C663ED60EE9E86F9B6C9765E8A387B7DB28FE1BAF33:1:93682D59C173, -1) F8366D6ECE3D @ 2026-10-09T07:05:50.125172989Z}" proposer=1D1A02F60605A57D2A9B0C1CFC8F7418F3A0A2A1
+I[2026-10-09|07:05:50.216] Received complete proposal block             module=consensus height=37 hash=3C3B464B879FD66D7DC50C663ED60EE9E86F9B6C9765E8A387B7DB28FE1BAF33
+I[2026-10-09|07:05:50.327] Finalizing commit of block                   module=consensus height=37 hash=3C3B464B879FD66D7DC50C663ED60EE9E86F9B6C9765E8A387B7DB28FE1BAF33 root=332D93C29693E796BA0DE21D4742EB200881D0DF9437876AB274590DF433EEEB num_txs=1
+2026/10/09 07:05:50 level=info msg=finalize height=37 mode=adaptive_v1 hc=0.4779 hs=0.4900 state=MEDIUM target_md_ms=1730 target_prec_ms=860 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:50.329] Finalized block                              module=state height=37 num_txs_res=1 num_val_updates=0 block_app_hash=362E589B8E5B7497AA6F08289AC5F7C6C48A445DFF13EA551F297E9D53223B7F syncing_to_height=37
+I[2026-10-09|07:05:50.329] Committed state                              module=state height=37 block_app_hash=332D93C29693E796BA0DE21D4742EB200881D0DF9437876AB274590DF433EEEB
+I[2026-10-09|07:05:50.332] indexed block events                         module=txindex height=37
+I[2026-10-09|07:05:51.327] Timed out                                    module=consensus dur=995.172076ms height=38 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:51.336] Received proposal                            module=consensus proposal="Proposal{38/0 (0A46F990B9E458801E04AA54EDEC9BED80A2136CC06C4651B66DB439B238F0A1:1:FBE6A68339F1, -1) 0BA692814245 @ 2026-10-09T07:05:51.279861143Z}" proposer=2F7F2490DC880BE9F58876218A4DC8A572A656F7
+I[2026-10-09|07:05:51.336] Received complete proposal block             module=consensus height=38 hash=0A46F990B9E458801E04AA54EDEC9BED80A2136CC06C4651B66DB439B238F0A1
+I[2026-10-09|07:05:51.436] Finalizing commit of block                   module=consensus height=38 hash=0A46F990B9E458801E04AA54EDEC9BED80A2136CC06C4651B66DB439B238F0A1 root=362E589B8E5B7497AA6F08289AC5F7C6C48A445DFF13EA551F297E9D53223B7F num_txs=1
+2026/10/09 07:05:51 level=info msg=finalize height=38 mode=adaptive_v1 hc=0.4774 hs=0.4859 state=MEDIUM target_md_ms=1710 target_prec_ms=860 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:51.441] Finalized block                              module=state height=38 num_txs_res=1 num_val_updates=0 block_app_hash=6CC5F1E535998B0BB19BE00EA522C4054AD133CB2A7F50CC15BE9E52684AEEAA syncing_to_height=38
+I[2026-10-09|07:05:51.443] Committed state                              module=state height=38 block_app_hash=362E589B8E5B7497AA6F08289AC5F7C6C48A445DFF13EA551F297E9D53223B7F
+I[2026-10-09|07:05:51.446] indexed block events                         module=txindex height=38
+I[2026-10-09|07:05:52.438] Timed out                                    module=consensus dur=989.917639ms height=39 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:52.466] Received proposal                            module=consensus proposal="Proposal{39/0 (9C1ED82FA5A45FE1F022534EED518407335C28D97038A57FB58AA74698A4EF87:1:34D5165BC94B, -1) 54E950B86F82 @ 2026-10-09T07:05:52.438657604Z}" proposer=3D485E4700A7B1B1A2F6AAB405C283E484082591
+I[2026-10-09|07:05:52.466] Received complete proposal block             module=consensus height=39 hash=9C1ED82FA5A45FE1F022534EED518407335C28D97038A57FB58AA74698A4EF87
+I[2026-10-09|07:05:52.556] Finalizing commit of block                   module=consensus height=39 hash=9C1ED82FA5A45FE1F022534EED518407335C28D97038A57FB58AA74698A4EF87 root=6CC5F1E535998B0BB19BE00EA522C4054AD133CB2A7F50CC15BE9E52684AEEAA num_txs=1
+2026/10/09 07:05:52 level=info msg=finalize height=39 mode=adaptive_v1 hc=0.4770 hs=0.4817 state=MEDIUM target_md_ms=1700 target_prec_ms=850 effective_md_ms=1740 effective_prec_ms=870 update_decided=false effective_from=0
+I[2026-10-09|07:05:52.558] Finalized block                              module=state height=39 num_txs_res=1 num_val_updates=0 block_app_hash=9308A21DB88553EA0692D2BD2DD23522DFB43F966327B3B7B69D3D9EA60E5955 syncing_to_height=39
+I[2026-10-09|07:05:52.558] Committed state                              module=state height=39 block_app_hash=6CC5F1E535998B0BB19BE00EA522C4054AD133CB2A7F50CC15BE9E52684AEEAA
+I[2026-10-09|07:05:52.559] indexed block events                         module=txindex height=39
+I[2026-10-09|07:05:53.556] Timed out                                    module=consensus dur=996.662998ms height=40 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:53.559] Received proposal                            module=consensus proposal="Proposal{40/0 (965767F022EF3EBD5B69678081E85036206046697F41443BDB5918D4B2D9AE94:1:DCF92BA89BAF, -1) BCAA131DB58E @ 2026-10-09T07:05:53.557470091Z}" proposer=6D23C168E632EEF4AAE1F61A771CDC04B429C7C1
+I[2026-10-09|07:05:53.560] Received complete proposal block             module=consensus height=40 hash=965767F022EF3EBD5B69678081E85036206046697F41443BDB5918D4B2D9AE94
+I[2026-10-09|07:05:53.747] Finalizing commit of block                   module=consensus height=40 hash=965767F022EF3EBD5B69678081E85036206046697F41443BDB5918D4B2D9AE94 root=9308A21DB88553EA0692D2BD2DD23522DFB43F966327B3B7B69D3D9EA60E5955 num_txs=1
+2026/10/09 07:05:53 level=info msg=finalize height=40 mode=adaptive_v1 hc=0.4763 hs=0.4774 state=MEDIUM target_md_ms=1690 target_prec_ms=850 effective_md_ms=1740 effective_prec_ms=870 update_decided=true effective_from=41
+I[2026-10-09|07:05:53.748] Finalized block                              module=state height=40 num_txs_res=1 num_val_updates=0 block_app_hash=205BEEFBA61824795A2AC15A164A5EE2496B930CCA484FC66DCC7D4E2DF4800A syncing_to_height=40
+I[2026-10-09|07:05:53.749] Committed state                              module=state height=40 block_app_hash=9308A21DB88553EA0692D2BD2DD23522DFB43F966327B3B7B69D3D9EA60E5955
+I[2026-10-09|07:05:53.750] indexed block events                         module=txindex height=40
+I[2026-10-09|07:05:54.747] Timed out                                    module=consensus dur=997.506894ms height=41 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:54.786] Received proposal                            module=consensus proposal="Proposal{41/0 (0EDF49B5AB03DB823CA333C8D71BA730B2CA344552BFA54D90A654B111886A7F:1:006812005181, -1) 4B1AB383F355 @ 2026-10-09T07:05:54.675516985Z}" proposer=7388FB1DA789FB589A2510A7A3BA5F4740991971
+I[2026-10-09|07:05:54.786] Received complete proposal block             module=consensus height=41 hash=0EDF49B5AB03DB823CA333C8D71BA730B2CA344552BFA54D90A654B111886A7F
+I[2026-10-09|07:05:54.877] Finalizing commit of block                   module=consensus height=41 hash=0EDF49B5AB03DB823CA333C8D71BA730B2CA344552BFA54D90A654B111886A7F root=205BEEFBA61824795A2AC15A164A5EE2496B930CCA484FC66DCC7D4E2DF4800A num_txs=1
+2026/10/09 07:05:54 level=info msg=finalize height=41 mode=adaptive_v1 hc=0.4758 hs=0.4769 state=MEDIUM target_md_ms=1690 target_prec_ms=850 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:05:54.879] Finalized block                              module=state height=41 num_txs_res=1 num_val_updates=0 block_app_hash=4B96DF3BB5D7CEEFB768B8CA94B031D8ECF34C0CD81EB8D61BE4070C4D5F4517 syncing_to_height=41
+I[2026-10-09|07:05:54.879] Committed state                              module=state height=41 block_app_hash=205BEEFBA61824795A2AC15A164A5EE2496B930CCA484FC66DCC7D4E2DF4800A
+I[2026-10-09|07:05:54.880] indexed block events                         module=txindex height=41
+I[2026-10-09|07:05:55.878] Timed out                                    module=consensus dur=997.285214ms height=42 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:55.963] Received proposal                            module=consensus proposal="Proposal{42/0 (5C381578E5AF5822FE61628104DE0296A84DFD742CC2CE59348A2B7E5309AD1B:1:F01D8F18CC6A, -1) 9A60675D0BCA @ 2026-10-09T07:05:55.890854759Z}" proposer=AB4C1AEF48655D62D946CE6BF7C6BF2E4F60E446
+I[2026-10-09|07:05:55.963] Received complete proposal block             module=consensus height=42 hash=5C381578E5AF5822FE61628104DE0296A84DFD742CC2CE59348A2B7E5309AD1B
+I[2026-10-09|07:05:56.065] Finalizing commit of block                   module=consensus height=42 hash=5C381578E5AF5822FE61628104DE0296A84DFD742CC2CE59348A2B7E5309AD1B root=4B96DF3BB5D7CEEFB768B8CA94B031D8ECF34C0CD81EB8D61BE4070C4D5F4517 num_txs=1
+2026/10/09 07:05:56 level=info msg=finalize height=42 mode=adaptive_v1 hc=0.4751 hs=0.4763 state=MEDIUM target_md_ms=1690 target_prec_ms=850 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:05:56.066] Finalized block                              module=state height=42 num_txs_res=1 num_val_updates=0 block_app_hash=2D4E10045A743D9A2BA8C40EE7286FBFA6397C87D7690883CB593BD9FEC197E6 syncing_to_height=42
+I[2026-10-09|07:05:56.067] Committed state                              module=state height=42 block_app_hash=4B96DF3BB5D7CEEFB768B8CA94B031D8ECF34C0CD81EB8D61BE4070C4D5F4517
+I[2026-10-09|07:05:56.071] indexed block events                         module=txindex height=42
+I[2026-10-09|07:05:57.065] Timed out                                    module=consensus dur=993.158578ms height=43 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:57.096] Received proposal                            module=consensus proposal="Proposal{43/0 (B1F4146684F4950195C5B3B0037D2C6094CB91814D607C4F778DF71381BCD4C4:1:C329391EF572, -1) 8FE20F54A2B1 @ 2026-10-09T07:05:57.083517887Z}" proposer=0F206548D597F24C646A393D5803CE0460D1B17B
+I[2026-10-09|07:05:57.096] Received complete proposal block             module=consensus height=43 hash=B1F4146684F4950195C5B3B0037D2C6094CB91814D607C4F778DF71381BCD4C4
+I[2026-10-09|07:05:57.268] Finalizing commit of block                   module=consensus height=43 hash=B1F4146684F4950195C5B3B0037D2C6094CB91814D607C4F778DF71381BCD4C4 root=2D4E10045A743D9A2BA8C40EE7286FBFA6397C87D7690883CB593BD9FEC197E6 num_txs=1
+2026/10/09 07:05:57 level=info msg=finalize height=43 mode=adaptive_v1 hc=0.4745 hs=0.4757 state=MEDIUM target_md_ms=1690 target_prec_ms=840 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:05:57.269] Finalized block                              module=state height=43 num_txs_res=1 num_val_updates=0 block_app_hash=870FF4398BD0A2C1EC5BF4E6CE8214E63466940008FE155B86024BDE1B2C8884 syncing_to_height=43
+I[2026-10-09|07:05:57.270] Committed state                              module=state height=43 block_app_hash=2D4E10045A743D9A2BA8C40EE7286FBFA6397C87D7690883CB593BD9FEC197E6
+I[2026-10-09|07:05:57.270] indexed block events                         module=txindex height=43
+I[2026-10-09|07:05:58.261] Received proposal                            module=consensus proposal="Proposal{44/0 (8BC97FCDEEFF82703FB636810512CF82B4E7AD3BE678B22C8DDCD184221F19B4:1:9363203D1248, -1) D78612F7622A @ 2026-10-09T07:05:58.220591776Z}" proposer=1D1A02F60605A57D2A9B0C1CFC8F7418F3A0A2A1
+I[2026-10-09|07:05:58.261] Received complete proposal block             module=consensus height=44 hash=8BC97FCDEEFF82703FB636810512CF82B4E7AD3BE678B22C8DDCD184221F19B4
+I[2026-10-09|07:05:58.269] Timed out                                    module=consensus dur=997.2786ms height=44 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:58.378] Finalizing commit of block                   module=consensus height=44 hash=8BC97FCDEEFF82703FB636810512CF82B4E7AD3BE678B22C8DDCD184221F19B4 root=870FF4398BD0A2C1EC5BF4E6CE8214E63466940008FE155B86024BDE1B2C8884 num_txs=1
+2026/10/09 07:05:58 level=info msg=finalize height=44 mode=adaptive_v1 hc=0.4737 hs=0.4751 state=MEDIUM target_md_ms=1690 target_prec_ms=840 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:05:58.381] Finalized block                              module=state height=44 num_txs_res=1 num_val_updates=0 block_app_hash=B1B7C6A80F5442771E04C046588B46E44B8FE0CC8EA8E215362C8B3164D76E46 syncing_to_height=44
+I[2026-10-09|07:05:58.381] Committed state                              module=state height=44 block_app_hash=870FF4398BD0A2C1EC5BF4E6CE8214E63466940008FE155B86024BDE1B2C8884
+I[2026-10-09|07:05:58.383] indexed block events                         module=txindex height=44
+I[2026-10-09|07:05:59.379] Timed out                                    module=consensus dur=995.008915ms height=45 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:05:59.466] Received proposal                            module=consensus proposal="Proposal{45/0 (87D8B2145E8D562E47EE66CD9F41B8E273AAE1D4096BC6402CFE581F6963D079:1:84D984184E82, -1) 3D9EF53122AC @ 2026-10-09T07:05:59.37328539Z}" proposer=2F7F2490DC880BE9F58876218A4DC8A572A656F7
+I[2026-10-09|07:05:59.466] Received complete proposal block             module=consensus height=45 hash=87D8B2145E8D562E47EE66CD9F41B8E273AAE1D4096BC6402CFE581F6963D079
+I[2026-10-09|07:05:59.536] Finalizing commit of block                   module=consensus height=45 hash=87D8B2145E8D562E47EE66CD9F41B8E273AAE1D4096BC6402CFE581F6963D079 root=B1B7C6A80F5442771E04C046588B46E44B8FE0CC8EA8E215362C8B3164D76E46 num_txs=1
+2026/10/09 07:05:59 level=info msg=finalize height=45 mode=adaptive_v1 hc=0.4730 hs=0.4744 state=MEDIUM target_md_ms=1690 target_prec_ms=840 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:05:59.540] Finalized block                              module=state height=45 num_txs_res=1 num_val_updates=0 block_app_hash=C512A9D59BD243D0002D3B7EF6E5247FE59DCC32D149B3CCE900EE21E635BA27 syncing_to_height=45
+I[2026-10-09|07:05:59.542] Committed state                              module=state height=45 block_app_hash=B1B7C6A80F5442771E04C046588B46E44B8FE0CC8EA8E215362C8B3164D76E46
+I[2026-10-09|07:05:59.544] indexed block events                         module=txindex height=45
+I[2026-10-09|07:06:00.538] Timed out                                    module=consensus dur=992.094261ms height=46 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:06:00.585] Received proposal                            module=consensus proposal="Proposal{46/0 (DAB3F013EE5B65F8E0216DAF06AB1D6734D832D07C1D9096600EA802AA991761:1:CFD9D76195D6, -1) EE15BC1EAA42 @ 2026-10-09T07:06:00.52720292Z}" proposer=3D485E4700A7B1B1A2F6AAB405C283E484082591
+I[2026-10-09|07:06:00.585] Received complete proposal block             module=consensus height=46 hash=DAB3F013EE5B65F8E0216DAF06AB1D6734D832D07C1D9096600EA802AA991761
+I[2026-10-09|07:06:00.689] Finalizing commit of block                   module=consensus height=46 hash=DAB3F013EE5B65F8E0216DAF06AB1D6734D832D07C1D9096600EA802AA991761 root=C512A9D59BD243D0002D3B7EF6E5247FE59DCC32D149B3CCE900EE21E635BA27 num_txs=1
+2026/10/09 07:06:00 level=info msg=finalize height=46 mode=adaptive_v1 hc=0.4730 hs=0.4739 state=MEDIUM target_md_ms=1680 target_prec_ms=840 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:06:00.692] Finalized block                              module=state height=46 num_txs_res=1 num_val_updates=0 block_app_hash=5F1A32C493F5220CAC8F2D78326B3F354AE0C12ED4D5E09E37005331CA107F07 syncing_to_height=46
+I[2026-10-09|07:06:00.693] Committed state                              module=state height=46 block_app_hash=C512A9D59BD243D0002D3B7EF6E5247FE59DCC32D149B3CCE900EE21E635BA27
+I[2026-10-09|07:06:00.696] indexed block events                         module=txindex height=46
+I[2026-10-09|07:06:01.690] Timed out                                    module=consensus dur=994.415977ms height=47 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:06:01.692] Received proposal                            module=consensus proposal="Proposal{47/0 (2E8FD978AA13EFDD8E632D20F66D3FC03818E79D971C7A4B39849BC96DFFC957:1:578BA1DED68A, -1) D2DF126B5916 @ 2026-10-09T07:06:01.691283096Z}" proposer=6D23C168E632EEF4AAE1F61A771CDC04B429C7C1
+I[2026-10-09|07:06:01.692] Received complete proposal block             module=consensus height=47 hash=2E8FD978AA13EFDD8E632D20F66D3FC03818E79D971C7A4B39849BC96DFFC957
+I[2026-10-09|07:06:01.900] Finalizing commit of block                   module=consensus height=47 hash=2E8FD978AA13EFDD8E632D20F66D3FC03818E79D971C7A4B39849BC96DFFC957 root=5F1A32C493F5220CAC8F2D78326B3F354AE0C12ED4D5E09E37005331CA107F07 num_txs=1
+2026/10/09 07:06:01 level=info msg=finalize height=47 mode=adaptive_v1 hc=0.4723 hs=0.4733 state=MEDIUM target_md_ms=1680 target_prec_ms=840 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:06:01.902] Finalized block                              module=state height=47 num_txs_res=1 num_val_updates=0 block_app_hash=E194391D130C94E95705AAAA233C029CC870975881EDCD08DA253E2C60E59A6F syncing_to_height=47
+I[2026-10-09|07:06:01.903] Committed state                              module=state height=47 block_app_hash=5F1A32C493F5220CAC8F2D78326B3F354AE0C12ED4D5E09E37005331CA107F07
+I[2026-10-09|07:06:01.904] indexed block events                         module=txindex height=47
+I[2026-10-09|07:06:02.901] Timed out                                    module=consensus dur=995.228152ms height=48 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:06:02.934] Received proposal                            module=consensus proposal="Proposal{48/0 (E82C021A9BEA375123464C0EBB287CA6C11EF2171C23959454270A5F63AEEA85:1:40D914BE1C54, -1) AFEF210D1058 @ 2026-10-09T07:06:02.825617802Z}" proposer=7388FB1DA789FB589A2510A7A3BA5F4740991971
+I[2026-10-09|07:06:02.934] Received complete proposal block             module=consensus height=48 hash=E82C021A9BEA375123464C0EBB287CA6C11EF2171C23959454270A5F63AEEA85
+I[2026-10-09|07:06:03.018] Finalizing commit of block                   module=consensus height=48 hash=E82C021A9BEA375123464C0EBB287CA6C11EF2171C23959454270A5F63AEEA85 root=E194391D130C94E95705AAAA233C029CC870975881EDCD08DA253E2C60E59A6F num_txs=1
+2026/10/09 07:06:03 level=info msg=finalize height=48 mode=adaptive_v1 hc=0.4716 hs=0.4727 state=MEDIUM target_md_ms=1680 target_prec_ms=840 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:06:03.023] Finalized block                              module=state height=48 num_txs_res=1 num_val_updates=0 block_app_hash=96C11944D539FAA34CC5CC53BAF3ED0DD00D93C20A2AEE0256CC236C7428A6C1 syncing_to_height=48
+I[2026-10-09|07:06:03.024] Committed state                              module=state height=48 block_app_hash=E194391D130C94E95705AAAA233C029CC870975881EDCD08DA253E2C60E59A6F
+I[2026-10-09|07:06:03.027] indexed block events                         module=txindex height=48
+I[2026-10-09|07:06:04.018] Timed out                                    module=consensus dur=989.797942ms height=49 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:06:04.115] Received proposal                            module=consensus proposal="Proposal{49/0 (5D51E335311A75899E4CC884E6981F04666481C55300281C91D088337D6B6958:1:CB19156069AD, -1) 26EBBCDDF0C8 @ 2026-10-09T07:06:04.032117755Z}" proposer=AB4C1AEF48655D62D946CE6BF7C6BF2E4F60E446
+I[2026-10-09|07:06:04.115] Received complete proposal block             module=consensus height=49 hash=5D51E335311A75899E4CC884E6981F04666481C55300281C91D088337D6B6958
+I[2026-10-09|07:06:04.217] Finalizing commit of block                   module=consensus height=49 hash=5D51E335311A75899E4CC884E6981F04666481C55300281C91D088337D6B6958 root=96C11944D539FAA34CC5CC53BAF3ED0DD00D93C20A2AEE0256CC236C7428A6C1 num_txs=1
+2026/10/09 07:06:04 level=info msg=finalize height=49 mode=adaptive_v1 hc=0.4709 hs=0.4722 state=MEDIUM target_md_ms=1680 target_prec_ms=840 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:06:04.222] Finalized block                              module=state height=49 num_txs_res=1 num_val_updates=0 block_app_hash=B66D54F57330F246EB7980ED25780A55B7894D2EEFB5E30C99ADE53E08BD7FE2 syncing_to_height=49
+I[2026-10-09|07:06:04.223] Committed state                              module=state height=49 block_app_hash=96C11944D539FAA34CC5CC53BAF3ED0DD00D93C20A2AEE0256CC236C7428A6C1
+I[2026-10-09|07:06:04.228] indexed block events                         module=txindex height=49
+I[2026-10-09|07:06:05.217] Timed out                                    module=consensus dur=987.873216ms height=50 round=0 step=RoundStepNewHeight
+I[2026-10-09|07:06:05.253] Received proposal                            module=consensus proposal="Proposal{50/0 (99C44BC19F8C069221F9B48292794191D7F5A6EB05589C863948303028AB3D5D:1:F632DAC4DEC2, -1) B7EAFF318282 @ 2026-10-09T07:06:05.155309896Z}" proposer=0F206548D597F24C646A393D5803CE0460D1B17B
+I[2026-10-09|07:06:05.253] Received complete proposal block             module=consensus height=50 hash=99C44BC19F8C069221F9B48292794191D7F5A6EB05589C863948303028AB3D5D
+I[2026-10-09|07:06:05.361] Finalizing commit of block                   module=consensus height=50 hash=99C44BC19F8C069221F9B48292794191D7F5A6EB05589C863948303028AB3D5D root=B66D54F57330F246EB7980ED25780A55B7894D2EEFB5E30C99ADE53E08BD7FE2 num_txs=1
+2026/10/09 07:06:05 level=info msg=finalize height=50 mode=adaptive_v1 hc=0.4700 hs=0.4716 state=MEDIUM target_md_ms=1680 target_prec_ms=840 effective_md_ms=1690 effective_prec_ms=850 update_decided=false effective_from=0
+I[2026-10-09|07:06:05.362] Finalized block                              module=state height=50 num_txs_res=1 num_val_updates=0 block_app_hash=2B9AA32C8E45A8B1BA534DD41D26CE56ABC12550BF24731F889276E30D924371 syncing_to_height=50
+I[2026-10-09|07:06:05.362] Committed state                              module=state height=50 block_app_hash=B66D54F57330F246EB7980ED25780A55B7894D2EEFB5E30C99ADE53E08BD7FE2
+I[2026-10-09|07:06:05.363] indexed block events                         module=txindex height=50
+I[2026-10-09|07:06:05.999] Ensure peers                                 module=pex numOutPeers=2 numInPeers=4 numDialing=0 numToDial=8
+I[2026-10-09|07:06:05.999] We need more addresses. Sending pexRequest to random peer module=pex peer="Peer{MConn{127.0.0.1:26759} f1eabf3e180f76c13d9d5ee1731ba4fa0a2f5cfd out}"
+I[2026-10-09|07:06:05.999] No addresses to dial. Falling back to seeds  module=pex 

@@ -1,0 +1,81 @@
+{
+  "tool": "traffic_generator.py",
+  "seed": 1,
+  "phases": [
+    [
+      0.0,
+      3.0,
+      100
+    ],
+    [
+      3.0,
+      6.0,
+      500
+    ]
+  ],
+  "duration_s": 6.0,
+  "max_in_flight": 200,
+  "peak_in_flight": 6,
+  "tx_size_bytes": 250,
+  "endpoint": "/broadcast_tx_async",
+  "target_validators": [
+    "http://127.0.0.1:29998"
+  ],
+  "start_epoch_scheduled": 1792388616.0,
+  "start_time_actual": 1792388604.7040215,
+  "end_time_actual": 1792388623.4920304,
+  "log_csv": "/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/clock_diagnostics/20261015T211400Z/formal_rate_mock/r3.csv",
+  "stats": {
+    "attempted": 1505,
+    "http_200": 1505,
+    "http_other": 0,
+    "errors": 0,
+    "skipped_max_in_flight": 0,
+    "missed_schedule_slots": 295,
+    "scheduled_slots": 1800,
+    "missed_at_phase_entry": 0,
+    "missed_at_deadline_check": 270,
+    "missed_after_semaphore_wait": 25
+  },
+  "missed_slots_by_phase": [
+    {
+      "phase_index": 0,
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "target_tps": 100,
+      "missed_slots": 7
+    },
+    {
+      "phase_index": 1,
+      "start_s": 3.0,
+      "end_s": 6.0,
+      "target_tps": 500,
+      "missed_slots": 288
+    }
+  ],
+  "phase_entry_diagnostics": [
+    {
+      "phase_index": 0,
+      "entry_monotonic_lateness_s": 0.008084269997198135,
+      "entry_to_first_check_s": 0.001940692018251866,
+      "slot_interval_s": 0.01
+    },
+    {
+      "phase_index": 1,
+      "entry_monotonic_lateness_s": 0.0015166730154305696,
+      "entry_to_first_check_s": 0.0019315389799885452,
+      "slot_interval_s": 0.002
+    }
+  ],
+  "t0_monotonic": 153992.495959,
+  "t0_source": "runner",
+  "t0_mapping_skew_s": 0.7089236358588096,
+  "schedule_lag": {
+    "count": 1505,
+    "mean_s": 1.4926457109634552,
+    "median_s": 1.492539,
+    "p95_s": 1.4937216,
+    "p99_s": 1.49477872,
+    "max_s": 1.503456
+  }
+}

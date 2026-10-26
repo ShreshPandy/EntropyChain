@@ -1,0 +1,11 @@
+2026-10-22T13:04:34.89772537Z epoch=1792674274.092 target=native FAULT_APPLIED packet_loss_pct=20 validator=5 tcp_ports=26761 chains=INPUT,OUTPUT
+2026-10-22T13:04:34.164036112Z epoch=1792674274.167 target=native FAULT_APPLIED packet_loss_pct=20 validator=6 tcp_ports=26762 chains=INPUT,OUTPUT
+validator-5: ACTIVE packet-loss rules on tcp port 26761
+validator-6: ACTIVE packet-loss rules on tcp port 26762
+validator-5 dropped_pkts=0
+validator-6 dropped_pkts=0
+2026-10-22T13:04:39.331255267Z epoch=1792674279.334 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=2 dropped_pkts_while_active=0
+2026-10-22T13:04:39.439786955Z epoch=1792674279.443 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=2 dropped_pkts_while_active=0
+validator-5: NO chaos rules active (clean)
+validator-6: NO chaos rules active (clean)
+SELFTEST PASS (rule installation/removal verified; live packet drops are NOT established by this preflight)

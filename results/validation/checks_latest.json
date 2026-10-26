@@ -1,0 +1,50 @@
+{
+  "generated_utc": "2026-10-20T01:14:22Z",
+  "checks": [
+    {
+      "name": "gofmt",
+      "status": "PASS",
+      "detail": "no unformatted files"
+    },
+    {
+      "name": "go vet",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "go build",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "go test",
+      "status": "PASS",
+      "detail": "ok  \tgithub.com/example/entropychain/cmd/controlserver\t0.019s"
+    },
+    {
+      "name": "go mod verify",
+      "status": "PASS",
+      "detail": "all modules verified"
+    },
+    {
+      "name": "python tests",
+      "status": "PASS",
+      "detail": "OK"
+    },
+    {
+      "name": "consistency",
+      "status": "PASS",
+      "detail": "CONSISTENCY PASS"
+    },
+    {
+      "name": "docker compose config",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "docker image build",
+      "status": "PASS",
+      "detail": "#18 DONE 0.1s"
+    }
+  ]
+}

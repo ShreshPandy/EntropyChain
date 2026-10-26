@@ -1,0 +1,23 @@
+2026-10-22T13:47:39.849212787Z epoch=1792676859.852 target=native SCHEDULE start_epoch=1792676874 fault_start_s=100 fault_end_s=150 loss_pct=20 validators=[5 6]
+2026-10-22T13:47:39.859755154Z epoch=1792676859.862 target=native MAPPING t0_epoch=1792676874 t0_mono=6219.785911 source=shared bracket_s=NA (schedule waits use CLOCK_MONOTONIC)
+2026-10-22T13:47:39.885256968Z epoch=1792676859.888 target=native TIMING wait_start now_epoch=1792676859.866450316 target_epoch=1792676974
+2026-10-22T13:49:34.26711951Z epoch=1792676974.029 target=native TIMING wait_start_done now_epoch=1792676974.006725290 lateness_s=0.018 mono=6319.786003 lateness_mono_s=0.000092 mono_rel_t0_s=100.000092
+2026-10-22T13:49:34.40683227Z epoch=1792676974.045 target=native TIMING apply_begin now_epoch=1792676974.034009458
+2026-10-22T13:49:34.151594771Z epoch=1792676974.155 target=native FAULT_APPLIED packet_loss_pct=20 validator=5 tcp_ports=26761,44744,48534,54402,56354 chains=INPUT,OUTPUT
+2026-10-22T13:49:34.239468087Z epoch=1792676974.242 target=native FAULT_APPLIED packet_loss_pct=20 validator=6 tcp_ports=26762,48582,52652,58432 chains=INPUT,OUTPUT
+2026-10-22T13:49:34.268619104Z epoch=1792676974.271 target=native TIMING apply_done now_epoch=1792676974.260721637 mono=6320.042413 mono_rel_t0_s=100.256502
+2026-10-22T13:49:34.293816030Z epoch=1792676974.297 target=native TIMING wait_end now_epoch=1792676974.275802677 target_epoch=1792677024
+2026-10-22T13:50:24.27953037Z epoch=1792677024.032 target=native TIMING wait_end_done now_epoch=1792677024.005802217 lateness_s=0.019 mono=6369.786076 lateness_mono_s=0.000165 mono_rel_t0_s=150.000165
+2026-10-22T13:50:24.44817563Z epoch=1792677024.048 target=native TIMING remove_begin now_epoch=1792677024.036175937
+2026-10-22T13:50:24.167396636Z epoch=1792677024.170 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=2 dropped_pkts_while_active=6216
+2026-10-22T13:50:24.289209703Z epoch=1792677024.292 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=2 dropped_pkts_while_active=7984
+2026-10-22T13:50:24.314766470Z epoch=1792677024.317 target=native TIMING remove_done now_epoch=1792677024.307757033 mono=6370.089564 mono_rel_t0_s=150.303653
+2026-10-22T13:50:24.355579213Z epoch=1792677024.358 target=native FAULT_WINDOW_VERIFIED validators=[5 6] positive_drops=true cleanup=clean
+2026-10-22T13:51:53.569926853Z epoch=1792677113.572 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=0 dropped_pkts_while_active=0
+2026-10-22T13:51:53.569926853Z epoch=1792677113.572 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=0 dropped_pkts_while_active=0
+2026-10-22T13:51:53.614078093Z epoch=1792677113.616 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=0 dropped_pkts_while_active=0
+2026-10-22T13:51:53.614078093Z epoch=1792677113.616 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=0 dropped_pkts_while_active=0
+2026-10-22T13:51:53.833948398Z epoch=1792677113.836 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=0 dropped_pkts_while_active=0
+2026-10-22T13:51:53.833948398Z epoch=1792677113.836 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=0 dropped_pkts_while_active=0
+2026-10-22T13:51:53.875885403Z epoch=1792677113.878 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=0 dropped_pkts_while_active=0
+2026-10-22T13:51:53.875885403Z epoch=1792677113.878 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=0 dropped_pkts_while_active=0

@@ -1,0 +1,23 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V1 3 heights lack RPC verification",
+    "V4 110 scheduled slot(s) missed"
+  ],
+  "warnings": [
+    "6840 duplicate committed transactions",
+    "mempool peak 5002 >= 50% of 5000 cap"
+  ],
+  "fault_actual": {
+    "applied_epoch": 1792406935.061,
+    "removed_epoch": 1792406985.497,
+    "offset_start_s": 101.06100010871887,
+    "offset_end_s": 151.49699997901917,
+    "offset_start_mono_s": 101.419358,
+    "offset_end_mono_s": 151.389451,
+    "timing_basis": "monotonic"
+  },
+  "run_class": "pilot",
+  "mode": "fixed"
+}

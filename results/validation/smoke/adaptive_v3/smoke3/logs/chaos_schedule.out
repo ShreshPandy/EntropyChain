@@ -1,0 +1,7 @@
+2026-10-10T04:23:08.433Z epoch=1791606188.440 target=native SCHEDULE start_epoch=1791606193 fault_start_s=10 fault_end_s=20 loss_pct=20 validators=[5 6]
+2026-10-10T04:23:23.181Z epoch=1791606203.186 target=native FAULT_APPLIED packet_loss_pct=20 validator=5 tcp_ports=26761 chains=INPUT,OUTPUT
+2026-10-10T04:23:23.335Z epoch=1791606203.338 target=native FAULT_APPLIED packet_loss_pct=20 validator=6 tcp_ports=26762,40142,42606,47356,49256,60298 chains=INPUT,OUTPUT
+2026-10-10T04:23:33.246Z epoch=1791606213.250 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=2 dropped_pkts_while_active=2070
+2026-10-10T04:23:33.325Z epoch=1791606213.331 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=2 dropped_pkts_while_active=1791
+validator-5: NO chaos rules active (clean)
+validator-6: NO chaos rules active (clean)

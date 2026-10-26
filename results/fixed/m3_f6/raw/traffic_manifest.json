@@ -1,0 +1,147 @@
+{
+  "tool": "traffic_generator.py",
+  "seed": 4,
+  "phases": [
+    [
+      0.0,
+      100.0,
+      100
+    ],
+    [
+      100.0,
+      150.0,
+      500
+    ],
+    [
+      150.0,
+      220.0,
+      100
+    ]
+  ],
+  "duration_s": 220.0,
+  "max_in_flight": 200,
+  "peak_in_flight": 10,
+  "tx_size_bytes": 250,
+  "endpoint": "/broadcast_tx_async",
+  "target_validators": [
+    "http://127.0.0.1:26657",
+    "http://127.0.0.1:26658",
+    "http://127.0.0.1:26659",
+    "http://127.0.0.1:26660",
+    "http://127.0.0.1:26661",
+    "http://127.0.0.1:26662",
+    "http://127.0.0.1:26663"
+  ],
+  "start_epoch_scheduled": 1792676075.0,
+  "start_time_actual": 1792676060.545422,
+  "end_time_actual": 1792676294.983229,
+  "log_csv": "/home/priyansh/EntropyChain/results/fixed/m3_f6/raw/traffic_send_log.csv",
+  "stats": {
+    "attempted": 42000,
+    "http_200": 42000,
+    "http_other": 0,
+    "errors": 0,
+    "skipped_max_in_flight": 0,
+    "missed_schedule_slots": 0,
+    "scheduled_slots": 42000,
+    "missed_at_phase_entry": 0,
+    "missed_at_deadline_check": 0,
+    "missed_after_semaphore_wait": 0
+  },
+  "missed_slots_by_phase": [
+    {
+      "phase_index": 0,
+      "start_s": 0.0,
+      "end_s": 100.0,
+      "target_tps": 100,
+      "missed_slots": 0
+    },
+    {
+      "phase_index": 1,
+      "start_s": 100.0,
+      "end_s": 150.0,
+      "target_tps": 500,
+      "missed_slots": 0
+    },
+    {
+      "phase_index": 2,
+      "start_s": 150.0,
+      "end_s": 220.0,
+      "target_tps": 100,
+      "missed_slots": 0
+    }
+  ],
+  "phase_entry_diagnostics": [
+    {
+      "phase_index": 0,
+      "entry_monotonic_lateness_s": 0.0005759160003435682,
+      "entry_to_first_check_s": 8.944599994720193e-05,
+      "slot_interval_s": 0.02,
+      "slots_per_tick": 2
+    },
+    {
+      "phase_index": 1,
+      "entry_monotonic_lateness_s": 9.326400049758377e-05,
+      "entry_to_first_check_s": 0.0001329949991486501,
+      "slot_interval_s": 0.02,
+      "slots_per_tick": 10
+    },
+    {
+      "phase_index": 2,
+      "entry_monotonic_lateness_s": 2.4769997253315523e-06,
+      "entry_to_first_check_s": 4.0937000449048355e-05,
+      "slot_interval_s": 0.02,
+      "slots_per_tick": 2
+    }
+  ],
+  "t0_monotonic": 5420.785911,
+  "t0_source": "runner",
+  "t0_mapping_skew_s": 2.1617870515910909e-07,
+  "schedule_mode": "tick",
+  "tick_ms": 20.0,
+  "tick_timing": {
+    "release_lateness_s": {
+      "count": 11000,
+      "mean_s": 0.001067946118874302,
+      "median_s": 0.000988142500318645,
+      "p95_s": 0.0020539980996545637,
+      "p99_s": 0.002225245419422208,
+      "max_s": 0.002859959000488743
+    },
+    "burst_duration_s": {
+      "count": 11000,
+      "mean_s": 8.758024954708658e-05,
+      "median_s": 7.186550010374049e-05,
+      "p95_s": 0.00017182189967570593,
+      "p99_s": 0.0002798935504506518,
+      "max_s": 0.0010943010001938092
+    }
+  },
+  "slot_scheduler_diagnostics": {
+    "deadline_wake_lateness_s": {
+      "count": 0,
+      "mean_s": null,
+      "median_s": null,
+      "p95_s": null,
+      "p99_s": null,
+      "max_s": null
+    },
+    "decision_processing_s": {
+      "count": 0,
+      "mean_s": null,
+      "median_s": null,
+      "p95_s": null,
+      "p99_s": null,
+      "max_s": null
+    },
+    "missed_deadline_events": []
+  },
+  "schedule_lag": {
+    "count": 42000,
+    "mean_s": 0.001662897976190476,
+    "median_s": 0.00151,
+    "p95_s": 0.003276,
+    "p99_s": 0.004332,
+    "max_s": 0.007104
+  }
+}

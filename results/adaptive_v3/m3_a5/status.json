@@ -1,0 +1,1 @@
+{"stage": "complete", "updated_utc": "2026-10-22T13:18:51Z", "mode": "adaptive_v3", "run_id": "m3_a5", "run_class": "research", "seed": 3, "planned_duration_s": 220, "fault_planned": 1, "validators_ready": 7, "tick_ms": 20, "t0_epoch": 1792674891, "start_height": 3, "ready_utc": "2026-10-22T13:14:36Z", "t0_mono_s": 4236.785911, "end_height": 205, "valid": true}

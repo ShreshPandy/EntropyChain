@@ -1,0 +1,1 @@
+entropychain-node: chain lifecycle guard: REFUSING to resume this database: controller configuration differs (database created with mode=adaptive_v3 config_hash=a1eb51a6b838; now mode=fixed config_hash=091a3298aef2). Replaying it would produce a different AppHash. Resume with the ORIGINAL mode/config, or create a FRESH experiment home.

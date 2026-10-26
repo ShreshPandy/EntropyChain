@@ -1,0 +1,29 @@
+{
+  "chain_ids": [
+    "entropychain-testbed-1"
+  ],
+  "validators_checked": 7,
+  "catching_up": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "cometbft_version": "1.0.1",
+  "decisions": [],
+  "checked_heights": [
+    1,
+    37
+  ],
+  "feature_params_node0": {
+    "vote_extensions_enable_height": "1",
+    "pbts_enable_height": "1"
+  },
+  "updates_seen_total": 0,
+  "baseline_no_updates": true,
+  "result": "PASS",
+  "generated_utc": "2026-10-06T06:09:09Z"
+}

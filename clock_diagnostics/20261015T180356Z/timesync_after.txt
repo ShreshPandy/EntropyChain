@@ -1,0 +1,12 @@
+LinkNTPServers=
+SystemNTPServers=
+RuntimeNTPServers=
+FallbackNTPServers=ntp.ubuntu.com
+ServerName=ntp.ubuntu.com
+ServerAddress=185.125.190.58
+RootDistanceMaxUSec=5s
+PollIntervalMinUSec=32s
+PollIntervalMaxUSec=34min 8s
+PollIntervalUSec=32s
+NTPMessage={ Leap=0, Version=4, Mode=4, Stratum=2, Precision=-25, RootDelay=7.843ms, RootDispersion=1.022ms, Reference=1D586304, OriginateTimestamp=Thu 2026-10-15 18:16:23 UTC, ReceiveTimestamp=Thu 2026-10-15 18:16:24 UTC, TransmitTimestamp=Thu 2026-10-15 18:16:24 UTC, DestinationTimestamp=Thu 2026-10-15 18:16:23 UTC, Ignored=no, PacketCount=507, Jitter=50.584ms }
+Frequency=-2783590

@@ -1,0 +1,1439 @@
+{
+  "tool": "verify_tier1.py",
+  "hosts": [
+    "http://127.0.0.1:26657",
+    "http://127.0.0.1:26658",
+    "http://127.0.0.1:26659",
+    "http://127.0.0.1:26660",
+    "http://127.0.0.1:26661",
+    "http://127.0.0.1:26662",
+    "http://127.0.0.1:26663"
+  ],
+  "failures": [],
+  "decisions": [
+    {
+      "decision_height": 1,
+      "returned_ns": [
+        570000000,
+        290000000
+      ],
+      "previous_effective_ns": [
+        1000000000,
+        500000000
+      ],
+      "effective_at_H_ns": [
+        [
+          1000000000,
+          500000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          570000000,
+          290000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          570000000,
+          290000000
+        ],
+        "http://127.0.0.1:26658": [
+          570000000,
+          290000000
+        ],
+        "http://127.0.0.1:26659": [
+          570000000,
+          290000000
+        ],
+        "http://127.0.0.1:26660": [
+          570000000,
+          290000000
+        ],
+        "http://127.0.0.1:26661": [
+          570000000,
+          290000000
+        ],
+        "http://127.0.0.1:26662": [
+          570000000,
+          290000000
+        ],
+        "http://127.0.0.1:26663": [
+          570000000,
+          290000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 11,
+      "returned_ns": [
+        640000000,
+        320000000
+      ],
+      "previous_effective_ns": [
+        570000000,
+        290000000
+      ],
+      "effective_at_H_ns": [
+        [
+          570000000,
+          290000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          640000000,
+          320000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          640000000,
+          320000000
+        ],
+        "http://127.0.0.1:26658": [
+          640000000,
+          320000000
+        ],
+        "http://127.0.0.1:26659": [
+          640000000,
+          320000000
+        ],
+        "http://127.0.0.1:26660": [
+          640000000,
+          320000000
+        ],
+        "http://127.0.0.1:26661": [
+          640000000,
+          320000000
+        ],
+        "http://127.0.0.1:26662": [
+          640000000,
+          320000000
+        ],
+        "http://127.0.0.1:26663": [
+          640000000,
+          320000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 12,
+      "returned_ns": [
+        690000000,
+        350000000
+      ],
+      "previous_effective_ns": [
+        640000000,
+        320000000
+      ],
+      "effective_at_H_ns": [
+        [
+          640000000,
+          320000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          690000000,
+          350000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          690000000,
+          350000000
+        ],
+        "http://127.0.0.1:26658": [
+          690000000,
+          350000000
+        ],
+        "http://127.0.0.1:26659": [
+          690000000,
+          350000000
+        ],
+        "http://127.0.0.1:26660": [
+          690000000,
+          350000000
+        ],
+        "http://127.0.0.1:26661": [
+          690000000,
+          350000000
+        ],
+        "http://127.0.0.1:26662": [
+          690000000,
+          350000000
+        ],
+        "http://127.0.0.1:26663": [
+          690000000,
+          350000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 13,
+      "returned_ns": [
+        740000000,
+        370000000
+      ],
+      "previous_effective_ns": [
+        690000000,
+        350000000
+      ],
+      "effective_at_H_ns": [
+        [
+          690000000,
+          350000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          740000000,
+          370000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          740000000,
+          370000000
+        ],
+        "http://127.0.0.1:26658": [
+          740000000,
+          370000000
+        ],
+        "http://127.0.0.1:26659": [
+          740000000,
+          370000000
+        ],
+        "http://127.0.0.1:26660": [
+          740000000,
+          370000000
+        ],
+        "http://127.0.0.1:26661": [
+          740000000,
+          370000000
+        ],
+        "http://127.0.0.1:26662": [
+          740000000,
+          370000000
+        ],
+        "http://127.0.0.1:26663": [
+          740000000,
+          370000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 14,
+      "returned_ns": [
+        800000000,
+        400000000
+      ],
+      "previous_effective_ns": [
+        740000000,
+        370000000
+      ],
+      "effective_at_H_ns": [
+        [
+          740000000,
+          370000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          800000000,
+          400000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          800000000,
+          400000000
+        ],
+        "http://127.0.0.1:26658": [
+          800000000,
+          400000000
+        ],
+        "http://127.0.0.1:26659": [
+          800000000,
+          400000000
+        ],
+        "http://127.0.0.1:26660": [
+          800000000,
+          400000000
+        ],
+        "http://127.0.0.1:26661": [
+          800000000,
+          400000000
+        ],
+        "http://127.0.0.1:26662": [
+          800000000,
+          400000000
+        ],
+        "http://127.0.0.1:26663": [
+          800000000,
+          400000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 16,
+      "returned_ns": [
+        890000000,
+        440000000
+      ],
+      "previous_effective_ns": [
+        800000000,
+        400000000
+      ],
+      "effective_at_H_ns": [
+        [
+          800000000,
+          400000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          890000000,
+          440000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          890000000,
+          440000000
+        ],
+        "http://127.0.0.1:26658": [
+          890000000,
+          440000000
+        ],
+        "http://127.0.0.1:26659": [
+          890000000,
+          440000000
+        ],
+        "http://127.0.0.1:26660": [
+          890000000,
+          440000000
+        ],
+        "http://127.0.0.1:26661": [
+          890000000,
+          440000000
+        ],
+        "http://127.0.0.1:26662": [
+          890000000,
+          440000000
+        ],
+        "http://127.0.0.1:26663": [
+          890000000,
+          440000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 18,
+      "returned_ns": [
+        970000000,
+        480000000
+      ],
+      "previous_effective_ns": [
+        890000000,
+        440000000
+      ],
+      "effective_at_H_ns": [
+        [
+          890000000,
+          440000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          970000000,
+          480000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          970000000,
+          480000000
+        ],
+        "http://127.0.0.1:26658": [
+          970000000,
+          480000000
+        ],
+        "http://127.0.0.1:26659": [
+          970000000,
+          480000000
+        ],
+        "http://127.0.0.1:26660": [
+          970000000,
+          480000000
+        ],
+        "http://127.0.0.1:26661": [
+          970000000,
+          480000000
+        ],
+        "http://127.0.0.1:26662": [
+          970000000,
+          480000000
+        ],
+        "http://127.0.0.1:26663": [
+          970000000,
+          480000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 20,
+      "returned_ns": [
+        1020000000,
+        510000000
+      ],
+      "previous_effective_ns": [
+        970000000,
+        480000000
+      ],
+      "effective_at_H_ns": [
+        [
+          970000000,
+          480000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          1020000000,
+          510000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          1020000000,
+          510000000
+        ],
+        "http://127.0.0.1:26658": [
+          1020000000,
+          510000000
+        ],
+        "http://127.0.0.1:26659": [
+          1020000000,
+          510000000
+        ],
+        "http://127.0.0.1:26660": [
+          1020000000,
+          510000000
+        ],
+        "http://127.0.0.1:26661": [
+          1020000000,
+          510000000
+        ],
+        "http://127.0.0.1:26662": [
+          1020000000,
+          510000000
+        ],
+        "http://127.0.0.1:26663": [
+          1020000000,
+          510000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 26,
+      "returned_ns": [
+        1070000000,
+        540000000
+      ],
+      "previous_effective_ns": [
+        1020000000,
+        510000000
+      ],
+      "effective_at_H_ns": [
+        [
+          1020000000,
+          510000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          1070000000,
+          540000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          1070000000,
+          540000000
+        ],
+        "http://127.0.0.1:26658": [
+          1070000000,
+          540000000
+        ],
+        "http://127.0.0.1:26659": [
+          1070000000,
+          540000000
+        ],
+        "http://127.0.0.1:26660": [
+          1070000000,
+          540000000
+        ],
+        "http://127.0.0.1:26661": [
+          1070000000,
+          540000000
+        ],
+        "http://127.0.0.1:26662": [
+          1070000000,
+          540000000
+        ],
+        "http://127.0.0.1:26663": [
+          1070000000,
+          540000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 41,
+      "returned_ns": [
+        1660000000,
+        830000000
+      ],
+      "previous_effective_ns": [
+        1070000000,
+        540000000
+      ],
+      "effective_at_H_ns": [
+        [
+          1070000000,
+          540000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          1660000000,
+          830000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          1660000000,
+          830000000
+        ],
+        "http://127.0.0.1:26658": [
+          1660000000,
+          830000000
+        ],
+        "http://127.0.0.1:26659": [
+          1660000000,
+          830000000
+        ],
+        "http://127.0.0.1:26660": [
+          1660000000,
+          830000000
+        ],
+        "http://127.0.0.1:26661": [
+          1660000000,
+          830000000
+        ],
+        "http://127.0.0.1:26662": [
+          1660000000,
+          830000000
+        ],
+        "http://127.0.0.1:26663": [
+          1660000000,
+          830000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 42,
+      "returned_ns": [
+        1930000000,
+        960000000
+      ],
+      "previous_effective_ns": [
+        1660000000,
+        830000000
+      ],
+      "effective_at_H_ns": [
+        [
+          1660000000,
+          830000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          1930000000,
+          960000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          1930000000,
+          960000000
+        ],
+        "http://127.0.0.1:26658": [
+          1930000000,
+          960000000
+        ],
+        "http://127.0.0.1:26659": [
+          1930000000,
+          960000000
+        ],
+        "http://127.0.0.1:26660": [
+          1930000000,
+          960000000
+        ],
+        "http://127.0.0.1:26661": [
+          1930000000,
+          960000000
+        ],
+        "http://127.0.0.1:26662": [
+          1930000000,
+          960000000
+        ],
+        "http://127.0.0.1:26663": [
+          1930000000,
+          960000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 43,
+      "returned_ns": [
+        2150000000,
+        1080000000
+      ],
+      "previous_effective_ns": [
+        1930000000,
+        960000000
+      ],
+      "effective_at_H_ns": [
+        [
+          1930000000,
+          960000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          2150000000,
+          1080000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          2150000000,
+          1080000000
+        ],
+        "http://127.0.0.1:26658": [
+          2150000000,
+          1080000000
+        ],
+        "http://127.0.0.1:26659": [
+          2150000000,
+          1080000000
+        ],
+        "http://127.0.0.1:26660": [
+          2150000000,
+          1080000000
+        ],
+        "http://127.0.0.1:26661": [
+          2150000000,
+          1080000000
+        ],
+        "http://127.0.0.1:26662": [
+          2150000000,
+          1080000000
+        ],
+        "http://127.0.0.1:26663": [
+          2150000000,
+          1080000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 44,
+      "returned_ns": [
+        2310000000,
+        1150000000
+      ],
+      "previous_effective_ns": [
+        2150000000,
+        1080000000
+      ],
+      "effective_at_H_ns": [
+        [
+          2150000000,
+          1080000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          2310000000,
+          1150000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          2310000000,
+          1150000000
+        ],
+        "http://127.0.0.1:26658": [
+          2310000000,
+          1150000000
+        ],
+        "http://127.0.0.1:26659": [
+          2310000000,
+          1150000000
+        ],
+        "http://127.0.0.1:26660": [
+          2310000000,
+          1150000000
+        ],
+        "http://127.0.0.1:26661": [
+          2310000000,
+          1150000000
+        ],
+        "http://127.0.0.1:26662": [
+          2310000000,
+          1150000000
+        ],
+        "http://127.0.0.1:26663": [
+          2310000000,
+          1150000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 45,
+      "returned_ns": [
+        2410000000,
+        1210000000
+      ],
+      "previous_effective_ns": [
+        2310000000,
+        1150000000
+      ],
+      "effective_at_H_ns": [
+        [
+          2310000000,
+          1150000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          2410000000,
+          1210000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          2410000000,
+          1210000000
+        ],
+        "http://127.0.0.1:26658": [
+          2410000000,
+          1210000000
+        ],
+        "http://127.0.0.1:26659": [
+          2410000000,
+          1210000000
+        ],
+        "http://127.0.0.1:26660": [
+          2410000000,
+          1210000000
+        ],
+        "http://127.0.0.1:26661": [
+          2410000000,
+          1210000000
+        ],
+        "http://127.0.0.1:26662": [
+          2410000000,
+          1210000000
+        ],
+        "http://127.0.0.1:26663": [
+          2410000000,
+          1210000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 46,
+      "returned_ns": [
+        2480000000,
+        1240000000
+      ],
+      "previous_effective_ns": [
+        2410000000,
+        1210000000
+      ],
+      "effective_at_H_ns": [
+        [
+          2410000000,
+          1210000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          2480000000,
+          1240000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          2480000000,
+          1240000000
+        ],
+        "http://127.0.0.1:26658": [
+          2480000000,
+          1240000000
+        ],
+        "http://127.0.0.1:26659": [
+          2480000000,
+          1240000000
+        ],
+        "http://127.0.0.1:26660": [
+          2480000000,
+          1240000000
+        ],
+        "http://127.0.0.1:26661": [
+          2480000000,
+          1240000000
+        ],
+        "http://127.0.0.1:26662": [
+          2480000000,
+          1240000000
+        ],
+        "http://127.0.0.1:26663": [
+          2480000000,
+          1240000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 47,
+      "returned_ns": [
+        2530000000,
+        1270000000
+      ],
+      "previous_effective_ns": [
+        2480000000,
+        1240000000
+      ],
+      "effective_at_H_ns": [
+        [
+          2480000000,
+          1240000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          2530000000,
+          1270000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          2530000000,
+          1270000000
+        ],
+        "http://127.0.0.1:26658": [
+          2530000000,
+          1270000000
+        ],
+        "http://127.0.0.1:26659": [
+          2530000000,
+          1270000000
+        ],
+        "http://127.0.0.1:26660": [
+          2530000000,
+          1270000000
+        ],
+        "http://127.0.0.1:26661": [
+          2530000000,
+          1270000000
+        ],
+        "http://127.0.0.1:26662": [
+          2530000000,
+          1270000000
+        ],
+        "http://127.0.0.1:26663": [
+          2530000000,
+          1270000000
+        ]
+      },
+      "pass": true
+    },
+    {
+      "decision_height": 49,
+      "returned_ns": [
+        2590000000,
+        1300000000
+      ],
+      "previous_effective_ns": [
+        2530000000,
+        1270000000
+      ],
+      "effective_at_H_ns": [
+        [
+          2530000000,
+          1270000000
+        ]
+      ],
+      "effective_at_H_plus_1_ns": [
+        [
+          2590000000,
+          1300000000
+        ]
+      ],
+      "H_still_previous": true,
+      "H_plus_1_equals_returned": true,
+      "all_validators_agree_at_H_plus_1": true,
+      "per_validator_at_H_plus_1": {
+        "http://127.0.0.1:26657": [
+          2590000000,
+          1300000000
+        ],
+        "http://127.0.0.1:26658": [
+          2590000000,
+          1300000000
+        ],
+        "http://127.0.0.1:26659": [
+          2590000000,
+          1300000000
+        ],
+        "http://127.0.0.1:26660": [
+          2590000000,
+          1300000000
+        ],
+        "http://127.0.0.1:26661": [
+          2590000000,
+          1300000000
+        ],
+        "http://127.0.0.1:26662": [
+          2590000000,
+          1300000000
+        ],
+        "http://127.0.0.1:26663": [
+          2590000000,
+          1300000000
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "per_height": [
+    {
+      "height": 1,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        570000000,
+        290000000
+      ]
+    },
+    {
+      "height": 2,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 3,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 4,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 5,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 6,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 7,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 8,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 9,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 10,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 11,
+      "rpc_effective_message_delay_ns": 570000000,
+      "rpc_effective_precision_ns": 290000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        640000000,
+        320000000
+      ]
+    },
+    {
+      "height": 12,
+      "rpc_effective_message_delay_ns": 640000000,
+      "rpc_effective_precision_ns": 320000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        690000000,
+        350000000
+      ]
+    },
+    {
+      "height": 13,
+      "rpc_effective_message_delay_ns": 690000000,
+      "rpc_effective_precision_ns": 350000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        740000000,
+        370000000
+      ]
+    },
+    {
+      "height": 14,
+      "rpc_effective_message_delay_ns": 740000000,
+      "rpc_effective_precision_ns": 370000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        800000000,
+        400000000
+      ]
+    },
+    {
+      "height": 15,
+      "rpc_effective_message_delay_ns": 800000000,
+      "rpc_effective_precision_ns": 400000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 16,
+      "rpc_effective_message_delay_ns": 800000000,
+      "rpc_effective_precision_ns": 400000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        890000000,
+        440000000
+      ]
+    },
+    {
+      "height": 17,
+      "rpc_effective_message_delay_ns": 890000000,
+      "rpc_effective_precision_ns": 440000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 18,
+      "rpc_effective_message_delay_ns": 890000000,
+      "rpc_effective_precision_ns": 440000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        970000000,
+        480000000
+      ]
+    },
+    {
+      "height": 19,
+      "rpc_effective_message_delay_ns": 970000000,
+      "rpc_effective_precision_ns": 480000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 20,
+      "rpc_effective_message_delay_ns": 970000000,
+      "rpc_effective_precision_ns": 480000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        1020000000,
+        510000000
+      ]
+    },
+    {
+      "height": 21,
+      "rpc_effective_message_delay_ns": 1020000000,
+      "rpc_effective_precision_ns": 510000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 22,
+      "rpc_effective_message_delay_ns": 1020000000,
+      "rpc_effective_precision_ns": 510000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 23,
+      "rpc_effective_message_delay_ns": 1020000000,
+      "rpc_effective_precision_ns": 510000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 24,
+      "rpc_effective_message_delay_ns": 1020000000,
+      "rpc_effective_precision_ns": 510000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 25,
+      "rpc_effective_message_delay_ns": 1020000000,
+      "rpc_effective_precision_ns": 510000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 26,
+      "rpc_effective_message_delay_ns": 1020000000,
+      "rpc_effective_precision_ns": 510000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        1070000000,
+        540000000
+      ]
+    },
+    {
+      "height": 27,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 28,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 29,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 30,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 31,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 32,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 33,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 34,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 35,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 36,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 37,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 38,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 39,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 40,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 41,
+      "rpc_effective_message_delay_ns": 1070000000,
+      "rpc_effective_precision_ns": 540000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        1660000000,
+        830000000
+      ]
+    },
+    {
+      "height": 42,
+      "rpc_effective_message_delay_ns": 1660000000,
+      "rpc_effective_precision_ns": 830000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        1930000000,
+        960000000
+      ]
+    },
+    {
+      "height": 43,
+      "rpc_effective_message_delay_ns": 1930000000,
+      "rpc_effective_precision_ns": 960000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        2150000000,
+        1080000000
+      ]
+    },
+    {
+      "height": 44,
+      "rpc_effective_message_delay_ns": 2150000000,
+      "rpc_effective_precision_ns": 1080000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        2310000000,
+        1150000000
+      ]
+    },
+    {
+      "height": 45,
+      "rpc_effective_message_delay_ns": 2310000000,
+      "rpc_effective_precision_ns": 1150000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        2410000000,
+        1210000000
+      ]
+    },
+    {
+      "height": 46,
+      "rpc_effective_message_delay_ns": 2410000000,
+      "rpc_effective_precision_ns": 1210000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        2480000000,
+        1240000000
+      ]
+    },
+    {
+      "height": 47,
+      "rpc_effective_message_delay_ns": 2480000000,
+      "rpc_effective_precision_ns": 1240000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        2530000000,
+        1270000000
+      ]
+    },
+    {
+      "height": 48,
+      "rpc_effective_message_delay_ns": 2530000000,
+      "rpc_effective_precision_ns": 1270000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 49,
+      "rpc_effective_message_delay_ns": 2530000000,
+      "rpc_effective_precision_ns": 1270000000,
+      "all_validators_agree": true,
+      "update_returned": true,
+      "decision_returned_ns": [
+        2590000000,
+        1300000000
+      ]
+    },
+    {
+      "height": 50,
+      "rpc_effective_message_delay_ns": 2590000000,
+      "rpc_effective_precision_ns": 1300000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    }
+  ],
+  "chain_ids": [
+    "entropychain-testbed-1"
+  ],
+  "cometbft_version": [
+    "1.0.1"
+  ],
+  "catching_up": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "latest_heights": [
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51
+  ],
+  "verified_range": [
+    1,
+    50
+  ],
+  "requested_from_height": 1,
+  "anchor": "genesis-state (height 1)",
+  "updates_seen_total": 17,
+  "decisions_checked": 17,
+  "decisions_passed": 17,
+  "result": "PASS",
+  "generated_utc": "2026-10-09T07:07:14Z"
+}

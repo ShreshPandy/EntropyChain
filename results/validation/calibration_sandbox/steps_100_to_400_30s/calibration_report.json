@@ -1,0 +1,90 @@
+{
+  "environment_note": "measured on the machine that ran this script; re-run on the target host before authoritative experiments",
+  "steps": [
+    {
+      "target_tps": 100,
+      "attempts": 3000,
+      "http_200": 3000,
+      "http_failures_or_skips": 0,
+      "failure_rate": 0.0,
+      "committed_txs_in_window": 3000,
+      "committed_over_accepted": 1.0,
+      "max_block_interval_s": 1.2102,
+      "mean_block_interval_s": 1.1539061224489797,
+      "mempool_peak_txs": 130,
+      "mempool_cap": 5000,
+      "sustainable": true
+    },
+    {
+      "target_tps": 150,
+      "attempts": 4500,
+      "http_200": 4500,
+      "http_failures_or_skips": 0,
+      "failure_rate": 0.0,
+      "committed_txs_in_window": 4500,
+      "committed_over_accepted": 1.0,
+      "max_block_interval_s": 1.2321,
+      "mean_block_interval_s": 1.1568020833333332,
+      "mempool_peak_txs": 194,
+      "mempool_cap": 5000,
+      "sustainable": true
+    },
+    {
+      "target_tps": 200,
+      "attempts": 6000,
+      "http_200": 6000,
+      "http_failures_or_skips": 0,
+      "failure_rate": 0.0,
+      "committed_txs_in_window": 6000,
+      "committed_over_accepted": 1.0,
+      "max_block_interval_s": 1.3032,
+      "mean_block_interval_s": 1.1877212765957446,
+      "mempool_peak_txs": 280,
+      "mempool_cap": 5000,
+      "sustainable": true
+    },
+    {
+      "target_tps": 250,
+      "attempts": 7500,
+      "http_200": 7500,
+      "http_failures_or_skips": 0,
+      "failure_rate": 0.0,
+      "committed_txs_in_window": 7500,
+      "committed_over_accepted": 1.0,
+      "max_block_interval_s": 1.2682,
+      "mean_block_interval_s": 1.1869702127659574,
+      "mempool_peak_txs": 339,
+      "mempool_cap": 5000,
+      "sustainable": true
+    },
+    {
+      "target_tps": 300,
+      "attempts": 9000,
+      "http_200": 9000,
+      "http_failures_or_skips": 0,
+      "failure_rate": 0.0,
+      "committed_txs_in_window": 9000,
+      "committed_over_accepted": 1.0,
+      "max_block_interval_s": 1.3883,
+      "mean_block_interval_s": 1.2022404255319148,
+      "mempool_peak_txs": 497,
+      "mempool_cap": 5000,
+      "sustainable": true
+    },
+    {
+      "target_tps": 400,
+      "attempts": 12000,
+      "http_200": 12000,
+      "http_failures_or_skips": 0,
+      "failure_rate": 0.0,
+      "committed_txs_in_window": 12000,
+      "committed_over_accepted": 1.0,
+      "max_block_interval_s": 1.3594,
+      "mean_block_interval_s": 1.213095652173913,
+      "mempool_peak_txs": 646,
+      "mempool_cap": 5000,
+      "sustainable": true
+    }
+  ],
+  "max_sustainable_tps_measured": 400
+}

@@ -1,0 +1,90 @@
+{
+  "tool": "traffic_generator.py",
+  "seed": 1,
+  "phases": [
+    [
+      0.0,
+      30.0,
+      400
+    ]
+  ],
+  "duration_s": 30.0,
+  "max_in_flight": 200,
+  "peak_in_flight": 20,
+  "tx_size_bytes": 250,
+  "endpoint": "/broadcast_tx_async",
+  "target_validators": [
+    "http://127.0.0.1:26657",
+    "http://127.0.0.1:26658",
+    "http://127.0.0.1:26659",
+    "http://127.0.0.1:26660",
+    "http://127.0.0.1:26661",
+    "http://127.0.0.1:26662",
+    "http://127.0.0.1:26663"
+  ],
+  "start_epoch_scheduled": 1792408286.0,
+  "start_time_actual": 1792408272.656874,
+  "end_time_actual": 1792408316.0598881,
+  "log_csv": "/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/results/validation/calibration_20261019T110724Z/fixed/cal_400tps/raw/traffic_send_log.csv",
+  "stats": {
+    "attempted": 12000,
+    "http_200": 12000,
+    "http_other": 0,
+    "errors": 0,
+    "skipped_max_in_flight": 0,
+    "missed_schedule_slots": 0,
+    "scheduled_slots": 12000,
+    "missed_at_phase_entry": 0,
+    "missed_at_deadline_check": 0,
+    "missed_after_semaphore_wait": 0
+  },
+  "missed_slots_by_phase": [
+    {
+      "phase_index": 0,
+      "start_s": 0.0,
+      "end_s": 30.0,
+      "target_tps": 400,
+      "missed_slots": 0
+    }
+  ],
+  "phase_entry_diagnostics": [
+    {
+      "phase_index": 0,
+      "entry_monotonic_lateness_s": 0.015775118983583525,
+      "entry_to_first_check_s": 0.005384554009651765,
+      "slot_interval_s": 0.05,
+      "slots_per_tick": 20
+    }
+  ],
+  "t0_monotonic": 171242.814634,
+  "t0_source": "runner",
+  "t0_mapping_skew_s": 6.34434400126338e-07,
+  "schedule_mode": "tick",
+  "tick_ms": 50.0,
+  "tick_timing": {
+    "release_lateness_s": {
+      "count": 600,
+      "mean_s": 0.0010089642762128885,
+      "median_s": 0.0009313045011367649,
+      "p95_s": 0.0018619423470227047,
+      "p99_s": 0.0026913815306033907,
+      "max_s": 0.02116378498612903
+    },
+    "burst_duration_s": {
+      "count": 600,
+      "mean_s": 0.00047125901556379783,
+      "median_s": 0.0004043245135108009,
+      "p95_s": 0.000926800644083414,
+      "p99_s": 0.0013380632206099097,
+      "max_s": 0.0034683320263866335
+    }
+  },
+  "schedule_lag": {
+    "count": 12000,
+    "mean_s": 0.07242540774999999,
+    "median_s": 0.0632045,
+    "p95_s": 0.10013015,
+    "p99_s": 0.10428932000000002,
+    "max_s": 0.115674
+  }
+}

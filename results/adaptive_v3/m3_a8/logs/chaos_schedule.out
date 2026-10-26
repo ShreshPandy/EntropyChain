@@ -1,0 +1,17 @@
+2026-10-22T13:43:13.217341758Z epoch=1792676593.220 target=native SCHEDULE start_epoch=1792676608 fault_start_s=100 fault_end_s=150 loss_pct=20 validators=[5 6]
+2026-10-22T13:43:13.228615060Z epoch=1792676593.231 target=native MAPPING t0_epoch=1792676608 t0_mono=5953.785911 source=shared bracket_s=NA (schedule waits use CLOCK_MONOTONIC)
+2026-10-22T13:43:13.252774118Z epoch=1792676593.256 target=native TIMING wait_start now_epoch=1792676593.235335911 target_epoch=1792676708
+2026-10-22T13:45:08.25169724Z epoch=1792676708.027 target=native TIMING wait_start_done now_epoch=1792676708.005848969 lateness_s=0.016 mono=6053.785998 lateness_mono_s=0.000087 mono_rel_t0_s=100.000087
+2026-10-22T13:45:08.40779786Z epoch=1792676708.046 target=native TIMING apply_begin now_epoch=1792676708.030895836
+2026-10-22T13:45:08.138076104Z epoch=1792676708.140 target=native FAULT_APPLIED packet_loss_pct=20 validator=5 tcp_ports=26761,37530,38166,43878,49328,50778,57764 chains=INPUT,OUTPUT
+2026-10-22T13:45:08.218592737Z epoch=1792676708.221 target=native FAULT_APPLIED packet_loss_pct=20 validator=6 tcp_ports=26762,37520,38150,50774 chains=INPUT,OUTPUT
+2026-10-22T13:45:08.244710125Z epoch=1792676708.247 target=native TIMING apply_done now_epoch=1792676708.236858199 mono=6054.018533 mono_rel_t0_s=100.232622
+2026-10-22T13:45:08.269852653Z epoch=1792676708.273 target=native TIMING wait_end now_epoch=1792676708.251849697 target_epoch=1792676758
+2026-10-22T13:45:58.24624658Z epoch=1792676758.027 target=native TIMING wait_end_done now_epoch=1792676758.004778723 lateness_s=0.015 mono=6103.786037 lateness_mono_s=0.000126 mono_rel_t0_s=150.000126
+2026-10-22T13:45:58.38540612Z epoch=1792676758.041 target=native TIMING remove_begin now_epoch=1792676758.030803625
+2026-10-22T13:45:58.154472115Z epoch=1792676758.156 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=2 dropped_pkts_while_active=5864
+2026-10-22T13:45:58.260479120Z epoch=1792676758.263 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=2 dropped_pkts_while_active=6132
+2026-10-22T13:45:58.285130466Z epoch=1792676758.287 target=native TIMING remove_done now_epoch=1792676758.278009387 mono=6104.060208 mono_rel_t0_s=150.274297
+validator-5: NO chaos rules active (clean)
+validator-6: NO chaos rules active (clean)
+2026-10-22T13:45:58.324893322Z epoch=1792676758.327 target=native FAULT_WINDOW_VERIFIED validators=[5 6] positive_drops=true cleanup=clean

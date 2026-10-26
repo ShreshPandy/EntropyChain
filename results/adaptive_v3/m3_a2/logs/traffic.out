@@ -1,0 +1,15 @@
+>> startup_diagnostic event=before_session wall=1792657894.826105 monotonic=2198.185693 t0_epoch=1792657909.000000 t0_monotonic=2212.359589 t0_source=runner t0_mapping_skew_s=0.000001
+>> startup_diagnostic event=after_session wall=1792657894.826673 monotonic=2198.186264
+>> startup_diagnostic event=before_phase_wait phase=0 wall=1792657894.826689 monotonic=2198.186277 phase_start_epoch=1792657909.000000 wait_s=14.173312
+>> startup_diagnostic event=after_phase_wait phase=0 wall=1792657909.000004 monotonic=2212.359592 wall_lateness_s=0.000004 monotonic_lateness_s=0.000003
+>> phase 0 +0.0s..+100.0s target_tps=100
+>> phase_entry_diagnostic phase=0 phase_start=1792657909.000000 phase_end=1792658009.000000 entry_now=1792657909.000004 entry_elapsed_monotonic=0.000003 target_tps=100 calculated_k=0 total_slots=10000
+>> startup_diagnostic event=before_phase_wait phase=1 wall=1792658008.981308 monotonic=2312.340896 phase_start_epoch=1792658009.000000 wait_s=0.018693
+>> startup_diagnostic event=after_phase_wait phase=1 wall=1792658009.000004 monotonic=2312.359592 wall_lateness_s=0.000004 monotonic_lateness_s=0.000003
+>> phase 1 +100.0s..+150.0s target_tps=500
+>> phase_entry_diagnostic phase=1 phase_start=1792658009.000000 phase_end=1792658059.000000 entry_now=1792658009.000004 entry_elapsed_monotonic=0.000003 target_tps=500 calculated_k=0 total_slots=25000
+>> startup_diagnostic event=before_phase_wait phase=2 wall=1792658058.980855 monotonic=2362.340443 phase_start_epoch=1792658059.000000 wait_s=0.019146
+>> startup_diagnostic event=after_phase_wait phase=2 wall=1792658059.000003 monotonic=2362.359591 wall_lateness_s=0.000003 monotonic_lateness_s=0.000002
+>> phase 2 +150.0s..+220.0s target_tps=100
+>> phase_entry_diagnostic phase=2 phase_start=1792658059.000000 phase_end=1792658129.000000 entry_now=1792658059.000003 entry_elapsed_monotonic=0.000002 target_tps=100 calculated_k=0 total_slots=7000
+>> done {"attempted": 42000, "http_200": 42000, "http_other": 0, "errors": 0, "skipped_max_in_flight": 0, "missed_schedule_slots": 0, "scheduled_slots": 42000, "missed_at_phase_entry": 0, "missed_at_deadline_check": 0, "missed_after_semaphore_wait": 0}

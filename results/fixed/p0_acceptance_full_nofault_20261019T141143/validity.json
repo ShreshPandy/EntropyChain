@@ -1,0 +1,9 @@
+{
+  "criteria_version": 1,
+  "valid": true,
+  "invalid_reasons": [],
+  "warnings": [],
+  "fault_actual": null,
+  "run_class": "pilot",
+  "mode": "fixed"
+}

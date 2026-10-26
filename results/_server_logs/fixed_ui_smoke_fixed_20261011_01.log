@@ -1,0 +1,4 @@
+  verified through height 50
+  verified through height 100
+  verified through height 150
+{"mode": "fixed", "run": "ui_smoke_fixed_20261011_01", "class": "smoke", "valid": false, "invalid_reasons": ["V4 810 client-side skips (max-in-flight bound hit)", "V4 attempted 30585 != scheduled 33000"], "start_height": 4, "end_height": 194}

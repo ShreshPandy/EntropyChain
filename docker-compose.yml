@@ -1,0 +1,124 @@
+# docker-compose.yml — 7-validator EntropyChain/CometBFT local testbed
+# (Section 9.1). Run setup_testnet.sh first to populate ./testnet/node0..6.
+#
+# CometBFT version: v1.0.1, built into every validator's image from the SAME
+# Dockerfile (Requirement 3 — "no validator should use a different CometBFT
+# binary"). Verify this independently at any time with:
+#   docker compose exec entropychain-validator-0 entropychain-node -version
+#   (repeat for validator-1..6 — all seven must print the identical version)
+#
+# Controller arm (the ONLY thing that differs between matched runs) is chosen by
+# ENTROPYCHAIN_MODE = fixed | adaptive_v1 | adaptive_v3 (default adaptive_v3):
+#
+#   ENTROPYCHAIN_MODE=fixed       docker compose up --build -d
+#   ENTROPYCHAIN_MODE=adaptive_v1 docker compose up --build -d
+#   ENTROPYCHAIN_MODE=adaptive_v3 docker compose up --build -d
+#
+# Initial Synchrony is MessageDelay=1s / Precision=500ms for ALL arms; it comes from
+# the genesis written by setup_testnet.sh (experiments/canonical.env), and the app
+# aborts InitChain if genesis disagrees with its own configured initial values.
+#
+# Host ports (container ports are always the CometBFT defaults 26656/26657):
+#   RPC:  http://localhost:266{57..63}   (node0..node6, i.e. 26657+i)
+#   P2P:  localhost:267{56..62}          (node0..node6, i.e. 26756+i; only
+#         needed if you want to reach a validator's P2P port from the host)
+#
+x-validator-common: &validator-common
+  image: entropychain-node:local
+  build:
+    context: .
+    dockerfile: Dockerfile
+    args:
+      COMETBFT_VERSION: v1.0.1
+  environment:
+    CMTHOME: /cometbft
+    ENTROPYCHAIN_MODE: "${ENTROPYCHAIN_MODE:-adaptive_v3}"
+  networks:
+    - entropychain-net
+  # NET_ADMIN is required for chaos.sh's iptables packet-loss rules inside
+  # validator-5 and validator-6; unused (harmless) on the other five.
+  cap_add:
+    - NET_ADMIN
+  # Modest per-container resource caps suitable for a 7-node testbed on a
+  # single dev machine. Raise these if you see OOM kills under the 500 TPS
+  # Phase 2 burst.
+  mem_limit: 512m
+  cpus: 1.0
+  restart: unless-stopped
+
+services:
+  entropychain-validator-0:
+    <<: *validator-common
+    container_name: entropychain-validator-0
+    hostname: entropychain-validator-0
+    volumes:
+      - ${TESTNET_DIR:?set TESTNET_DIR to the fresh testnet directory created by setup_testnet.sh}/node0:/cometbft
+    ports:
+      - "26657:26657"
+      - "26756:26656"
+
+  entropychain-validator-1:
+    <<: *validator-common
+    container_name: entropychain-validator-1
+    hostname: entropychain-validator-1
+    volumes:
+      - ${TESTNET_DIR:?set TESTNET_DIR to the fresh testnet directory created by setup_testnet.sh}/node1:/cometbft
+    ports:
+      - "26658:26657"
+      - "26757:26656"
+
+  entropychain-validator-2:
+    <<: *validator-common
+    container_name: entropychain-validator-2
+    hostname: entropychain-validator-2
+    volumes:
+      - ${TESTNET_DIR:?set TESTNET_DIR to the fresh testnet directory created by setup_testnet.sh}/node2:/cometbft
+    ports:
+      - "26659:26657"
+      - "26758:26656"
+
+  entropychain-validator-3:
+    <<: *validator-common
+    container_name: entropychain-validator-3
+    hostname: entropychain-validator-3
+    volumes:
+      - ${TESTNET_DIR:?set TESTNET_DIR to the fresh testnet directory created by setup_testnet.sh}/node3:/cometbft
+    ports:
+      - "26660:26657"
+      - "26759:26656"
+
+  entropychain-validator-4:
+    <<: *validator-common
+    container_name: entropychain-validator-4
+    hostname: entropychain-validator-4
+    volumes:
+      - ${TESTNET_DIR:?set TESTNET_DIR to the fresh testnet directory created by setup_testnet.sh}/node4:/cometbft
+    ports:
+      - "26661:26657"
+      - "26760:26656"
+
+  # validator-5 and validator-6 are the two nodes chaos.sh applies 20% P2P
+  # packet loss to during the fault window (NOT latency injection).
+  entropychain-validator-5:
+    <<: *validator-common
+    container_name: entropychain-validator-5
+    hostname: entropychain-validator-5
+    volumes:
+      - ${TESTNET_DIR:?set TESTNET_DIR to the fresh testnet directory created by setup_testnet.sh}/node5:/cometbft
+    ports:
+      - "26662:26657"
+      - "26761:26656"
+
+  entropychain-validator-6:
+    <<: *validator-common
+    container_name: entropychain-validator-6
+    hostname: entropychain-validator-6
+    volumes:
+      - ${TESTNET_DIR:?set TESTNET_DIR to the fresh testnet directory created by setup_testnet.sh}/node6:/cometbft
+    ports:
+      - "26663:26657"
+      - "26762:26656"
+
+networks:
+  entropychain-net:
+    driver: bridge

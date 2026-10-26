@@ -1,0 +1,16 @@
+{
+  "criteria_version": 1,
+  "valid": true,
+  "invalid_reasons": [],
+  "warnings": [
+    "1 tail row(s) not RPC-verified"
+  ],
+  "fault_actual": {
+    "applied_epoch": 1791573083.084,
+    "removed_epoch": 1791573091.234,
+    "offset_start_s": 8.08400011062622,
+    "offset_end_s": 16.233999967575073
+  },
+  "run_class": "smoke",
+  "mode": "adaptive_v3"
+}

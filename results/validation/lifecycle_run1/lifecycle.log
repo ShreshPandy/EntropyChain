@@ -1,0 +1,7 @@
+[PASS] fresh chain A: 7 validators reach height >=10 (mode adaptive_v3) :: genesis=dfc30c6c35d2eda16379db40c0e77e61e67c1c20a6865a5b5d9d9456ee798461
+[PASS] single validator restart + catch-up (stopped at 10, chain at 19) :: victim height 20 False
+[PASS] controller digest + effective Synchrony identical on all 7 after restart :: 21 7dfbc53524bf2875d49b5ae961ab55de7aaac04c342bf5eef51940e97f47d1c2 1030 520
+[PASS] independent H->H+1 verifier on chain A :: {"result": "PASS", "verified_range": [1, 20], "updates_seen_total": 8, "decisions_checked": 8, "decisions_passed": 8, "c
+[PASS] configuration mismatch (adaptive_v3 db started as fixed) rejected clearly by all 7, exit code 3, no AppHash panic :: entropychain-node: chain lifecycle guard: REFUSING to resume this database: controller configuration differs (database created with mode=adaptive_v3 config_hash=a1eb51a6b838; now mode=fixed config_hash=091a3298aef2). Replaying it 
+[PASS] resume of chain A with ORIGINAL mode continues past height 21 :: height now 26
+[PASS] second independent fresh chain B inherits nothing from A :: genesis A=dfc30c6c35d2 B=2d96074668fe; B height 5 (A reached 21); fresh_chain logged

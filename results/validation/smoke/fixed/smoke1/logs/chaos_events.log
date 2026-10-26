@@ -1,0 +1,17 @@
+2026-10-09T07:03:50.760Z epoch=1791529430.762 target=native FAULT_APPLIED packet_loss_pct=20 validator=5 tcp_port=26761 chains=INPUT,OUTPUT
+2026-10-09T07:03:50.779Z epoch=1791529430.780 target=native FAULT_APPLIED packet_loss_pct=20 validator=6 tcp_port=26762 chains=INPUT,OUTPUT
+2026-10-09T07:03:55.824Z epoch=1791529435.826 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=2 dropped_pkts_while_active=0
+2026-10-09T07:03:55.848Z epoch=1791529435.850 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=2 dropped_pkts_while_active=0
+2026-10-09T07:04:01.425Z epoch=1791529441.430 target=native SCHEDULE start_epoch=1791529446 fault_start_s=10 fault_end_s=20 loss_pct=20 validators=[5 6]
+2026-10-09T07:04:16.081Z epoch=1791529456.083 target=native FAULT_APPLIED packet_loss_pct=20 validator=5 tcp_port=26761 chains=INPUT,OUTPUT
+2026-10-09T07:04:16.133Z epoch=1791529456.135 target=native FAULT_APPLIED packet_loss_pct=20 validator=6 tcp_port=26762 chains=INPUT,OUTPUT
+2026-10-09T07:04:26.053Z epoch=1791529466.059 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=2 dropped_pkts_while_active=379
+2026-10-09T07:04:26.089Z epoch=1791529466.091 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=2 dropped_pkts_while_active=380
+2026-10-09T07:04:59.313Z epoch=1791529499.314 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=0 dropped_pkts_while_active=0
+2026-10-09T07:04:59.313Z epoch=1791529499.314 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=0 dropped_pkts_while_active=0
+2026-10-09T07:04:59.326Z epoch=1791529499.328 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=0 dropped_pkts_while_active=0
+2026-10-09T07:04:59.326Z epoch=1791529499.328 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=0 dropped_pkts_while_active=0
+2026-10-09T07:04:59.459Z epoch=1791529499.460 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=0 dropped_pkts_while_active=0
+2026-10-09T07:04:59.459Z epoch=1791529499.460 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=0 dropped_pkts_while_active=0
+2026-10-09T07:04:59.472Z epoch=1791529499.473 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=0 dropped_pkts_while_active=0
+2026-10-09T07:04:59.472Z epoch=1791529499.473 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=0 dropped_pkts_while_active=0

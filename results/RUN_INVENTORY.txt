@@ -1,0 +1,79 @@
+results/adaptive_v1/smoke_20261011_go124_v1_a1 class=smoke     valid=True  
+results/adaptive_v1/smoke_adaptive_v1_e2e_20261011_01 class=smoke     valid=True  
+results/adaptive_v3/api1                      class=smoke     valid=True  
+results/adaptive_v3/m2_a2                     class=pilot     valid=True  
+results/adaptive_v3/m3_a2                     class=research  valid=True  
+results/adaptive_v3/m3_a3                     class=research  valid=False  V4 2 scheduled slot(s) missed
+results/adaptive_v3/m3_a5                     class=research  valid=True  
+results/adaptive_v3/m3_a6                     class=research  valid=True  
+results/adaptive_v3/m3_a7                     class=research  valid=True  
+results/adaptive_v3/m3_a8                     class=research  valid=True  
+results/adaptive_v3/smoke_20261010_a2         class=smoke     valid=True  
+results/adaptive_v3/smoke_20261011_go124_a1   class=smoke     valid=True  
+results/adaptive_v3/smoke_adaptive_v3_e2e_20261011_01 class=smoke     valid=True  
+results/fixed/fault_smoke_20261012_094355     class=smoke     valid=True  
+results/fixed/fixed_checktx_100tps_20261020_192806 class=pilot     valid=True  
+results/fixed/fixed_checktx_fault100_20261020_193154 class=pilot     valid=False  V4 3 scheduled slot(s) missed
+results/fixed/fixed_checktx_smoke_20261020_192313 class=smoke     valid=True  
+results/fixed/fixed_clean_pilot_20261021      class=pilot     valid=True  
+results/fixed/fixed_deadline_diag3_20261021   class=pilot     valid=False  V4 2 scheduled slot(s) missed
+results/fixed/fixed_diagnostic_smoke_20261020_185536 class=smoke     valid=True  
+results/fixed/fixed_first_check_diag_20261021 class=pilot     valid=False  V4 2 scheduled slot(s) missed
+results/fixed/fixed_iteration_gap_diag_20261021 class=pilot     valid=False  V4 2395 scheduled slot(s) missed
+results/fixed/fixed_mempool10000_diagnostics_20261020_184453 class=research  valid=False  V4 HTTP failure rate 9.343% > 1%; V4 3874 scheduled slot(s) missed; V3 fault timing off schedule (monotonic clock): applied at T0+104.2s (planned 100.0), removed at T0+151.4s (planned 150.0)
+results/fixed/fixed_mempool10000_fault_rerun_20261020_071618 class=research  valid=False  V4 HTTP failure rate 6.745% > 1%; V4 2252 scheduled slot(s) missed
+results/fixed/fixed_monolag_diag2_20261021    class=pilot     valid=False  V4 2 scheduled slot(s) missed
+results/fixed/fixed_monolag_diag_20261020_200426 class=pilot     valid=True  
+results/fixed/fixed_repeat2_20261021          class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/fixed_repeat3_20261021          class=pilot     valid=False  V4 4 scheduled slot(s) missed
+results/fixed/fixed_repeat4_20261021          class=pilot     valid=False  V4 9 scheduled slot(s) missed
+results/fixed/fixed_research_diagnostics_20261020_190002 class=research  valid=False  V4 HTTP failure rate 16.289% > 1%; V4 1225 scheduled slot(s) missed
+results/fixed/fixed_scheduler_diag_20261021   class=pilot     valid=False  V4 3 scheduled slot(s) missed
+results/fixed/g1                              class=pilot     valid=True  
+results/fixed/g11                             class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/g12                             class=pilot     valid=True  
+results/fixed/g13                             class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/g14                             class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/g15                             class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/g2                              class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/g21                             class=pilot     valid=True  
+results/fixed/g22                             class=pilot     valid=True  
+results/fixed/g23                             class=pilot     valid=True  
+results/fixed/g24                             class=pilot     valid=True  
+results/fixed/g25                             class=pilot     valid=True  
+results/fixed/g3                              class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/g4                              class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/g5                              class=pilot     valid=True  
+results/fixed/g6                              class=pilot     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/m3_f2                           class=research  valid=True  
+results/fixed/m3_f3                           class=research  valid=True  
+results/fixed/m3_f4                           class=research  valid=False  V4 HTTP failure rate 69.640% > 1%
+results/fixed/m3_f5                           class=research  valid=True  
+results/fixed/m3_f6                           class=research  valid=True  
+results/fixed/m3_f7                           class=research  valid=True  
+results/fixed/p0_acceptance_500tps_20261019T140545 class=pilot     valid=True  
+results/fixed/p0_acceptance_full_fault_20261019_152000 class=pilot     valid=False  V4 HTTP failure rate 1.010% > 1%; V4 704 scheduled slot(s) missed
+results/fixed/p0_acceptance_full_fault_retry_20261019T143109 class=pilot     valid=False  V4 25 scheduled slot(s) missed
+results/fixed/p0_acceptance_full_nofault_20261019T141143 class=pilot     valid=True  
+results/fixed/p0_acceptance_short_20261019T140201 class=pilot     valid=True  
+results/fixed/p0_acceptance_smoke_finalcheck_20261012 class=smoke     valid=True  
+results/fixed/p0_acceptance_smoke_sudo_20261012 class=smoke     valid=False  V3 fault timing off schedule: applied at T0+5.2s (planned 5.0), removed at T0+18.3s (planned 15.0)
+results/fixed/p0_fault_diag_20261019_01       class=pilot     valid=True  
+results/fixed/p0_fault_mempool10000_20261019_01 class=pilot     valid=False  V4 HTTP failure rate 2.869% > 1%; V4 110 scheduled slot(s) missed
+results/fixed/p0_fault_mempool10000_rerun_20261020_063524 class=pilot     valid=False  V4 HTTP failure rate 14.500% > 1%; V4 2463 scheduled slot(s) missed
+results/fixed/p0_final_smoke_20261013_035522  class=smoke     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/p0_formal_tick_nofault_20261019_01 class=pilot     valid=False  V4 612 scheduled slot(s) missed
+results/fixed/p0_formal_tick_pilot_20261019_01 class=pilot     valid=False  V1 3 heights lack RPC verification; V4 110 scheduled slot(s) missed
+results/fixed/p0_scheduler_acceptance_20261015_02 class=smoke     valid=False  V4 25 scheduled slot(s) missed
+results/fixed/p0_scheduler_diag_20261015_02   class=smoke     valid=False  V4 39 scheduled slot(s) missed
+results/fixed/p0_scheduler_diagnostic_20261015_01 class=smoke     valid=False  V4 24 scheduled slot(s) missed
+results/fixed/p0_scheduler_monotonic_smoke_20261015_01 class=smoke     valid=False  V4 1 scheduled slot(s) missed
+results/fixed/p0_shared_t0_smoke_20261018_01  class=smoke     valid=True  
+results/fixed/p0_timing_diagnostic_20261012   class=smoke     valid=False  V3 fault timing off schedule: applied at T0+5.3s (planned 5.0), removed at T0+18.3s (planned 15.0)
+results/fixed/p0_timing_diagnostic_retry_20261012 class=smoke     valid=False  V4 1 client-side skips (max-in-flight bound hit)
+results/fixed/p1_fixed_pilot_20261012_185559  class=pilot     valid=False  V4 59 scheduled slot(s) missed; V3 fault timing off schedule: applied at T0+8.0s (planned 5.0), removed at T0+15.6s (planned 15.0)
+results/fixed/p1_fixed_pilot_faultfix_20261013_030946 class=pilot     valid=False  V4 3 scheduled slot(s) missed
+results/fixed/p1_fixed_pilot_t0plus15_20261012_190910 class=pilot     valid=False  V4 60 scheduled slot(s) missed; V3 fault timing off schedule: applied at T0+5.2s (planned 5.0), removed at T0+18.5s (planned 15.0)
+results/fixed/smoke_20261011_go124_fixed_a1   class=smoke     valid=True  
+results/fixed/smoke_fixed_e2e_20261011_01     class=smoke     valid=True  
+results/fixed/ui_smoke_fixed_20261011_01      class=smoke     valid=False  V4 810 client-side skips (max-in-flight bound hit); V4 attempted 30585 != scheduled 33000

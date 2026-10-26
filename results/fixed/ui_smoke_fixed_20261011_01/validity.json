@@ -1,0 +1,14 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 810 client-side skips (max-in-flight bound hit)",
+    "V4 attempted 30585 != scheduled 33000"
+  ],
+  "warnings": [
+    "2 tail row(s) not RPC-verified"
+  ],
+  "fault_actual": null,
+  "run_class": "smoke",
+  "mode": "fixed"
+}

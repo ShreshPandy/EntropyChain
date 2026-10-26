@@ -1,0 +1,16 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V3 no packets were dropped on validator 6 while the fault was active (that validator was not observably impaired)"
+  ],
+  "warnings": [],
+  "fault_actual": {
+    "applied_epoch": 1791529594.072,
+    "removed_epoch": 1791529604.129,
+    "offset_start_s": 10.07200002670288,
+    "offset_end_s": 20.128999948501587
+  },
+  "run_class": "smoke",
+  "mode": "adaptive_v3"
+}

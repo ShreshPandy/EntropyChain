@@ -1,0 +1,85 @@
+{
+  "tool": "traffic_generator.py",
+  "seed": 1,
+  "phases": [
+    [
+      0.0,
+      3.0,
+      100
+    ],
+    [
+      3.0,
+      6.0,
+      500
+    ]
+  ],
+  "duration_s": 6.0,
+  "max_in_flight": 200,
+  "peak_in_flight": 25,
+  "tx_size_bytes": 250,
+  "endpoint": "/broadcast_tx_async",
+  "target_validators": [
+    "http://127.0.0.1:50701"
+  ],
+  "start_epoch_scheduled": 1792390973.0,
+  "start_time_actual": 1792390960.6811535,
+  "end_time_actual": 1792390980.49231,
+  "log_csv": "/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/clock_diagnostics/20261015T211400Z/formal_rate_mock_tick_b/r4.csv",
+  "stats": {
+    "attempted": 1800,
+    "http_200": 1800,
+    "http_other": 0,
+    "errors": 0,
+    "skipped_max_in_flight": 0,
+    "missed_schedule_slots": 0,
+    "scheduled_slots": 1800,
+    "missed_at_phase_entry": 0,
+    "missed_at_deadline_check": 0,
+    "missed_after_semaphore_wait": 0
+  },
+  "missed_slots_by_phase": [
+    {
+      "phase_index": 0,
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "target_tps": 100,
+      "missed_slots": 0
+    },
+    {
+      "phase_index": 1,
+      "start_s": 3.0,
+      "end_s": 6.0,
+      "target_tps": 500,
+      "missed_slots": 0
+    }
+  ],
+  "phase_entry_diagnostics": [
+    {
+      "phase_index": 0,
+      "entry_monotonic_lateness_s": 0.007806127017829567,
+      "entry_to_first_check_s": 0.003980107983807102,
+      "slot_interval_s": 0.05,
+      "slots_per_tick": 5
+    },
+    {
+      "phase_index": 1,
+      "entry_monotonic_lateness_s": 0.0019294620142318308,
+      "entry_to_first_check_s": 0.0020355389860924333,
+      "slot_interval_s": 0.05,
+      "slots_per_tick": 25
+    }
+  ],
+  "t0_monotonic": 156235.207588,
+  "t0_source": "runner",
+  "t0_mapping_skew_s": -4.781759344041348e-07,
+  "schedule_mode": "tick",
+  "tick_ms": 50.0,
+  "schedule_lag": {
+    "count": 1800,
+    "mean_s": 1.5367784638888888,
+    "median_s": 1.536587,
+    "p95_s": 1.5390911,
+    "p99_s": 1.54106805,
+    "max_s": 1.548701
+  }
+}

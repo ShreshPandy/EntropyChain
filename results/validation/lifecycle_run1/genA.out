@@ -1,0 +1,2 @@
+assembled 7 nodes style=native chain_id=entropychain-testbed-1 synchrony=1000000000/500000000ns
+{"genesis_sha256": "dfc30c6c35d2eda16379db40c0e77e61e67c1c20a6865a5b5d9d9456ee798461", "validators": 7, "errors": []}

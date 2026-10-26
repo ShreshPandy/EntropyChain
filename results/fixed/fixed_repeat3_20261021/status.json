@@ -1,0 +1,1 @@
+{"stage": "complete", "updated_utc": "2026-10-21T03:56:43Z", "mode": "fixed", "run_id": "fixed_repeat3_20261021", "run_class": "pilot", "seed": 1, "planned_duration_s": 10, "fault_planned": 0, "validators_ready": 7, "tick_ms": 0, "t0_epoch": 1792554966, "start_height": 5, "ready_utc": "2026-10-21T03:55:50Z", "t0_mono_s": 281366.078135, "end_height": 37, "valid": false}

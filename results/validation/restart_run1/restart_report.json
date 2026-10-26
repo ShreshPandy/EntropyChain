@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "victim_height_at_stop": 27,
+  "chain_height_while_victim_down": 41,
+  "victim_caught_up": true,
+  "same_height_digest_sample": true,
+  "distinct_controller_state_tuples_across_7": 1,
+  "verify_tier1_pass": true,
+  "apphash_agrees_all_heights": true,
+  "victim_init_chain_log_lines": 2
+}

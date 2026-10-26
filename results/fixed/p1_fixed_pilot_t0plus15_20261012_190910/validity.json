@@ -1,0 +1,17 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 60 scheduled slot(s) missed",
+    "V3 fault timing off schedule: applied at T0+5.2s (planned 5.0), removed at T0+18.5s (planned 15.0)"
+  ],
+  "warnings": [],
+  "fault_actual": {
+    "applied_epoch": 1791832185.246,
+    "removed_epoch": 1791832198.456,
+    "offset_start_s": 5.246000051498413,
+    "offset_end_s": 18.456000089645386
+  },
+  "run_class": "pilot",
+  "mode": "fixed"
+}

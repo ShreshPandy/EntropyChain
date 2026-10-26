@@ -1,0 +1,14 @@
+{
+  "criteria_version": 1,
+  "valid": true,
+  "invalid_reasons": [],
+  "warnings": [],
+  "fault_actual": {
+    "applied_epoch": 1791529525.059,
+    "removed_epoch": 1791529535.133,
+    "offset_start_s": 10.059000015258789,
+    "offset_end_s": 20.132999897003174
+  },
+  "run_class": "smoke",
+  "mode": "adaptive_v1"
+}

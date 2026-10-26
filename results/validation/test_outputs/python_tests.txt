@@ -1,0 +1,61 @@
+......................................./mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_shared_t0.py:98: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpqx1iee20/m.json' mode='r' encoding='UTF-8'>
+  return t0_mono, float(entry.group(1)), float(entry.group(2)), json.load(open(self.dir / "m.json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.{"label": "test", "rows": 1, "out": "/tmp/tmp_auyp4w_/per_height.csv", "verification_status_counts": {"verified": 1}}
+{"label": "test", "rows": 1, "out": "/tmp/tmp7x1fbzjc/per_height.csv", "verification_status_counts": {"app_rpc_mismatch": 1}}
+{"label": "test", "rows": 1, "out": "/tmp/tmp0dl_glwr/per_height.csv", "verification_status_counts": {"unverified": 1}}
+{"label": "test", "rows": 1, "out": "/tmp/tmpzk8af5u6/per_height.csv", "verification_status_counts": {"app_rpc_mismatch": 1}}
+{"label": "test", "rows": 1, "out": "/tmp/tmpidsrncqh/per_height.csv", "verification_status_counts": {"app_rpc_mismatch": 1}}
+>> startup_diagnostic event=before_session wall=1792458791.615025 monotonic=216468.031796 t0_epoch=1792458792.614205 t0_monotonic=216469.030977 t0_source=local t0_mapping_skew_s=0.000000
+>> startup_diagnostic event=after_session wall=1792458791.615959 monotonic=216468.032735
+>> startup_diagnostic event=before_phase_wait phase=0 wall=1792458791.616564 monotonic=216468.033336 phase_start_epoch=1792458792.614205 wait_s=0.997641
+>> startup_diagnostic event=after_phase_wait phase=0 wall=1792458792.616605 monotonic=216469.033378 wall_lateness_s=0.002400 monotonic_lateness_s=0.002401
+>> phase 0 +0s..+1s target_tps=10
+>> phase_entry_diagnostic phase=0 phase_start=1792458792.614205 phase_end=1792458793.614205 entry_now=1792458792.616605 entry_elapsed_monotonic=0.002401 target_tps=10 calculated_k=0 total_slots=10
+>> done {"attempted": 10, "http_200": 10, "http_other": 0, "errors": 0, "skipped_max_in_flight": 0, "missed_schedule_slots": 0, "scheduled_slots": 10, "missed_at_phase_entry": 0, "missed_at_deadline_check": 0, "missed_after_semaphore_wait": 0}
+/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_shared_t0.py:133: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpqvdbw52j/ns.json' mode='r' encoding='UTF-8'>
+  man = json.load(open(self.dir / "ns.json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_shared_t0.py:98: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpsnu37t1b/m.json' mode='r' encoding='UTF-8'>
+  return t0_mono, float(entry.group(1)), float(entry.group(2)), json.load(open(self.dir / "m.json"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+../mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_tick_schedule.py:76: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnmbr1ld_/m.json' mode='r' encoding='UTF-8'>
+  man = json.load(open(self.dir / "m.json")) if (self.dir / "m.json").exists() else None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_tick_schedule.py:143: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnmbr1ld_/s.csv' mode='r' encoding='UTF-8'>
+  rows = list(csv.DictReader(open(self.dir / "s.csv")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_tick_schedule.py:76: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzbfpb02m/m.json' mode='r' encoding='UTF-8'>
+  man = json.load(open(self.dir / "m.json")) if (self.dir / "m.json").exists() else None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_tick_schedule.py:76: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpp2s9ivem/m.json' mode='r' encoding='UTF-8'>
+  man = json.load(open(self.dir / "m.json")) if (self.dir / "m.json").exists() else None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_tick_schedule.py:133: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpp2s9ivem/s.csv' mode='r' encoding='UTF-8'>
+  rows = list(csv.DictReader(open(self.dir / "s.csv")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+../mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_tick_schedule.py:76: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp212muqkz/m.json' mode='r' encoding='UTF-8'>
+  man = json.load(open(self.dir / "m.json")) if (self.dir / "m.json").exists() else None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/tests/test_tick_schedule.py:96: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp212muqkz/s.csv' mode='r' encoding='UTF-8'>
+  rows = list(csv.DictReader(open(self.dir / "s.csv")))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+................>> startup_diagnostic event=before_session wall=1792458828.940976 monotonic=216505.360686 t0_epoch=1792458829.090188 t0_monotonic=216505.509898 t0_source=local t0_mapping_skew_s=0.000000
+>> startup_diagnostic event=after_session wall=1792458828.973849 monotonic=216505.393567
+>> startup_diagnostic event=before_phase_wait phase=0 wall=1792458828.974227 monotonic=216505.393937 phase_start_epoch=1792458829.090188 wait_s=0.115961
+>> startup_diagnostic event=after_phase_wait phase=0 wall=1792458829.098414 monotonic=216505.518125 wall_lateness_s=0.008226 monotonic_lateness_s=0.008227
+>> phase 0 +0.0s..+1.0s target_tps=5
+>> phase_entry_diagnostic phase=0 phase_start=1792458829.090188 phase_end=1792458830.090188 entry_now=1792458829.098414 entry_elapsed_monotonic=0.008227 target_tps=5 calculated_k=0 total_slots=5
+>> done {"attempted": 5, "http_200": 5, "http_other": 0, "errors": 0, "skipped_max_in_flight": 0, "missed_schedule_slots": 0, "scheduled_slots": 5, "missed_at_phase_entry": 0, "missed_at_deadline_check": 0, "missed_after_semaphore_wait": 0}
+.>> startup_diagnostic event=before_session wall=1792458830.089417 monotonic=216506.509127 t0_epoch=1792458830.239294 t0_monotonic=216506.659004 t0_source=local t0_mapping_skew_s=0.000000
+>> startup_diagnostic event=after_session wall=1792458830.113981 monotonic=216506.533701
+>> startup_diagnostic event=before_phase_wait phase=0 wall=1792458830.115494 monotonic=216506.535204 phase_start_epoch=1792458830.239294 wait_s=0.123800
+>> startup_diagnostic event=after_phase_wait phase=0 wall=1792458830.249960 monotonic=216506.669670 wall_lateness_s=0.010666 monotonic_lateness_s=0.010666
+>> phase 0 +0.0s..+0.2s target_tps=200
+>> phase_entry_diagnostic phase=0 phase_start=1792458830.239294 phase_end=1792458830.439294 entry_now=1792458830.249960 entry_elapsed_monotonic=0.010666 target_tps=200 calculated_k=2 total_slots=40
+>> done {"attempted": 11, "http_200": 2, "http_other": 0, "errors": 0, "skipped_max_in_flight": 9, "missed_schedule_slots": 29, "scheduled_slots": 40, "missed_at_phase_entry": 2, "missed_at_deadline_check": 27, "missed_after_semaphore_wait": 0}
+............
+----------------------------------------------------------------------
+Ran 76 tests in 82.334s
+
+OK

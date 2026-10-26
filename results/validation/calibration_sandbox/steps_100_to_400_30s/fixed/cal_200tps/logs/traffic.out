@@ -1,0 +1,2 @@
+>> phase 0 +0.0s..+30.0s target_tps=200
+>> done {"attempted": 6000, "http_200": 6000, "http_other": 0, "errors": 0, "skipped_max_in_flight": 0}

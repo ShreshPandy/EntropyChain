@@ -1,0 +1,8 @@
+01:53:56 pre-stop heights: n0=27 n1=27 n2=27 n3=27 n4=27 n5=27 n6=27 
+01:53:56 victim pre-stop controller state: 27 5916147d3ef45d36b0d97103c854fd90d369a3f47a95b0ca216ddc1fada73df7 1090 540
+01:53:56 validator 3 STOPPED at height 27
+01:54:22 chain continued without victim: height now 41 (was 27)
+01:54:22 validator 3 RESTARTED
+01:54:26 victim caught up: 1 (height 41 False)
+01:54:26 controller state at common height (digest, effective MD ms, effective Precision ms) distinct tuples: 1 (same_height_sample=1)
+01:55:29 victim init_chain log lines (2 expected: first start + replay after restart): 2

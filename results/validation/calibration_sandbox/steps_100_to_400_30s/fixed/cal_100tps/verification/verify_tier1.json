@@ -1,0 +1,402 @@
+{
+  "tool": "verify_tier1.py",
+  "hosts": [
+    "http://127.0.0.1:26657",
+    "http://127.0.0.1:26658",
+    "http://127.0.0.1:26659",
+    "http://127.0.0.1:26660",
+    "http://127.0.0.1:26661",
+    "http://127.0.0.1:26662",
+    "http://127.0.0.1:26663"
+  ],
+  "failures": [],
+  "decisions": [],
+  "per_height": [
+    {
+      "height": 1,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 2,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 3,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 4,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 5,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 6,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 7,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 8,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 9,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 10,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 11,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 12,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 13,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 14,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 15,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 16,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 17,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 18,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 19,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 20,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 21,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 22,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 23,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 24,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 25,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 26,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 27,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 28,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 29,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 30,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 31,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 32,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 33,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 34,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 35,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 36,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 37,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 38,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 39,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 40,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 41,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 42,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 43,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 44,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 45,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 46,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 47,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 48,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 49,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    },
+    {
+      "height": 50,
+      "rpc_effective_message_delay_ns": 1000000000,
+      "rpc_effective_precision_ns": 500000000,
+      "all_validators_agree": true,
+      "update_returned": false
+    }
+  ],
+  "chain_ids": [
+    "entropychain-testbed-1"
+  ],
+  "cometbft_version": [
+    "1.0.1"
+  ],
+  "catching_up": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "latest_heights": [
+    51,
+    51,
+    51,
+    51,
+    51,
+    51,
+    51
+  ],
+  "verified_range": [
+    1,
+    50
+  ],
+  "requested_from_height": 1,
+  "anchor": "genesis-state (height 1)",
+  "updates_seen_total": 0,
+  "decisions_checked": 0,
+  "decisions_passed": 0,
+  "baseline_no_updates": true,
+  "result": "PASS",
+  "generated_utc": "2026-10-07T18:59:42Z"
+}

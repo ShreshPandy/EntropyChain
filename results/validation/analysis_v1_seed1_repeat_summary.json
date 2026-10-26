@@ -1,0 +1,42 @@
+[
+  {
+    "label": "adaptive_v1",
+    "blocks": 210,
+    "committed_user_txs": 42000,
+    "window_s": 246.173,
+    "mean_realized_tps_over_window": 170.61172427520484,
+    "mean_block_interval_s": 1.1776942857142858,
+    "p95_block_interval_s": 1.3071,
+    "max_block_interval_s": 1.3536,
+    "stalls_gt_10s": 0,
+    "round_change_rate_FR": 0.0,
+    "block_success_rate_SR_pct": 100.0,
+    "mean_hc": 0.45771592857142857,
+    "mean_hs": 0.4557989904761905,
+    "entropy_stability_SH": 0.5442010095238095,
+    "mean_rho_vote": 1.0,
+    "synchrony_updates_decided": 16,
+    "mean_update_magnitude_message_delay_ms": 98.125,
+    "state_block_counts": {
+      "LOW": 17,
+      "MEDIUM": 193
+    },
+    "verification_status_counts": {
+      "verified": 208,
+      "unverified": 2
+    },
+    "final_target_message_delay_ms": "1630",
+    "final_rpc_effective_message_delay_ms": "",
+    "workload": {
+      "attempts": 42000,
+      "http_200": 42000,
+      "http_failures": 0,
+      "client_skipped_max_in_flight": 0,
+      "mean_request_latency_s": 0.0045342285714285715
+    },
+    "mempool": {
+      "max_txs_any_validator": 832,
+      "samples": 1715
+    }
+  }
+]

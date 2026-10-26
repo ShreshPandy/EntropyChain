@@ -1,0 +1,16 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 1 scheduled slot(s) missed"
+  ],
+  "warnings": [],
+  "fault_actual": {
+    "applied_epoch": 1792081876.489,
+    "removed_epoch": 1792081885.573,
+    "offset_start_s": 6.489000082015991,
+    "offset_end_s": 15.572999954223633
+  },
+  "run_class": "smoke",
+  "mode": "fixed"
+}

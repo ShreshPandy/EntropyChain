@@ -1,0 +1,11 @@
+>> startup_diagnostic event=before_session wall=1792390646.838213 monotonic=155924.787709 t0_epoch=1792390659.000000 t0_monotonic=155936.949496 t0_source=runner t0_mapping_skew_s=-0.000000
+>> startup_diagnostic event=after_session wall=1792390646.838832 monotonic=155924.788329
+>> startup_diagnostic event=before_phase_wait phase=0 wall=1792390646.839585 monotonic=155924.789081 phase_start_epoch=1792390659.000000 wait_s=12.160415
+>> startup_diagnostic event=after_phase_wait phase=0 wall=1792390660.534942 monotonic=155936.954699 wall_lateness_s=1.534942 monotonic_lateness_s=0.005203
+>> phase 0 +0.0s..+3.0s target_tps=100
+>> phase_entry_diagnostic phase=0 phase_start=1792390659.000000 phase_end=1792390662.000000 entry_now=1792390660.534942 entry_elapsed_monotonic=0.005203 target_tps=100 calculated_k=0 total_slots=300
+>> startup_diagnostic event=before_phase_wait phase=1 wall=1792390663.481261 monotonic=155939.901017 phase_start_epoch=1792390662.000000 wait_s=0.048479
+>> startup_diagnostic event=after_phase_wait phase=1 wall=1792390663.531214 monotonic=155939.950970 wall_lateness_s=1.531214 monotonic_lateness_s=0.001474
+>> phase 1 +3.0s..+6.0s target_tps=500
+>> phase_entry_diagnostic phase=1 phase_start=1792390662.000000 phase_end=1792390665.000000 entry_now=1792390663.531214 entry_elapsed_monotonic=0.001474 target_tps=500 calculated_k=0 total_slots=1500
+>> done {"attempted": 1800, "http_200": 1800, "http_other": 0, "errors": 0, "skipped_max_in_flight": 0, "missed_schedule_slots": 0, "scheduled_slots": 1800, "missed_at_phase_entry": 0, "missed_at_deadline_check": 0, "missed_after_semaphore_wait": 0}

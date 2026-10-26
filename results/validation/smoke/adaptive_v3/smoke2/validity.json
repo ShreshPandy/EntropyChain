@@ -1,0 +1,18 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V3 no packets were dropped on validator 6 while the fault was active (that validator was not observably impaired)"
+  ],
+  "warnings": [
+    "1 tail row(s) not RPC-verified"
+  ],
+  "fault_actual": {
+    "applied_epoch": 1791573553.123,
+    "removed_epoch": 1791573563.413,
+    "offset_start_s": 10.122999906539917,
+    "offset_end_s": 20.413000106811523
+  },
+  "run_class": "smoke",
+  "mode": "adaptive_v3"
+}

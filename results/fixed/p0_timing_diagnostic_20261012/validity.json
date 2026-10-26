@@ -1,0 +1,16 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V3 fault timing off schedule: applied at T0+5.3s (planned 5.0), removed at T0+18.3s (planned 15.0)"
+  ],
+  "warnings": [],
+  "fault_actual": {
+    "applied_epoch": 1791817795.253,
+    "removed_epoch": 1791817808.3,
+    "offset_start_s": 5.253000020980835,
+    "offset_end_s": 18.299999952316284
+  },
+  "run_class": "smoke",
+  "mode": "fixed"
+}

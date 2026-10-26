@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it."
+title: "EntropyChain: entropy-adaptive control for CometBFT"
+authors:
+  - family-names: "YOUR_FAMILY_NAME"
+    given-names: "YOUR_GIVEN_NAME"
+version: "1.0.0"
+date-released: "2026-10-22"
+repository-code: "https://github.com/ShreshPandy/EntropyChain"

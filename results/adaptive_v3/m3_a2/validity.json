@@ -1,0 +1,17 @@
+{
+  "criteria_version": 1,
+  "valid": true,
+  "invalid_reasons": [],
+  "warnings": [],
+  "fault_actual": {
+    "applied_epoch": 1792658009.158,
+    "removed_epoch": 1792658059.285,
+    "offset_start_s": 100.1579999923706,
+    "offset_end_s": 150.2850000858307,
+    "offset_start_mono_s": 100.254624,
+    "offset_end_mono_s": 150.300925,
+    "timing_basis": "monotonic"
+  },
+  "run_class": "research",
+  "mode": "adaptive_v3"
+}

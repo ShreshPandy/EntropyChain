@@ -1,0 +1,4 @@
+2026-10-22T13:34:08.666885022Z epoch=1792676048.669 target=native FAULT_APPLIED packet_loss_pct=20 validator=5 tcp_ports=26761 chains=INPUT,OUTPUT
+2026-10-22T13:34:08.728449340Z epoch=1792676048.730 target=native FAULT_APPLIED packet_loss_pct=20 validator=6 tcp_ports=26762 chains=INPUT,OUTPUT
+2026-10-22T13:34:13.876856286Z epoch=1792676053.879 target=native FAULT_REMOVED validator=5 tcp_port=26761 rules_removed=2 dropped_pkts_while_active=0
+2026-10-22T13:34:13.971820505Z epoch=1792676053.974 target=native FAULT_REMOVED validator=6 tcp_port=26762 rules_removed=2 dropped_pkts_while_active=0

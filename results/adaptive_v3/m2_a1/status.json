@@ -1,0 +1,1 @@
+{"stage": "failed", "updated_utc": "2026-10-22T07:57:01Z", "mode": "adaptive_v3", "run_id": "m2_a1", "run_class": "pilot", "seed": 1, "planned_duration_s": 60, "fault_planned": 0, "validators_ready": 0, "tick_ms": 0, "failed_stage": "validating_config", "error": "node binary /tmp/ec-node not found"}

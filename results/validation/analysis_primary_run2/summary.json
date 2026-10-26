@@ -1,0 +1,134 @@
+[
+  {
+    "label": "fixed",
+    "blocks": 206,
+    "committed_user_txs": 42000,
+    "window_s": 247.48399999999998,
+    "mean_realized_tps_over_window": 169.7079407153594,
+    "mean_block_interval_s": 1.2069733009708739,
+    "p95_block_interval_s": 1.3965,
+    "max_block_interval_s": 1.5735,
+    "stalls_gt_10s": 0,
+    "round_change_rate_FR": 0.0,
+    "block_success_rate_SR_pct": 100.0,
+    "mean_hc": 0.6809559368932039,
+    "mean_hs": 0.6735871165048544,
+    "entropy_stability_SH": 0.32641288349514563,
+    "mean_rho_vote": 1.0,
+    "synchrony_updates_decided": 0,
+    "mean_update_magnitude_message_delay_ms": null,
+    "state_block_counts": {
+      "LOW": 15,
+      "MEDIUM": 34,
+      "HIGH": 157
+    },
+    "verification_status_counts": {
+      "verified": 204,
+      "unverified": 2
+    },
+    "final_target_message_delay_ms": "2170",
+    "final_rpc_effective_message_delay_ms": "",
+    "workload": {
+      "attempts": 42000,
+      "http_200": 42000,
+      "http_failures": 0,
+      "client_skipped_max_in_flight": 0,
+      "mean_request_latency_s": 0.009473019047619049
+    },
+    "mempool": {
+      "max_txs_any_validator": 948,
+      "samples": 1715
+    }
+  },
+  {
+    "label": "adaptive_v1",
+    "blocks": 207,
+    "committed_user_txs": 41978,
+    "window_s": 247.032,
+    "mean_realized_tps_over_window": 169.9294018588685,
+    "mean_block_interval_s": 1.1990217391304347,
+    "p95_block_interval_s": 1.3612,
+    "max_block_interval_s": 1.4931,
+    "stalls_gt_10s": 0,
+    "round_change_rate_FR": 0.0,
+    "block_success_rate_SR_pct": 100.0,
+    "mean_hc": 0.44418663285024157,
+    "mean_hs": 0.44231335748792266,
+    "entropy_stability_SH": 0.5576866425120773,
+    "mean_rho_vote": 1.0,
+    "synchrony_updates_decided": 26,
+    "mean_update_magnitude_message_delay_ms": 101.53846153846153,
+    "state_block_counts": {
+      "LOW": 17,
+      "MEDIUM": 190
+    },
+    "verification_status_counts": {
+      "verified": 205,
+      "unverified": 2
+    },
+    "final_target_message_delay_ms": "1600",
+    "final_rpc_effective_message_delay_ms": "",
+    "workload": {
+      "attempts": 42000,
+      "http_200": 41978,
+      "http_failures": 0,
+      "client_skipped_max_in_flight": 22,
+      "mean_request_latency_s": 0.010284478571428573
+    },
+    "mempool": {
+      "max_txs_any_validator": 900,
+      "samples": 1715
+    },
+    "relative_to_fixed": {
+      "latency_proxy_improvement_IL_pct(mean_block_interval)": 0.6588018006730528,
+      "TPS_improvement_ITPS_pct": 0.13049545152429362,
+      "entropy_reduction_ER_pct(mean_hs)": 34.33464704862195
+    }
+  },
+  {
+    "label": "adaptive_v3",
+    "blocks": 206,
+    "committed_user_txs": 42000,
+    "window_s": 247.115,
+    "mean_realized_tps_over_window": 169.96135402545374,
+    "mean_block_interval_s": 1.2051271844660194,
+    "p95_block_interval_s": 1.407,
+    "max_block_interval_s": 1.5839,
+    "stalls_gt_10s": 0,
+    "round_change_rate_FR": 0.0,
+    "block_success_rate_SR_pct": 100.0,
+    "mean_hc": 0.662428218446602,
+    "mean_hs": 0.6519729757281554,
+    "entropy_stability_SH": 0.3480270242718446,
+    "mean_rho_vote": 0.9993065194174757,
+    "synchrony_updates_decided": 72,
+    "mean_update_magnitude_message_delay_ms": 124.30555555555556,
+    "state_block_counts": {
+      "LOW": 15,
+      "MEDIUM": 45,
+      "HIGH": 146
+    },
+    "verification_status_counts": {
+      "verified": 204,
+      "unverified": 2
+    },
+    "final_target_message_delay_ms": "2750",
+    "final_rpc_effective_message_delay_ms": "",
+    "workload": {
+      "attempts": 42000,
+      "http_200": 42000,
+      "http_failures": 0,
+      "client_skipped_max_in_flight": 0,
+      "mean_request_latency_s": 0.014277507142857143
+    },
+    "mempool": {
+      "max_txs_any_validator": 976,
+      "samples": 1715
+    },
+    "relative_to_fixed": {
+      "latency_proxy_improvement_IL_pct(mean_block_interval)": 0.15295421227374725,
+      "TPS_improvement_ITPS_pct": 0.14932318960806873,
+      "entropy_reduction_ER_pct(mean_hs)": 3.2088114880895615
+    }
+  }
+]

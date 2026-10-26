@@ -1,0 +1,134 @@
+[
+  {
+    "label": "fixed",
+    "blocks": 206,
+    "committed_user_txs": 42000,
+    "window_s": 247.389,
+    "mean_realized_tps_over_window": 169.77311036464837,
+    "mean_block_interval_s": 1.2065839805825243,
+    "p95_block_interval_s": 1.3926,
+    "max_block_interval_s": 1.5069,
+    "stalls_gt_10s": 0,
+    "round_change_rate_FR": 0.0,
+    "block_success_rate_SR_pct": 100.0,
+    "mean_hc": 0.7117816359223301,
+    "mean_hs": 0.7022291165048544,
+    "entropy_stability_SH": 0.2977708834951456,
+    "mean_rho_vote": 1.0,
+    "synchrony_updates_decided": 0,
+    "mean_update_magnitude_message_delay_ms": null,
+    "state_block_counts": {
+      "LOW": 15,
+      "MEDIUM": 33,
+      "HIGH": 158
+    },
+    "verification_status_counts": {
+      "verified": 204,
+      "unverified": 2
+    },
+    "final_target_message_delay_ms": "2750",
+    "final_rpc_effective_message_delay_ms": "",
+    "workload": {
+      "attempts": 42000,
+      "http_200": 42000,
+      "http_failures": 0,
+      "client_skipped_max_in_flight": 0,
+      "mean_request_latency_s": 0.0079692
+    },
+    "mempool": {
+      "max_txs_any_validator": 872,
+      "samples": 1715
+    }
+  },
+  {
+    "label": "adaptive_v1",
+    "blocks": 205,
+    "committed_user_txs": 49239,
+    "window_s": 245.941,
+    "mean_realized_tps_over_window": 200.20655360431974,
+    "mean_block_interval_s": 1.2055414634146342,
+    "p95_block_interval_s": 1.3726,
+    "max_block_interval_s": 2.401,
+    "stalls_gt_10s": 0,
+    "round_change_rate_FR": 0.0,
+    "block_success_rate_SR_pct": 100.0,
+    "mean_hc": 0.437463043902439,
+    "mean_hs": 0.4352621365853659,
+    "entropy_stability_SH": 0.5647378634146341,
+    "mean_rho_vote": 1.0,
+    "synchrony_updates_decided": 25,
+    "mean_update_magnitude_message_delay_ms": 98.4,
+    "state_block_counts": {
+      "LOW": 17,
+      "MEDIUM": 188
+    },
+    "verification_status_counts": {
+      "verified": 204,
+      "unverified": 1
+    },
+    "final_target_message_delay_ms": "1690",
+    "final_rpc_effective_message_delay_ms": "",
+    "workload": {
+      "attempts": 42000,
+      "http_200": 41907,
+      "http_failures": 93,
+      "client_skipped_max_in_flight": 0,
+      "mean_request_latency_s": 0.008726204761904763
+    },
+    "mempool": {
+      "max_txs_any_validator": 5000,
+      "samples": 1715
+    },
+    "relative_to_fixed": {
+      "latency_proxy_improvement_IL_pct(mean_block_interval)": 0.08640237104645969,
+      "TPS_improvement_ITPS_pct": 17.925950213378712,
+      "entropy_reduction_ER_pct(mean_hs)": 38.01707642773924
+    }
+  },
+  {
+    "label": "adaptive_v3",
+    "blocks": 208,
+    "committed_user_txs": 42000,
+    "window_s": 246.193,
+    "mean_realized_tps_over_window": 170.5978642772134,
+    "mean_block_interval_s": 1.1893908653846155,
+    "p95_block_interval_s": 1.3427,
+    "max_block_interval_s": 1.4893,
+    "stalls_gt_10s": 0,
+    "round_change_rate_FR": 0.0,
+    "block_success_rate_SR_pct": 100.0,
+    "mean_hc": 0.6677737355769231,
+    "mean_hs": 0.6585019519230768,
+    "entropy_stability_SH": 0.3414980480769232,
+    "mean_rho_vote": 1.0,
+    "synchrony_updates_decided": 64,
+    "mean_update_magnitude_message_delay_ms": 138.4375,
+    "state_block_counts": {
+      "LOW": 15,
+      "MEDIUM": 45,
+      "HIGH": 148
+    },
+    "verification_status_counts": {
+      "verified": 206,
+      "unverified": 2
+    },
+    "final_target_message_delay_ms": "2570",
+    "final_rpc_effective_message_delay_ms": "",
+    "workload": {
+      "attempts": 42000,
+      "http_200": 42000,
+      "http_failures": 0,
+      "client_skipped_max_in_flight": 0,
+      "mean_request_latency_s": 0.007099333333333334
+    },
+    "mempool": {
+      "max_txs_any_validator": 849,
+      "samples": 1715
+    },
+    "relative_to_fixed": {
+      "latency_proxy_improvement_IL_pct(mean_block_interval)": 1.4249414441594155,
+      "TPS_improvement_ITPS_pct": 0.48579772779892866,
+      "entropy_reduction_ER_pct(mean_hs)": 6.226908505220793
+    }
+  }
+]

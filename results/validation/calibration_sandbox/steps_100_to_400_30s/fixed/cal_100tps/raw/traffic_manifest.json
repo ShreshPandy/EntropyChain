@@ -1,0 +1,36 @@
+{
+  "tool": "traffic_generator.py",
+  "seed": 1,
+  "phases": [
+    [
+      0.0,
+      30.0,
+      100
+    ]
+  ],
+  "duration_s": 30.0,
+  "max_in_flight": 200,
+  "peak_in_flight": 3,
+  "tx_size_bytes": 250,
+  "endpoint": "/broadcast_tx_async",
+  "target_validators": [
+    "http://127.0.0.1:26657",
+    "http://127.0.0.1:26658",
+    "http://127.0.0.1:26659",
+    "http://127.0.0.1:26660",
+    "http://127.0.0.1:26661",
+    "http://127.0.0.1:26662",
+    "http://127.0.0.1:26663"
+  ],
+  "start_epoch_scheduled": 1791399531.0,
+  "start_time_actual": 1791399527.1530664,
+  "end_time_actual": 1791399561.0106666,
+  "log_csv": "/tmp/cal1/fixed/cal_100tps/raw/traffic_send_log.csv",
+  "stats": {
+    "attempted": 3000,
+    "http_200": 3000,
+    "http_other": 0,
+    "errors": 0,
+    "skipped_max_in_flight": 0
+  }
+}

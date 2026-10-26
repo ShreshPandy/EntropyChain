@@ -1,0 +1,16 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 1 client-side skips (max-in-flight bound hit)"
+  ],
+  "warnings": [],
+  "fault_actual": {
+    "applied_epoch": 1791818003.888,
+    "removed_epoch": 1791818011.529,
+    "offset_start_s": 7.888000011444092,
+    "offset_end_s": 15.529000043869019
+  },
+  "run_class": "smoke",
+  "mode": "fixed"
+}

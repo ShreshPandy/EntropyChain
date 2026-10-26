@@ -1,0 +1,15 @@
+# go version
+go version go1.24.13 linux/amd64
+# gofmt -l (empty = formatted)
+# go vet ./...
+VET_OK
+# go build ./...
+BUILD_OK
+# go test ./... -count=1 -v (summary)
+      1 ok  	github.com/example/entropychain/app	1.621s
+      1 ?   	github.com/example/entropychain	[no test files]
+      1 --- PASS: TestWeightClampBounds (0.00s)
+      1 --- PASS: TestVerifyVoteExtensionABCI (0.00s)
+      1 --- PASS: TestVerifyRejections (0.00s)
+?   	github.com/example/entropychain	[no test files]
+ok  	github.com/example/entropychain/app	1.479s

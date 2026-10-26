@@ -1,0 +1,52 @@
+{
+  "tool": "traffic_generator.py",
+  "seed": 1,
+  "phases": [
+    [
+      0.0,
+      5.0,
+      20
+    ]
+  ],
+  "duration_s": 5.0,
+  "max_in_flight": 50,
+  "peak_in_flight": 1,
+  "tx_size_bytes": 250,
+  "endpoint": "/broadcast_tx_async",
+  "target_validators": [
+    "http://127.0.0.1:29999"
+  ],
+  "start_epoch_scheduled": 1792346878.0,
+  "start_time_actual": 1792346874.6268055,
+  "end_time_actual": 1792346883.057629,
+  "log_csv": "/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/clock_diagnostics/20261015T211400Z/mockrepro/idle_11.csv",
+  "stats": {
+    "attempted": 100,
+    "http_200": 100,
+    "http_other": 0,
+    "errors": 0,
+    "skipped_max_in_flight": 0,
+    "missed_schedule_slots": 0,
+    "scheduled_slots": 100,
+    "missed_at_phase_entry": 0,
+    "missed_at_deadline_check": 0,
+    "missed_after_semaphore_wait": 0
+  },
+  "missed_slots_by_phase": [
+    {
+      "phase_index": 0,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "target_tps": 20,
+      "missed_slots": 0
+    }
+  ],
+  "schedule_lag": {
+    "count": 100,
+    "mean_s": 0.01976553,
+    "median_s": 0.0013105,
+    "p95_s": 0.1043925,
+    "p99_s": 0.10489635000000001,
+    "max_s": 0.107703
+  }
+}

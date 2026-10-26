@@ -1,0 +1,19 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 2 scheduled slot(s) missed"
+  ],
+  "warnings": [],
+  "fault_actual": {
+    "applied_epoch": 1792673485.154,
+    "removed_epoch": 1792673535.263,
+    "offset_start_s": 100.15400004386902,
+    "offset_end_s": 150.2630000114441,
+    "offset_start_mono_s": 100.258314,
+    "offset_end_mono_s": 150.274317,
+    "timing_basis": "monotonic"
+  },
+  "run_class": "research",
+  "mode": "adaptive_v3"
+}

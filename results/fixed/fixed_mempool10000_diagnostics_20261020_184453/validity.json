@@ -1,0 +1,23 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 HTTP failure rate 9.343% > 1%",
+    "V4 3874 scheduled slot(s) missed",
+    "V3 fault timing off schedule (monotonic clock): applied at T0+104.2s (planned 100.0), removed at T0+151.4s (planned 150.0)"
+  ],
+  "warnings": [
+    "mempool peak 10001 >= 50% of 10000 cap"
+  ],
+  "fault_actual": {
+    "applied_epoch": 1792522036.921,
+    "removed_epoch": 1792522086.397,
+    "offset_start_s": 102.9210000038147,
+    "offset_end_s": 152.3970000743866,
+    "offset_start_mono_s": 104.230507,
+    "offset_end_mono_s": 151.3682,
+    "timing_basis": "monotonic"
+  },
+  "run_class": "research",
+  "mode": "fixed"
+}

@@ -1,0 +1,1 @@
+{"stage": "complete", "updated_utc": "2026-10-13T03:11:01Z", "mode": "fixed", "run_id": "p1_fixed_pilot_faultfix_20261013_030946", "run_class": "pilot", "seed": 1, "planned_duration_s": 25, "fault_planned": 1, "validators_ready": 7, "t0_epoch": 1791861016, "start_height": 5, "ready_utc": "2026-10-13T03:09:59Z", "end_height": 48, "valid": false}

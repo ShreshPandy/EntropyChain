@@ -1,0 +1,22 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 HTTP failure rate 69.640% > 1%"
+  ],
+  "warnings": [
+    "committed unique 7504 < 95% of accepted 12751",
+    "mempool peak 5000 >= 50% of 5000 cap"
+  ],
+  "fault_actual": {
+    "applied_epoch": 1792674083.184,
+    "removed_epoch": 1792674133.247,
+    "offset_start_s": 100.18400001525879,
+    "offset_end_s": 150.24699997901917,
+    "offset_start_mono_s": 100.296301,
+    "offset_end_mono_s": 150.258923,
+    "timing_basis": "monotonic"
+  },
+  "run_class": "research",
+  "mode": "fixed"
+}

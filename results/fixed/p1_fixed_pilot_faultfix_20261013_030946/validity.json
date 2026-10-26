@@ -1,0 +1,18 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 3 scheduled slot(s) missed"
+  ],
+  "warnings": [
+    "1 tail row(s) not RPC-verified"
+  ],
+  "fault_actual": {
+    "applied_epoch": 1791861021.433,
+    "removed_epoch": 1791861031.765,
+    "offset_start_s": 5.433000087738037,
+    "offset_end_s": 15.765000104904175
+  },
+  "run_class": "pilot",
+  "mode": "fixed"
+}

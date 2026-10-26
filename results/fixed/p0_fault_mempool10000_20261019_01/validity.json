@@ -1,0 +1,23 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 HTTP failure rate 2.869% > 1%",
+    "V4 110 scheduled slot(s) missed"
+  ],
+  "warnings": [
+    "41725 duplicate committed transactions",
+    "mempool peak 10001 >= 50% of 5000 cap"
+  ],
+  "fault_actual": {
+    "applied_epoch": 1792424389.771,
+    "removed_epoch": 1792424440.346,
+    "offset_start_s": 100.77099990844727,
+    "offset_end_s": 151.34599995613098,
+    "offset_start_mono_s": 100.660762,
+    "offset_end_mono_s": 150.791869,
+    "timing_basis": "monotonic"
+  },
+  "run_class": "pilot",
+  "mode": "fixed"
+}

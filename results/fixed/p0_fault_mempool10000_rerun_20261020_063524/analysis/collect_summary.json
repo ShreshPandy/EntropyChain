@@ -1,0 +1,2 @@
+{"tx_audit_out": "/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/results/fixed/p0_fault_mempool10000_rerun_20261020_063524/analysis/tx_audit.csv", "tx_audit_rows": 33804}
+{"label": "fixed", "rows": 196, "out": "/mnt/c/Users/shres/Downloads/EntropyChain_Research_Application_Final (1)/EntropyChain_Research_Application/results/fixed/p0_fault_mempool10000_rerun_20261020_063524/analysis/per_height.csv", "verification_status_counts": {"verified": 196}}

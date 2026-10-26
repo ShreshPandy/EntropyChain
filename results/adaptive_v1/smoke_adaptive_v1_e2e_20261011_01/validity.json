@@ -1,0 +1,11 @@
+{
+  "criteria_version": 1,
+  "valid": true,
+  "invalid_reasons": [],
+  "warnings": [
+    "1 tail row(s) not RPC-verified"
+  ],
+  "fault_actual": null,
+  "run_class": "smoke",
+  "mode": "adaptive_v1"
+}

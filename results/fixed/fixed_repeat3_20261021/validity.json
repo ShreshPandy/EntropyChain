@@ -1,0 +1,11 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 4 scheduled slot(s) missed"
+  ],
+  "warnings": [],
+  "fault_actual": null,
+  "run_class": "pilot",
+  "mode": "fixed"
+}

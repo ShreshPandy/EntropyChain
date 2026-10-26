@@ -1,0 +1,22 @@
+{
+  "criteria_version": 1,
+  "valid": false,
+  "invalid_reasons": [
+    "V4 25 scheduled slot(s) missed"
+  ],
+  "warnings": [
+    "5053 duplicate committed transactions",
+    "mempool peak 5000 >= 50% of 5000 cap"
+  ],
+  "fault_actual": {
+    "applied_epoch": 1792420400.727,
+    "removed_epoch": 1792420451.406,
+    "offset_start_s": 100.72699999809265,
+    "offset_end_s": 151.40599989891052,
+    "offset_start_mono_s": 100.671768,
+    "offset_end_mono_s": 150.904121,
+    "timing_basis": "monotonic"
+  },
+  "run_class": "pilot",
+  "mode": "fixed"
+}

@@ -1,0 +1,1 @@
+{"stage": "complete", "updated_utc": "2026-10-11T08:35:27Z", "mode": "fixed", "run_id": "ui_smoke_fixed_20261011_01", "run_class": "smoke", "seed": 1, "planned_duration_s": 220, "fault_planned": 0, "validators_ready": 7, "t0_epoch": 1791707478, "start_height": 4, "ready_utc": "2026-10-11T08:31:12Z", "end_height": 194, "valid": false}
