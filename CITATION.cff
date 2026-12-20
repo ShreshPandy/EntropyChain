@@ -1,14 +1,42 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite it."
-title: "EntropyChain: entropy-adaptive control for CometBFT"
+message: "If you use this software or its results, please cite it using the metadata below."
+type: software
+title: "EntropyChain: Entropy-Adaptive Control for CometBFT"
+abstract: >-
+  EntropyChain is an adaptive control layer for a CometBFT v1.0.1 application.
+  It combines four normalized entropy measures of validator participation,
+  voting outcomes, message latency and round progression into a smoothed score,
+  and maps that score to bounded updates of the PBTS synchrony parameters
+  MessageDelay and Precision, applied from the next block height. Voting and
+  locking rules are unchanged. The repository contains the controller, unit
+  tests, experiment scripts, raw results and checksums for a seven-validator
+  fixed-versus-adaptive evaluation with five matched pairs.
 authors:
-  - family-names: "Tharanivel"
-    given-names: "Shresh Pandy"
+  - family-names: "Pandy"
+    given-names: "Shresh"
+    affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
   - family-names: "Mudela"
     given-names: "Priyansh"
-  - family-names: "Koilraj"
-    given-names: "Magdiel Jainson"    
+    affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
+  - family-names: "Jainson K"
+    given-names: "Magdiel"
+    affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
+  - family-names: "S"
+    given-names: "Deepikaa"
+    email: "deepikaa.s@vit.ac.in"
+    affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
 version: "1.0.0"
-date-released: "2026-12-20"
+date-released: "2026-10-22"   # set to the actual release date of the v1.0.0 tag
 repository-code: "https://github.com/ShreshPandy/EntropyChain"
 license: MIT
+keywords:
+  - blockchain
+  - Byzantine fault tolerance
+  - CometBFT
+  - Tendermint
+  - proposer-based timestamps
+  - adaptive control
+  - Shannon entropy
+  - reproducibility
+# After Zenodo archives the release, add the DOI (use the concept DOI for "all versions"):
+# doi: "10.5281/zenodo.XXXXXXX"
