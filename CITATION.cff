@@ -11,3 +11,4 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-20"
 repository-code: "https://github.com/ShreshPandy/EntropyChain"
+license: MIT
