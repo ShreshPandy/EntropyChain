@@ -60,4 +60,4 @@ Scenario: 7 validators, 220 s: 100 TPS (0-100 s), 500 TPS plus 20% packet loss o
 - The cause of the idle wake-up delay under WSL2 is unexplained; the fix is a workaround.
 
 ## Cite
-See `CITATION.cff`. License: add a LICENSE file before publishing.
+See `CITATION.cff`. License: MIT
