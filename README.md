@@ -1,8 +1,5 @@
 # EntropyChain: entropy-adaptive control for CometBFT
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-<!-- Replace XXXXXXX with the Zenodo record number after the first release is archived. -->
-
 An adaptive control layer for a CometBFT (v1.0.1) application. It measures network uncertainty as a composite entropy score and adjusts the shared `ConsensusParams.Synchrony` values (MessageDelay, Precision) within hard bounds. Changes decided at height H take effect at H+1. Voting rules and the 2/3 quorum are untouched; no CometBFT fork is needed.
 
 **Status (v1.0.0, Dec 2026):** the controller is implemented, unit-tested and independently re-computed; the fixed-load test platform is validated on a native 7-validator testbed. In 5 matched fixed/adaptive pairs we found **no statistically detectable overall performance difference**. This repository holds the code, raw results and scripts so every number in the paper can be audited.
@@ -101,7 +98,6 @@ Use the "Cite this repository" button on GitHub, or `CITATION.cff`. After archiv
   title     = {{EntropyChain: Entropy-Adaptive Control for CometBFT}},
   year      = {2026},
   version   = {1.0.0},
-  doi       = {10.5281/zenodo.XXXXXXX},
   url       = {https://github.com/ShreshPandy/EntropyChain}
 }
 ```
