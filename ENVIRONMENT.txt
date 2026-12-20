@@ -1,6 +1,6 @@
 built: 2026-10-26T12:49:30Z
 kernel: Linux 6.18.54.1-microsoft-standard-WSL2
 go version go1.24.13 linux/amd64
-Python 3.14.4
+Python 3.12
 go 1.23.5
 	github.com/cometbft/cometbft v1.0.1
