@@ -26,7 +26,7 @@ authors:
     email: "deepikaa.s@vit.ac.in"
     affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
 version: "1.0.0"
-date-released: "2026-10-22"   # set to the actual release date of the v1.0.0 tag
+date-released: "2026-10-22"  
 repository-code: "https://github.com/ShreshPandy/EntropyChain"
 license: MIT
 keywords:
@@ -38,5 +38,4 @@ keywords:
   - adaptive control
   - Shannon entropy
   - reproducibility
-# After Zenodo archives the release, add the DOI (use the concept DOI for "all versions"):
-# doi: "10.5281/zenodo.XXXXXXX"
+
