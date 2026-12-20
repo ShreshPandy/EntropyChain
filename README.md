@@ -90,7 +90,7 @@ Only the stable-phase throughput interval excludes zero (the adaptive arm is sli
 - The cause of the idle wake-up delay under WSL2 is unexplained; the fix is a workaround.
 
 ## Cite
-Use the "Cite this repository" button on GitHub, or `CITATION.cff`. After archiving, cite the Zenodo DOI:
+Use the "Cite this repository" button on GitHub, or `CITATION.cff`.
 
 ```bibtex
 @software{entropychain_2026,
