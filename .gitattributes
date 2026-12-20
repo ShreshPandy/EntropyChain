@@ -1,6 +1,27 @@
+# Default: let Git normalise text files to LF in the repository.
 * text=auto
-*.sh text eol=lf
-*.py text eol=lf
-*.go text eol=lf
-*.pdf binary
-*.pptx binary
+
+# Scripts and source must keep LF so they run on Linux/WSL2.
+*.sh      text eol=lf
+*.py      text eol=lf
+*.go      text eol=lf
+*.env     text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.cff     text eol=lf
+*.md      text eol=lf
+go.mod    text eol=lf
+go.sum    text eol=lf
+Dockerfile text eol=lf
+chaos.sh  text eol=lf
+
+# Windows script keeps CRLF.
+*.ps1     text eol=crlf
+
+# Experiment results are data: never convert line endings, so the SHA-256
+# values in results_CHECKSUMS.sha256 stay valid on every platform.
+results/** -text
+
+# Binary files.
+*.pdf     binary
+*.pptx    binary
