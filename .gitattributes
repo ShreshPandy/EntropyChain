@@ -1,4 +1,4 @@
-# Default: let Git normalise text files to LF in the repository.
+
 * text=auto
 
 # Scripts and source must keep LF so they run on Linux/WSL2.
