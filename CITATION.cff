@@ -12,14 +12,13 @@ abstract: >-
   tests, experiment scripts, raw results and checksums for a seven-validator
   fixed-versus-adaptive evaluation with five matched pairs.
 authors:
-  - family-names: "Pandy"
-    given-names: "Shresh"
+  - given-names: "Shresh Pandy"
     affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
   - family-names: "Mudela"
     given-names: "Priyansh"
     affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
-  - family-names: "Jainson K"
-    given-names: "Magdiel"
+  - family-names: "K"
+    given-names: "Magdiel Jainson"
     affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India"
   - family-names: "S"
     given-names: "Deepikaa"
