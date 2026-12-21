@@ -94,7 +94,7 @@ Use the "Cite this repository" button on GitHub, or `CITATION.cff`.
 
 ```bibtex
 @software{entropychain_2026,
-  author    = {Pandy, Shresh and Mudela, Priyansh and Jainson K, Magdiel and S, Deepikaa},
+  author    = {Shresh Pandy , Priyansh Mudela , Magdiel Jainson K and Deepikaa S},
   title     = {{EntropyChain: Entropy-Adaptive Control for CometBFT}},
   year      = {2026},
   version   = {1.0.0},
